@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-27T20:03:12.791Z",
+  "collectedAt": "2026-11-28T19:02:07.844Z",
   "errors": {},
   "jobs": [
     {
@@ -683,23 +683,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Director of Communications, Korea",
-      "location": "Seoul, South Korea",
-      "level": null,
-      "url": "https://www.google.com/about/careers/applications/jobs/results/87092778067993286-director-of-communications-korea",
-      "years": 15,
-      "noLimit": false,
-      "evidence": "15 years of communications experience in a business or consumer media environment.",
-      "roles": [],
-      "reqs": [],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-23",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n15 years of communications experience in a business or consumer media environment.\nExperience building relationships with media, writing external communications, working with social media creators, podcasters and shaping communications strategies.\nExperience serving as a communications partner to senior executives and Korea cross-functional leadership teams.\nExperience leading a team.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Field Sales Representative, Digital Natives, Google Cloud (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -718,6 +701,23 @@
       "fit": false,
       "firstSeen": "2026-09-17",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Director of Communications, Korea",
+      "location": "Seoul, South Korea",
+      "level": null,
+      "url": "https://www.google.com/about/careers/applications/jobs/results/87092778067993286-director-of-communications-korea",
+      "years": 15,
+      "noLimit": false,
+      "evidence": "15 years of communications experience in a business or consumer media environment.",
+      "roles": [],
+      "reqs": [],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-11-23",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n15 years of communications experience in a business or consumer media environment.\nExperience building relationships with media, writing external communications, working with social media creators, podcasters and shaping communications strategies.\nExperience serving as a communications partner to senior executives and Korea cross-functional leadership teams.\nExperience leading a team.\n"
     },
     {
       "source": "google",

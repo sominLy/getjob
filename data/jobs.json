@@ -2695,36 +2695,6 @@
       "found": "2026-09-23"
     },
     {
-      "id": "jasoseol-106474",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-29",
-      "end": "2026-11-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4432032546045195596?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Tech",
-      "hist": "",
-      "found": "2026-09-29",
-      "title": "AI전환백엔드개발"
-    },
-    {
-      "id": "jasoseol-106479",
-      "company": "NHN Cloud",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-28",
-      "end": "2026-11-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4432058960011061428?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "found": "2026-09-29",
-      "title": "보안관제 (주간)"
-    },
-    {
       "id": "linkareer-353647",
       "company": "모빌린트",
       "type": "",
@@ -2752,21 +2722,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432554008",
       "hist": "Applied AI Architects, Partner · Applied AI",
       "found": "2026-09-29"
-    },
-    {
-      "id": "jasoseol-106507",
-      "company": "토스플레이스",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-28",
-      "end": "2026-11-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toss.im/career/job-detail?job_id=6615985003&gh_src=1b6a9aff3us&utm_source=jasoseol&utm_medium=post&utm_campaign=2609_ITOps(P)",
-      "hist": "",
-      "found": "2026-09-30",
-      "title": "IT Operations Specialist"
     },
     {
       "id": "linkareer-354229",
@@ -4971,24 +4926,6 @@
       "confirmed": true,
       "source": "자소설닷컴",
       "url": "https://bossemi.ninehire.site/job_posting/PeSqBKiq",
-      "hist": "",
-      "found": "2026-11-14"
-    },
-    {
-      "id": "jasoseol-107241",
-      "company": "서울창조경제혁신센터",
-      "title": "2026년 제6차 직원 채용공고",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "영업관리"
-      ],
-      "start": "2026-11-12",
-      "end": "2026-11-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://sccei.recruiter.co.kr/career/home?utm_source=jasoseol&utm_medium=banner&utm_campaign=2611sccei",
       "hist": "",
       "found": "2026-11-14"
     },

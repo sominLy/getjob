@@ -22848,7 +22848,75 @@
    "archiveTotal": 509,
    "preds": 360,
    "compTotal": 532
+  },
+  {
+   "date": "2026-11-29",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106474",
+     "company": "NHN",
+     "end": "2026-11-28"
+    },
+    {
+     "id": "jasoseol-106479",
+     "company": "NHN Cloud",
+     "end": "2026-11-28"
+    },
+    {
+     "id": "jasoseol-106507",
+     "company": "토스플레이스",
+     "end": "2026-11-28"
+    },
+    {
+     "id": "jasoseol-107241",
+     "company": "서울창조경제혁신센터",
+     "end": "2026-11-28"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "마이리얼트립",
+     "title": "T&A실 유럽팀 사업개발 매니저",
+     "url": "https://myrealtrip.career.greetinghr.com/ko/o/246546"
+    },
+    {
+     "company": "마이리얼트립",
+     "title": "Growth실 제휴사업 매니저",
+     "url": "https://myrealtrip.career.greetinghr.com/ko/o/246536"
+    },
+    {
+     "company": "강남언니",
+     "title": "[강남언니] Account Executive",
+     "url": "https://career.gangnamunni.com/ko/o/235707"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE] Global Business Development 팀장",
+     "url": "https://careers.hybecorp.com/ko/o/246583"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE] Global Business Development (팀원)",
+     "url": "https://careers.hybecorp.com/ko/o/246566"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE] 뮤직그룹 라이프스타일브랜드 총괄",
+     "url": "https://careers.hybecorp.com/ko/o/246541"
+    },
+    {
+     "company": "하이브",
+     "title": "[DRIMAGE-A스튜디오] 게임 기획 (시나리오/콘텐츠 기획)",
+     "url": "https://careers.hybecorp.com/ko/o/246520"
+    }
+   ],
+   "total": 343,
+   "archiveTotal": 501,
+   "preds": 360,
+   "compTotal": 557
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }

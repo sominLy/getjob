@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-11-27T20:01:18.784576+00:00",
+ "collectedAt": "2026-11-28T19:00:12.840622+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -586,7 +586,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-27",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -824,7 +824,7 @@
    "cat": "전략·사업",
    "intern": false,
    "openDate": "2026-11-27",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -1146,7 +1146,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-11-27",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -1454,7 +1454,7 @@
    "cat": "기획·PM/PO",
    "intern": true,
    "openDate": "2026-11-27",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -1762,7 +1762,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-27",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -1832,7 +1832,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-26",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
@@ -2056,7 +2056,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-09-15",
-   "new": true,
+   "new": false,
    "found": "2026-11-27"
   },
   {
