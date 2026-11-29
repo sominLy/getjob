@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T19:02:07.844Z",
+  "collectedAt": "2026-11-29T19:24:39.759Z",
   "errors": {},
   "jobs": [
     {
@@ -233,7 +233,7 @@
     {
       "source": "toss",
       "company": "토스",
-      "title": "Product Owner (Commerce) · Product Owner · Technical Product Owner",
+      "title": "Product Owner [Commerce] · Product Owner · Technical Product Owner",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=6355822003",
       "years": null,
@@ -269,24 +269,6 @@
       "fit": true,
       "firstSeen": "2026-09-17",
       "jd": "이런 분과 함께하고 싶어요\n\n모바일 제품에 대한 이해와 농도짙은 경험이 필요해요. 단, 경험의 깊이는 연차와 비례하지 않아 연차에 제한을 두고 있지 않아요.\n문제 발굴 → 지표 수립 → 가설 검증 → 실험 → 이터레이션의 풀 사이클을 본인이 직접 주도해 본 경험이 필요해요.\nAARRR 퍼널을 전반적으로 분석하고, 제품 생애주기에 따라 개선이 필요한 퍼널 단계의 문제를 정의하여 지표를 개선해본 경험이 필요해요.\n애자일한 프로세스로 비즈니스와 제품에 유의미한 성과를 만들거나, 실패를 통해 러닝한 경험이 필요해요.\n데이터 기반으로 다양하고 복잡한 문제를 해결하는 Analytic Mindset이 필요해요.\nUser Interview, Usability Test, Survey 등을 통해 사용자 피드백을 도출한 경험이 있다면 더 좋아요.\n넓은 시야를 통해 틀에 갇히지 않는 새로운 기회를 발굴하며, 도전정신이 있는 분이면 더 좋아요.\n\n"
-    },
-    {
-      "source": "toss",
-      "company": "토스",
-      "title": "Technical Product Owner (Search)",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=7668948003",
-      "years": 7,
-      "noLimit": false,
-      "evidence": "검색·추천 시스템 분야에서의 7년 이상의 경험",
-      "roles": [
-        "프로덕트 기획"
-      ],
-      "reqs": [],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-09-17",
-      "jd": "이런 분과 함께하고 싶어요: 대규모 검색 또는 추천 시스템 경험이 있는 분\n\n검색·추천 시스템 분야에서의 7년 이상의 경험\n쿼리 이해·리트리벌·랭킹 등 검색 파이프라인 전반에 대한 깊은 이해를 갖춘 분\n복잡한 기술 과제를 단계별로 쪼개고, 실험 가능한 단위로 정의해 실행해본 경험이 있는 분\n\n참고해 주세요\n\nProduct Owner로의 가능성까지 열어두고 함께 검토해요.\n지원서에 담긴 경험과 강점을 바탕으로 더 적합한 포지션을 추천드리기도 해요.\n이 공고 하나로 중복 없이 모든 포지션 검토가 가능하니 편하게 지원해 주세요.\n\n"
     },
     {
       "source": "toss",
@@ -396,7 +378,7 @@
     {
       "source": "toss",
       "company": "토스",
-      "title": "Technical Product Owner · 공통 · AI",
+      "title": "Technical Product Owner · 공통 · AI · Technical Product Owner",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=5452510003&sub_position_id=5452510003&company=%ED%86%A0%EC%8A%A4",
       "years": null,
@@ -458,8 +440,49 @@
     },
     {
       "source": "toss",
+      "company": "토스",
+      "title": "Brand Manager (Marketing) · Marketing",
+      "location": "서울",
+      "url": "https://toss.im/career/job-detail?job_id=6508297003&sub_position_id=7893682003&company=%ED%86%A0%EC%8A%A4",
+      "years": 3,
+      "noLimit": false,
+      "evidence": "소셜 미디어, 커뮤니티 등 디지털 생태계에 대한 높은 이해도를 바탕으로, 브랜드의 소셜 채널을 직접 기획·운영하며 뚜렷한 정량적·정성적 성장을 이끌어본 분 (3년 이상 7년 미만)",
+      "roles": [
+        "마케팅·브랜드"
+      ],
+      "reqs": [
+        "포트폴리오 우대"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-11-06",
+      "jd": "이런 분과 함께하고 싶어요\n\n소셜 미디어, 커뮤니티 등 디지털 생태계에 대한 높은 이해도를 바탕으로, 브랜드의 소셜 채널을 직접 기획·운영하며 뚜렷한 정량적·정성적 성장을 이끌어본 분 (3년 이상 7년 미만)\n빠르게 변하는 소셜 트렌드와 브랜드가 지켜야 할 목소리 사이에서 균형을 잡으며, 사회적 감수성과 리스크에 민감하게 반응할 수 있는 분\n전체 브랜드 전략 안에서 내 프로젝트가 어떤 역할을 하는지 이해하고, 그 메시지를 콘텐츠, 채널, 경험 등 구체적인 실행안으로 도출할 수 있는 분\n단일 채널 운영에 머무르지 않고 각 소셜 플랫폼의 특성을 이해하며 채널 간 역할과 연결 구조를 설계할 수 있는 분\n여러 협업 팀원들과 원활히 커뮤니케이션 하며, 일정과 디테일을 꼼꼼히 챙겨 일이 굴러가게 만드는 분\n목표 대비 결과를 스스로 돌아보며, 다음 실행에 바로 반영하는 분\n\n이런 역량이 있다면 더 좋아요\n\n고객의 마음을 움직이는 카피라이팅 역량\n팝업 스토어나 콘퍼런스 등 오프라인 행사에서 콘텐츠 기획, 현장 운영 등에 기여한 경험\n\n포트폴리오는 이렇게 작성하시는 걸 추천해요\n\n결과물보다 과정을 알고 싶어요. 문제 정의와 접근 방식, 레슨런(lesson learned)를 담아주세요.\n자신의 기여도가 70% 이상인 프로젝트를 중심으로, 자신의 강점과 기여 범위가 잘 드러나도록 구성해주세요.\n다양한 이해관계자를 조율하며 문제를 해결한 사례를 구체적으로 알려주세요.\n\n토스로의 "
+    },
+    {
+      "source": "toss",
       "company": "토스플레이스",
-      "title": "B2B 마케팅 매니저 (Enterprise Marketing Manager)",
+      "title": "Brand Manager",
+      "location": "서울",
+      "url": "https://toss.im/career/job-detail?job_id=6508297003&sub_position_id=6508297003&company=%ED%86%A0%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4",
+      "years": null,
+      "noLimit": false,
+      "evidence": "브랜드 캠페인을 전략 수립부터 실행, 결과 분석까지 A to Z를 주도적으로 이끌어 본 분이 필요해요.",
+      "roles": [
+        "마케팅·브랜드"
+      ],
+      "reqs": [
+        "SQL·데이터",
+        "금융 도메인"
+      ],
+      "bucket": "unstated",
+      "fit": false,
+      "firstSeen": "2026-11-06",
+      "jd": "이런 분과 함께하고 싶어요\n\n브랜드 캠페인을 전략 수립부터 실행, 결과 분석까지 A to Z를 주도적으로 이끌어 본 분이 필요해요.\n채널 운영의 전략적 방향을 제시하고, 콘텐츠를 통해 뚜렷한 성장 모멘텀을 만들어 낸 경험이 필요해요.\n복잡한 정보를 큐레이션하여 타겟이 이해하기 쉬운 콘텐츠로 풀어낼 수 있는 미디어 리터러시 역량이 뛰어난 분이 필요해요.\n데이터 기반의 의사결정을 통해 성과 지표(KPI)를 달성하고, Why와 Lesson-learn을 도출해 개선한 경험이 있는 분이 필요해요.\n오프라인 이벤트 및 캠페인 기획/운영을 통해 타겟 고객과의 접점을 만들고, 차별화된 참여 프로그램으로 임팩트를 만든 경험이 있는 분이면 좋아요.\n오프라인 결제 산업이나 자영업 시장에 대한 높은 이해도가 있다면 더욱 좋아요.\n\n"
+    },
+    {
+      "source": "toss",
+      "company": "토스플레이스",
+      "title": "Enterprise Marketing Manager",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=7971642003",
       "years": null,
@@ -480,7 +503,7 @@
     {
       "source": "toss",
       "company": "토스",
-      "title": "마케팅 매니저 (Marketing Manager) · Growth",
+      "title": "Marketing Manager (Growth) · Growth",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=6651340003&sub_position_id=6258609003&company=%ED%86%A0%EC%8A%A4",
       "years": 7,
@@ -518,7 +541,7 @@
     {
       "source": "toss",
       "company": "토스인컴",
-      "title": "마케팅 매니저 (Marketing Manager) · Growth",
+      "title": "Marketing Manager (Growth) · Growth",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=6651340003&sub_position_id=6651340003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%BB%B4",
       "years": null,
@@ -534,47 +557,6 @@
       "fit": true,
       "firstSeen": "2026-11-02",
       "jd": "이런 분과 함께하고 싶어요\n\n모바일, 웹 제품에 대한 높은 이해도를 바탕으로 Growth를 만들어낸 경험이 있으신 분이면 좋아요.\n유저 세그먼트를 직접 정의해 푸시 메시지 발송, 인앱 지면 활용 등 CRM 마케팅 경험이 있으신 분이면 좋아요.\n제품, 비즈니스, 데이터에 대한 이해를 바탕으로 논리적인 커뮤니케이션이 가능한 분과 함께하고 싶어요.\nSQL을 활용해 유저 레벨의 데이터를 자유롭게 다룰 수 있는 분이면 좋아요.\n마케팅 전략을 기획하고, 성과를 데이터로 측정해 본 경험이 있으면 좋아요.\n\n"
-    },
-    {
-      "source": "toss",
-      "company": "토스",
-      "title": "Brand Manager (Marketing) · Marketing",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=6508297003&sub_position_id=7893682003&company=%ED%86%A0%EC%8A%A4",
-      "years": 3,
-      "noLimit": false,
-      "evidence": "소셜 미디어, 커뮤니티 등 디지털 생태계에 대한 높은 이해도를 바탕으로, 브랜드의 소셜 채널을 직접 기획·운영하며 뚜렷한 정량적·정성적 성장을 이끌어본 분 (3년 이상 7년 미만)",
-      "roles": [
-        "마케팅·브랜드"
-      ],
-      "reqs": [
-        "포트폴리오 우대"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-06",
-      "jd": "이런 분과 함께하고 싶어요\n\n소셜 미디어, 커뮤니티 등 디지털 생태계에 대한 높은 이해도를 바탕으로, 브랜드의 소셜 채널을 직접 기획·운영하며 뚜렷한 정량적·정성적 성장을 이끌어본 분 (3년 이상 7년 미만)\n빠르게 변하는 소셜 트렌드와 브랜드가 지켜야 할 목소리 사이에서 균형을 잡으며, 사회적 감수성과 리스크에 민감하게 반응할 수 있는 분\n전체 브랜드 전략 안에서 내 프로젝트가 어떤 역할을 하는지 이해하고, 그 메시지를 콘텐츠, 채널, 경험 등 구체적인 실행안으로 도출할 수 있는 분\n단일 채널 운영에 머무르지 않고 각 소셜 플랫폼의 특성을 이해하며 채널 간 역할과 연결 구조를 설계할 수 있는 분\n여러 협업 팀원들과 원활히 커뮤니케이션 하며, 일정과 디테일을 꼼꼼히 챙겨 일이 굴러가게 만드는 분\n목표 대비 결과를 스스로 돌아보며, 다음 실행에 바로 반영하는 분\n\n이런 역량이 있다면 더 좋아요\n\n고객의 마음을 움직이는 카피라이팅 역량\n팝업 스토어나 콘퍼런스 등 오프라인 행사에서 콘텐츠 기획, 현장 운영 등에 기여한 경험\n\n포트폴리오는 이렇게 작성하시는 걸 추천해요\n\n결과물보다 과정을 알고 싶어요. 문제 정의와 접근 방식, 레슨런(lesson learned)를 담아주세요.\n자신의 기여도가 70% 이상인 프로젝트를 중심으로, 자신의 강점과 기여 범위가 잘 드러나도록 구성해주세요.\n다양한 이해관계자를 조율하며 문제를 해결한 사례를 구체적으로 알려주세요.\n\n토스로의 "
-    },
-    {
-      "source": "toss",
-      "company": "토스플레이스",
-      "title": "브랜드 매니저 (Brand Manager)",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=6508297003&sub_position_id=6508297003&company=%ED%86%A0%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4",
-      "years": null,
-      "noLimit": false,
-      "evidence": "브랜드 캠페인을 전략 수립부터 실행, 결과 분석까지 A to Z를 주도적으로 이끌어 본 분이 필요해요.",
-      "roles": [
-        "마케팅·브랜드"
-      ],
-      "reqs": [
-        "SQL·데이터",
-        "금융 도메인"
-      ],
-      "bucket": "unstated",
-      "fit": false,
-      "firstSeen": "2026-11-06",
-      "jd": "이런 분과 함께하고 싶어요\n\n브랜드 캠페인을 전략 수립부터 실행, 결과 분석까지 A to Z를 주도적으로 이끌어 본 분이 필요해요.\n채널 운영의 전략적 방향을 제시하고, 콘텐츠를 통해 뚜렷한 성장 모멘텀을 만들어 낸 경험이 필요해요.\n복잡한 정보를 큐레이션하여 타겟이 이해하기 쉬운 콘텐츠로 풀어낼 수 있는 미디어 리터러시 역량이 뛰어난 분이 필요해요.\n데이터 기반의 의사결정을 통해 성과 지표(KPI)를 달성하고, Why와 Lesson-learn을 도출해 개선한 경험이 있는 분이 필요해요.\n오프라인 이벤트 및 캠페인 기획/운영을 통해 타겟 고객과의 접점을 만들고, 차별화된 참여 프로그램으로 임팩트를 만든 경험이 있는 분이면 좋아요.\n오프라인 결제 산업이나 자영업 시장에 대한 높은 이해도가 있다면 더욱 좋아요.\n\n"
     },
     {
       "source": "google",
