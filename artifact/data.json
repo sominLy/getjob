@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-11-30T08:28:55.967538+00:00",
+ "collectedAt": "2026-11-30T22:50:17.966246+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -366,20 +366,6 @@
    "found": "2026-10-03"
   },
   {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
-   "title": "글로벌몰 멤버십 마케터",
-   "career": "-",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/211140",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-06-01",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
    "회사": "pfct",
    "플랫폼": "greetinghr",
    "title": "[계약직] Lending Operations(경력 대출영업 상담사)",
@@ -490,6 +476,20 @@
    "openDate": "2026-10-23",
    "new": false,
    "found": "2026-10-23"
+  },
+  {
+   "회사": "강남언니",
+   "플랫폼": "greetinghr",
+   "title": "[강남언니] 태국 콘텐츠 마케터 (계약직)",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.gangnamunni.com/ko/o/246557",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-11-27",
+   "new": true,
+   "found": "2026-11-30"
   },
   {
    "회사": "강남언니",
@@ -616,6 +616,20 @@
    "openDate": "2026-08-26",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "넛지헬스케어",
+   "플랫폼": "greetinghr",
+   "title": "[캐시워크애즈] BM(Brand Manager) 채용전환형 인턴",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://cashwalk12.career.greetinghr.com/ko/o/223165",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-11-30",
+   "new": true,
+   "found": "2026-11-30"
   },
   {
    "회사": "넛지헬스케어",
@@ -936,7 +950,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -950,7 +964,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -964,7 +978,7 @@
    "cat": "데이터·리서치",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -978,7 +992,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -992,7 +1006,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -1006,7 +1020,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -1034,7 +1048,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -1048,7 +1062,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -1062,7 +1076,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-11-30"
   },
   {
@@ -1104,104 +1118,6 @@
    "cat": "데이터·리서치",
    "intern": false,
    "openDate": "2025-02-28",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "[용인] 자율주행 운영 서비스 서포터",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/240288",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-10-13",
-   "new": false,
-   "found": "2026-10-14"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차 사이버보안 기능 검증 엔지니어 [경력]",
-   "career": "경력 1년~",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/239149",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-10-01",
-   "new": false,
-   "found": "2026-11-18"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "기술기획/연구과제 기술 개발 담당자",
-   "career": "경력 0년~",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/239139",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-10-01",
-   "new": false,
-   "found": "2026-10-01"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차 사이버보안 테스트 엔지니어 [병특 전문연 가능]",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/238154",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-09-22",
-   "new": false,
-   "found": "2026-09-29"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "차량 보안 소프트웨어 개발(Digital Key / IDS) [신입/경력]",
-   "career": "경력 0년~10",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/187204",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-01-01",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차 보안 솔루션 프로젝트 관리 [경력 무관]",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/171687",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-06-05",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차(On/Off-road) 사이버보안 컨설턴트 [경력무관]",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "2026-11-30",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/138445",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2025-11-30",
    "new": false,
    "found": "2026-10-03"
   },
@@ -2018,20 +1934,6 @@
    "found": "2026-11-25"
   },
   {
-   "회사": "당근",
-   "플랫폼": "greenhouse",
-   "title": "Account Manager (인턴) - 로컬 잡스",
-   "career": "주니어(제목 기준)",
-   "emp": "-",
-   "due": "seoul",
-   "link": "https://about.daangn.com?gh_jid=8207998003",
-   "cat": "세일즈·CX·제휴",
-   "intern": true,
-   "openDate": "2026-11-18",
-   "new": false,
-   "found": "2026-11-18"
-  },
-  {
    "회사": "Anthropic",
    "플랫폼": "global",
    "title": "Applied AI Architect",
@@ -2356,6 +2258,20 @@
   {
    "회사": "OpenAI",
    "플랫폼": "global",
+   "title": "Account Director, Strategics - Korea",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/1b4d1f86-7b2a-438c-aa6a-c4beacf9e2f5",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-11-30",
+   "openDate": "2026-11-30"
+  },
+  {
+   "회사": "OpenAI",
+   "플랫폼": "global",
    "title": "Enablement Lead, Knowledge Work",
    "career": "-",
    "emp": "-",
@@ -2435,20 +2351,6 @@
    "intern": false,
    "new": false,
    "found": "2026-10-08",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Account Strategist, Google Customer Solutions (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/130206031299912390",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-10-29",
    "openDate": ""
   },
   {

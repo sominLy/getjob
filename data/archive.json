@@ -1,6 +1,720 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "jobs": [
+    {
+      "id": "jasoseol-106550",
+      "company": "가비아",
+      "type": "중견기업",
+      "roles": [
+        "HR/인사",
+        "영업",
+        "기획/전략"
+      ],
+      "start": "2026-09-30",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.gabia.com/",
+      "hist": "",
+      "found": "2026-10-01",
+      "title": "2026년 경력직 수시채용"
+    },
+    {
+      "id": "jasoseol-106708",
+      "company": "모두닥",
+      "title": "[채용전환형/월500만원] Problem Solver (Engineering Focused) 인턴",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-13",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://modoodoc.career.greetinghr.com/ko/o/159507",
+      "hist": "",
+      "found": "2026-10-14"
+    },
+    {
+      "id": "jasoseol-106709",
+      "company": "모두닥",
+      "title": "[채용전환형/월500만원] Problem Solver (Sales Focused) 인턴",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "영업"
+      ],
+      "start": "2026-10-13",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://modoodoc.career.greetinghr.com/ko/o/190537",
+      "hist": "",
+      "found": "2026-10-14"
+    },
+    {
+      "id": "jasoseol-106899",
+      "company": "화신정공",
+      "title": "2026 신입 및 경력직 사원 모집",
+      "type": "",
+      "roles": [],
+      "start": "2026-09-30",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://work24.go.kr",
+      "hist": "",
+      "found": "2026-10-26"
+    },
+    {
+      "id": "jasoseol-106903",
+      "company": "에이스케미컬",
+      "title": "영업개발 및 생산직, 납품사원 채용",
+      "type": "",
+      "roles": [
+        "영업",
+        "영업관리",
+        "고객/CS"
+      ],
+      "start": "2026-10-26",
+      "end": "2026-11-30",
+      "endTime": "17:30",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.acechemical.co.kr",
+      "hist": "",
+      "found": "2026-10-26"
+    },
+    {
+      "id": "jasoseol-106989",
+      "company": "밀도",
+      "title": "브랜드 마케터",
+      "type": "",
+      "roles": [
+        "브랜드",
+        "마케팅"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/CnwIKXCa",
+      "hist": "",
+      "found": "2026-10-30"
+    },
+    {
+      "id": "jasoseol-106991",
+      "company": "밀도",
+      "title": "CX 상담원",
+      "type": "",
+      "roles": [
+        "고객/CS"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/jzTvWhdB",
+      "hist": "",
+      "found": "2026-10-30"
+    },
+    {
+      "id": "jasoseol-105782",
+      "company": "밀도",
+      "title": "품질 담당자",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/0ed6VRha?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-105789",
+      "company": "밀도",
+      "title": "HR 담당자",
+      "type": "",
+      "roles": [
+        "HR/인사"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/gwN8DxKZ?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-105811",
+      "company": "밀도",
+      "title": "총무 담당자",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/gyKVyOJZ?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-105812",
+      "company": "밀도",
+      "title": "콘텐츠 디자이너",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/MfXzRH9Z?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-105821",
+      "company": "밀도",
+      "title": "퍼포먼스 마케터",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/kXSkGsAB?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-105847",
+      "company": "밀도",
+      "title": "제품 디자이너",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/fGjCX9R6?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-106135",
+      "company": "밀도",
+      "title": "물류센터 운영관리 담당자",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/11ZnKiUP?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-106712",
+      "company": "밀도",
+      "title": "온라인 MD",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "MD"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/YmmIhOSs?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-106713",
+      "company": "밀도",
+      "title": "미국 아마존 채널 운영 담당",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/t16chbsv?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "jasoseol-106988",
+      "company": "밀도",
+      "title": "콘텐츠 마케터",
+      "type": "",
+      "roles": [
+        "콘텐츠",
+        "마케팅"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/j1X9nmtN?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "linkareer-362149",
+      "company": "이공이공",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/362149",
+      "hist": "",
+      "found": "2026-11-04"
+    },
+    {
+      "id": "jasoseol-107137",
+      "company": "한국콘텐츠공제조합",
+      "title": "직원 채용공고",
+      "type": "공기업",
+      "roles": [
+        "영업",
+        "금융/심사"
+      ],
+      "start": "2026-11-08",
+      "end": "2026-11-30",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611090000143",
+      "hist": "",
+      "found": "2026-11-10"
+    },
+    {
+      "id": "jasoseol-107141",
+      "company": "이랜드파크",
+      "title": "27년 상반기 호텔경영자 Fast-Track 신입/경력 채용",
+      "type": "대기업",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-11-10",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.eland.co.kr/announce/recruit/hxCUG2pBJuE73_EHYYo5JSioGl3l",
+      "hist": "",
+      "found": "2026-11-11"
+    },
+    {
+      "id": "jasoseol-107154",
+      "company": "현대자동차",
+      "title": "2027 서비스엔지니어 채용전환형 인턴십 High-Tech Talent Track",
+      "type": "대기업",
+      "roles": [],
+      "start": "2026-11-11",
+      "end": "2026-11-30",
+      "endTime": "17:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://talent.hyundai.com/main/main.hc",
+      "hist": "",
+      "found": "2026-11-11"
+    },
+    {
+      "id": "jasoseol-107176",
+      "company": "밀도",
+      "title": "아트 디렉터",
+      "type": "",
+      "roles": [],
+      "start": "2026-11-09",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/XRn72Oz7",
+      "hist": "",
+      "found": "2026-11-11"
+    },
+    {
+      "id": "jasoseol-107168",
+      "company": "ST인터내셔널",
+      "title": "2027년 상반기 채용연계형 인턴 채용",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "영업",
+        "리서치",
+        "기획/전략",
+        "금융/심사"
+      ],
+      "start": "2026-11-12",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://sticorp.recruiter.co.kr/career/jobs/133984",
+      "hist": "",
+      "found": "2026-11-13"
+    },
+    {
+      "id": "linkareer-364405",
+      "company": "트루엔",
+      "title": "해외영업(신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/364405",
+      "hist": "",
+      "found": "2026-11-14"
+    },
+    {
+      "id": "jasoseol-107224",
+      "company": "아주산업",
+      "title": "2026년 전략기획 및 M&A 전문가 인재채용",
+      "type": "중견기업",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-11-13",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://career.aju.co.kr/recruitNotice/RecruitNotice.do?enterCd=AP00&recSeq=1292",
+      "hist": "",
+      "found": "2026-11-14"
+    },
+    {
+      "id": "jasoseol-107231",
+      "company": "한국나노기술원",
+      "title": "제7차 위촉연구원 채용 공고",
+      "type": "공기업",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-11-13",
+      "end": "2026-11-30",
+      "endTime": "10:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.incruit.com/kanc/",
+      "hist": "",
+      "found": "2026-11-14"
+    },
+    {
+      "id": "jasoseol-107227",
+      "company": "뱅크샐러드금융서비스",
+      "title": "채용연계형 인턴십 2기 모집",
+      "type": "금융",
+      "roles": [
+        "영업",
+        "고객/CS",
+        "영업관리"
+      ],
+      "start": "2026-11-15",
+      "end": "2026-11-30",
+      "endTime": "10:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.banksaladfs.com/career?utm_source=jasoseol&utm_medium=paid_recruit&utm_campaign=internship2_mkt_jasoseol&utm_content=261116-261130",
+      "hist": "",
+      "found": "2026-11-16"
+    },
+    {
+      "id": "jasoseol-107218",
+      "company": "KT텔레캅",
+      "title": "2026년 하반기 신입사원 공개채용",
+      "type": "대기업",
+      "roles": [
+        "기획/전략",
+        "영업관리",
+        "마케팅",
+        "영업"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.kt.com/careers/272002",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107240",
+      "company": "슈프리마",
+      "title": "2027년 채용연계형 인턴십",
+      "type": "",
+      "roles": [
+        "PM/서비스기획",
+        "영업",
+        "영업관리",
+        "HR/인사"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://hr-suprema.career.greetinghr.com/ko/apply",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107243",
+      "company": "네오플",
+      "title": "2027 채용연계형 인턴 (게임기획)",
+      "type": "대기업",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "endTime": "11:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit-neoplayer.co.kr/?utm_campaign=2027neoplayer&utm_medium=banner&utm_source=jasoseol",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107247",
+      "company": "한국필립모리스",
+      "title": "Philip Morris Korea Graduate Trainee Program",
+      "type": "중견기업",
+      "roles": [
+        "영업",
+        "마케팅",
+        "영업관리"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://join.pmicareers.com/kr/ko/job/35839/Graduate-Trainee",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "linkareer-365234",
+      "company": "국가유산청",
+      "title": "재단법인 국립역사문화권진흥원 신규직원 채용 공고문",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "16:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/365234",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "jasoseol-107256",
+      "company": "MBC(문화방송)",
+      "title": "2027 신입사원 공개채용",
+      "type": "중견기업",
+      "roles": [
+        "PM/서비스기획",
+        "마케팅",
+        "홍보/PR",
+        "콘텐츠",
+        "HR/인사",
+        "기획/전략"
+      ],
+      "start": "2026-11-17",
+      "end": "2026-11-30",
+      "endTime": "16:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mbc.careerlink.kr/jobs/RC20261112039167",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "jasoseol-107274",
+      "company": "한국예탁결제원(KSD)",
+      "title": "2027년 채용공고",
+      "type": "공기업",
+      "roles": [
+        "영업",
+        "영업관리"
+      ],
+      "start": "2026-11-15",
+      "end": "2026-11-30",
+      "endTime": "17:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611160004240",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "wanted-398767",
+      "company": "와이브랜즈",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/398767",
+      "hist": "",
+      "found": "2026-11-19"
+    },
+    {
+      "id": "jasoseol-107305",
+      "company": "기장군도시관리공단",
+      "title": "2026년 제2회 직원 채용",
+      "type": "공기업",
+      "roles": [
+        "기획/전략",
+        "HR/인사"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://gijangcmc.careerlink.kr/",
+      "hist": "",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "jasoseol-107306",
+      "company": "안랩",
+      "title": "2027 상반기 체험형 인턴십",
+      "type": "중견기업",
+      "roles": [
+        "리서치",
+        "기획/전략",
+        "PM/서비스기획",
+        "영업관리",
+        "HR/인사",
+        "홍보/PR",
+        "마케팅",
+        "콘텐츠"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://ahnlab.recruiter.co.kr/career/jobs/134679?utm_source=jasoseol&utm_medium=banner&utm_campaign=2611ahnlab",
+      "hist": "",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "jasoseol-107326",
+      "company": "녹십자웰빙",
+      "title": "병의원영업(MR) 대구 채용 (신입/경력)",
+      "type": "중견기업",
+      "roles": [
+        "영업"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.gcbiopharma.com/job/%EB%85%B9%EC%8B%AD%EC%9E%90%EC%9B%B0%EB%B9%99-%EB%B3%91%EC%9D%98%EC%9B%90%EC%98%81%EC%97%85%28MR%29_%EB%8C%80%EA%B5%AC%28%EC%8B%A0%EC%9E%85%EA%B2%BD%EB%A0%A5%29/4666650/",
+      "hist": "",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "linkareer-366038",
+      "company": "GC녹십자웰빙",
+      "title": "병의원영업(MR)_대구(신입/경력)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/366038",
+      "hist": "",
+      "found": "2026-11-21"
+    },
+    {
+      "id": "jasoseol-107331",
+      "company": "밀도",
+      "title": "CX 상담원",
+      "type": "",
+      "roles": [
+        "고객/CS"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://mildo.ninehire.site/job_posting/jzTvWhdB?utm_source=jasoseol&utm_medium=job_posting",
+      "hist": "",
+      "found": "2026-11-21"
+    },
+    {
+      "id": "linkareer-367393",
+      "company": "한국삼공",
+      "title": "마케팅 CRM팀 제주지점 신입/경력 수시 채용",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "",
+      "end": "2026-11-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367393",
+      "hist": "",
+      "found": "2026-11-27"
+    },
     {
       "id": "jasoseol-105604",
       "company": "LIG D&A",
