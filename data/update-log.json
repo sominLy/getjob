@@ -23023,11 +23023,37 @@
     }
    ],
    "removed": [],
-   "compNew": [],
+   "compNew": [
+    {
+     "company": "컬리",
+     "title": "광고 영업 담당자 (광고주 성장 관리)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/246631"
+    },
+    {
+     "company": "아이디어스",
+     "title": "[텐바이텐] PB 운영 MD (전환형 인턴, 6개월)",
+     "url": "https://idus.career.greetinghr.com/ko/o/246671"
+    },
+    {
+     "company": "더핑크퐁컴퍼니",
+     "title": "해외 라이선스 사업 PM",
+     "url": "https://thepinkfongcompany.career.greetinghr.com/ko/o/246675"
+    },
+    {
+     "company": "강남언니",
+     "title": "[병원 운영 솔루션] Sales Account Manager",
+     "url": "https://career.gangnamunni.com/ko/o/152227"
+    },
+    {
+     "company": "쏘카",
+     "title": "[계약직] 차량 인벤토리 운영 매니저",
+     "url": "https://socar.career.greetinghr.com/ko/o/246666"
+    }
+   ],
    "total": 323,
-   "archiveTotal": 510,
+   "archiveTotal": 498,
    "preds": 360,
-   "compTotal": 548
+   "compTotal": 549
   }
  ],
  "updated": "2026-11-30"
