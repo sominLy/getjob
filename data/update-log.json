@@ -23347,7 +23347,128 @@
    "archiveTotal": 528,
    "preds": 360,
    "compTotal": 547
+  },
+  {
+   "date": "2026-12-02",
+   "added": [
+    {
+     "id": "linkareer-368301",
+     "company": "KT나스미디어",
+     "title": "2026년 12월 kt nasmedia 채용 (채용 시 마감)",
+     "roles": [
+      "마케팅",
+      "영업"
+     ],
+     "end": "2026-12-31",
+     "url": "https://linkareer.com/activity/368301"
+    },
+    {
+     "id": "linkareer-368285",
+     "company": "한국문학번역원",
+     "title": "2027년도 제1차 NCS기반 공개채용 공고",
+     "roles": [
+      "기획/전략",
+      "PM/서비스기획"
+     ],
+     "end": "2026-12-15",
+     "url": "https://linkareer.com/activity/368285"
+    },
+    {
+     "id": "linkareer-368276",
+     "company": "코닝정밀소재",
+     "title": "대졸 정규직 신입 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-15",
+     "url": "https://linkareer.com/activity/368276"
+    },
+    {
+     "id": "linkareer-368275",
+     "company": "신원",
+     "title": "수출부문 KNIT 해외영업 신입 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-21",
+     "url": "https://linkareer.com/activity/368275"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-106613",
+     "company": "대학내일ES",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-107206",
+     "company": "존슨앤드존슨",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-107255",
+     "company": "신용보증재단중앙회(KOREG)",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-107286",
+     "company": "카카오뱅크",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-106579",
+     "company": "NHN Dooray",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-106580",
+     "company": "NHN",
+     "end": "2026-12-01"
+    },
+    {
+     "id": "jasoseol-107282",
+     "company": "프로텍",
+     "end": "2026-12-01"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Operations Planning Manager",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/246556"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "광고 운영지원 담당자 (계약직)",
+     "url": "https://career.oliveyoung.com/ko/o/246820"
+    },
+    {
+     "company": "업스테이지",
+     "title": "[전남대 부트캠프] AI Education - AI Product Builder Intern (체험형)",
+     "url": "https://upstage.career.greetinghr.com/ko/o/246882"
+    },
+    {
+     "company": "뤼튼",
+     "title": "Global Brand Marketer (북미)",
+     "url": "https://wrtn.career.greetinghr.com/ko/o/246948"
+    },
+    {
+     "company": "뤼튼",
+     "title": "CRM Marketer (캬라푸)",
+     "url": "https://wrtn.career.greetinghr.com/ko/o/246880"
+    },
+    {
+     "company": "당근",
+     "title": "Government Relations Manager (인턴) - 경영지원 (대외협력)",
+     "url": "https://about.daangn.com?gh_jid=5843608003"
+    }
+   ],
+   "total": 277,
+   "archiveTotal": 535,
+   "preds": 359,
+   "compTotal": 540
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

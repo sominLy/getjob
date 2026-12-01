@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-01T00:09:26.422015+00:00",
+ "collectedAt": "2026-12-01T22:50:37.546067+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -140,6 +140,20 @@
    "openDate": "2025-04-03",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "광고 운영지원 담당자 (계약직)",
+   "career": "경력 1년~",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/246820",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-01",
+   "new": true,
+   "found": "2026-12-01"
   },
   {
    "회사": "CJ올리브영",
@@ -732,20 +746,6 @@
   {
    "회사": "뤼튼",
    "플랫폼": "greetinghr",
-   "title": "Global Brand Marketer 인턴",
-   "career": "경력무관",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.wrtn.io/ko/o/218408",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-10-22",
-   "new": false,
-   "found": "2026-10-22"
-  },
-  {
-   "회사": "뤼튼",
-   "플랫폼": "greetinghr",
    "title": "Corp Dev 인턴",
    "career": "경력무관",
    "emp": "인턴",
@@ -770,20 +770,6 @@
    "openDate": "2026-09-22",
    "new": false,
    "found": "2026-09-29"
-  },
-  {
-   "회사": "뤼튼",
-   "플랫폼": "greetinghr",
-   "title": "Brand Marketer 인턴",
-   "career": "경력무관",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.wrtn.io/ko/o/229316",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-10-22",
-   "new": false,
-   "found": "2026-10-22"
   },
   {
    "회사": "마이리얼트립",
@@ -1132,7 +1118,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -1146,7 +1132,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -1160,7 +1146,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -1174,7 +1160,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -1188,7 +1174,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -1326,20 +1312,6 @@
    "due": "상시",
    "link": "https://careers.upstage.ai/ko/o/235159",
    "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-09-01",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "업스테이지",
-   "플랫폼": "greetinghr",
-   "title": "Timely AI - 사업기획·운영 담당자",
-   "career": "경력 1년~",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://careers.upstage.ai/ko/o/235241",
-   "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-09-01",
    "new": false,
@@ -1978,6 +1950,20 @@
   {
    "회사": "쿠팡",
    "플랫폼": "greenhouse",
+   "title": "[쿠팡] 그로스 마케팅 인턴 (1년) - 쿠팡플레이",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8431889",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-11-30",
+   "new": true,
+   "found": "2026-12-01"
+  },
+  {
+   "회사": "쿠팡",
+   "플랫폼": "greenhouse",
    "title": "[쿠팡] 로켓그로스 신규 채널 마케터 (인턴_6개월 계약직)",
    "career": "주니어(제목 기준)",
    "emp": "-",
@@ -2015,7 +2001,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-09",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2029,7 +2015,7 @@
    "intern": false,
    "new": false,
    "found": "2026-09-29",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2043,7 +2029,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2057,7 +2043,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2071,7 +2057,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2085,7 +2071,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2099,7 +2085,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2113,7 +2099,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2127,7 +2113,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-21",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2141,7 +2127,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-06",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2155,7 +2141,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-22",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Anthropic",
@@ -2169,7 +2155,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-19",
-   "openDate": "2026-11-30"
+   "openDate": "2026-12-01"
   },
   {
    "회사": "Notion",
@@ -2338,20 +2324,6 @@
    "new": false,
    "found": "2026-11-30",
    "openDate": "2026-11-30"
-  },
-  {
-   "회사": "OpenAI",
-   "플랫폼": "global",
-   "title": "Enablement Lead, Knowledge Work",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-10-14",
-   "openDate": "2026-10-14"
   },
   {
    "회사": "OpenAI",

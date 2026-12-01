@@ -1,6 +1,130 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "jobs": [
+    {
+      "id": "jasoseol-106613",
+      "company": "대학내일ES",
+      "title": "STAFF(총무), 마케팅(AE), IT(웹기획자), 카피라이터(CW), 디자이너 인턴/경력 채용",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "PM/서비스기획",
+        "콘텐츠",
+        "홍보/PR"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://univ.careerlink.kr/",
+      "hist": "",
+      "found": "2026-10-07"
+    },
+    {
+      "id": "jasoseol-107206",
+      "company": "존슨앤드존슨",
+      "title": "[Johnson&Johnson MedTech]의료기기 영업사원(Electrophysiology) 채용",
+      "type": "대기업",
+      "roles": [
+        "영업",
+        "고객/CS"
+      ],
+      "start": "2026-11-12",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.careers.jnj.com/en/jobs/r-094006/medtech-clinical-sales-electrophysiology/",
+      "hist": "",
+      "found": "2026-11-13"
+    },
+    {
+      "id": "jasoseol-107255",
+      "company": "신용보증재단중앙회(KOREG)",
+      "title": "2026년 제2차 신입직원(5급) 공개채용",
+      "type": "공기업",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-11-17",
+      "end": "2026-12-01",
+      "endTime": "15:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611160000458&handle=2A1FE6CD14746E9DB3862E135E6D13EABFAF5C59BA582CA2B0C378199E464B97&rf=1",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107286",
+      "company": "카카오뱅크",
+      "title": "고객서비스실 정규직 전환형 인턴",
+      "type": "대기업",
+      "roles": [
+        "기획/전략",
+        "고객/CS",
+        "영업관리"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.kakaobank.com/jobs/272465",
+      "hist": "",
+      "found": "2026-11-19"
+    },
+    {
+      "id": "jasoseol-106579",
+      "company": "NHN Dooray",
+      "title": "ERP 기획 및 운영",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "PM/서비스기획"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4368278317848221368?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Dooray_Tech",
+      "hist": "",
+      "found": "2026-11-21"
+    },
+    {
+      "id": "jasoseol-106580",
+      "company": "NHN",
+      "title": "LLM 기술 개발 (LLM / Agent)",
+      "type": "대기업",
+      "roles": [],
+      "start": "2026-10-01",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4370711607830110861?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Tech",
+      "hist": "",
+      "found": "2026-11-21"
+    },
+    {
+      "id": "jasoseol-107282",
+      "company": "프로텍",
+      "title": "2027년도 신입/경력사원 공개채용",
+      "type": "중견기업",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "2026-11-22",
+      "end": "2026-12-01",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "http://www.saramin.co.kr/zf_user/jobs/view/preview?rec_idx=55595952",
+      "hist": "",
+      "found": "2026-11-23"
+    },
     {
       "id": "jasoseol-106550",
       "company": "가비아",
