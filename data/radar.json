@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T09:08:20.609Z",
+  "collectedAt": "2026-12-02T22:52:28.147Z",
   "errors": {},
   "jobs": [
     {
@@ -964,27 +964,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Head of YouTube Music Partnerships (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/128813564247843526-head-of-youtube-music-partnerships-english-korean",
-      "years": 15,
-      "noLimit": false,
-      "evidence": "15 years of experience in business development, partnerships, or management within the music, digital content, or technology industries.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-02",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n15 years of experience in business development, partnerships, or management within the music, digital content, or technology industries.\nExperience in a leadership role, managing teams and working with executives in the music industry.\nExperience with commercial agreements, digital music licensing agreements, agreements and support of multi-territorial licensing entities.\nAbility to communicate fluently in English and Korean to engage with clients in the region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Strategic Agency Manager (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -1042,27 +1021,6 @@
       "fit": false,
       "firstSeen": "2026-11-03",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n6 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Outcome Customer Engineer, Google Cloud (Korean, English)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/88960528348521158-outcome-customer-engineer-google-cloud-korean-english",
-      "years": 6,
-      "noLimit": false,
-      "evidence": "6 years of experience with cloud native architecture in a customer-facing or support role.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-02",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n6 years of experience with cloud native architecture in a customer-facing or support role.\nExperience in deployment planning, orchestration, or change management.\nExperience in programming languages, debugging, or systems design.\nExperience engaging with, presenting to, or influencing technical stakeholders or executive leaders.\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",

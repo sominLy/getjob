@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "jobs": [
+    {
+      "id": "jasoseol-107195",
+      "company": "하이트진로음료",
+      "title": "신입 및 경력 채용",
+      "type": "대기업",
+      "roles": [
+        "기획/전략",
+        "영업관리",
+        "영업",
+        "브랜드",
+        "마케팅",
+        "MD"
+      ],
+      "start": "2026-11-12",
+      "end": "2026-12-02",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://hitejinrobeverage.ninehire.site/",
+      "hist": "",
+      "found": "2026-11-13"
+    },
+    {
+      "id": "jasoseol-107300",
+      "company": "현대퓨처넷",
+      "title": "2027년 상반기 신입/경력 채용",
+      "type": "대기업",
+      "roles": [
+        "마케팅",
+        "홍보/PR",
+        "MD",
+        "기획/전략",
+        "콘텐츠",
+        "PM/서비스기획",
+        "영업관리"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-02",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.ehyundai.com/",
+      "hist": "",
+      "found": "2026-11-19"
+    },
+    {
+      "id": "jasoseol-107307",
+      "company": "우미건설",
+      "title": "2027년 대졸 신입사원 채용",
+      "type": "중견기업",
+      "roles": [
+        "PM/서비스기획",
+        "기획/전략"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-12-02",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://woomi.recruiter.co.kr/career/jobs/134409",
+      "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "jasoseol-107311",
+      "company": "경신전선",
+      "title": "2026년 4분기 부문별 신입/경력사원 채용",
+      "type": "중견기업",
+      "roles": [
+        "HR/인사"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-12-02",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://kyungshin.recruiter.co.kr/career/home",
+      "hist": "",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "linkareer-366036",
+      "company": "팀모먼트",
+      "title": "글로벌 B2B 영업 (신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-02",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/366036",
+      "hist": "",
+      "found": "2026-11-21"
+    },
     {
       "id": "jasoseol-106613",
       "company": "대학내일ES",

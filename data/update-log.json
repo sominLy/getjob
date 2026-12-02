@@ -23488,7 +23488,94 @@
    "archiveTotal": 535,
    "preds": 359,
    "compTotal": 537
+  },
+  {
+   "date": "2026-12-03",
+   "added": [
+    {
+     "id": "linkareer-368633",
+     "company": "LG에너지솔루션",
+     "title": "2026년 하반기(12월) 영업·마케팅(일본 담당) 신입사원 수시채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-16",
+     "url": "https://linkareer.com/activity/368633"
+    },
+    {
+     "id": "linkareer-368631",
+     "company": "울산과학기술원",
+     "title": "2026년 제4차 직원 채용 공고",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-16",
+     "url": "https://linkareer.com/activity/368631"
+    },
+    {
+     "id": "linkareer-368625",
+     "company": "리멤버앤컴퍼니",
+     "title": "커뮤니티 Growth Manager",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2027-03-02",
+     "url": "https://linkareer.com/activity/368625"
+    },
+    {
+     "id": "global-openai-0e20ba5f-3920-45fc-ad9c-",
+     "company": "OpenAI",
+     "title": "Applied AI Engineer, Startups (Korean-speaking) · Go To Mark",
+     "roles": [],
+     "end": "",
+     "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-107195",
+     "company": "하이트진로음료",
+     "end": "2026-12-02"
+    },
+    {
+     "id": "jasoseol-107300",
+     "company": "현대퓨처넷",
+     "end": "2026-12-02"
+    },
+    {
+     "id": "jasoseol-107307",
+     "company": "우미건설",
+     "end": "2026-12-02"
+    },
+    {
+     "id": "jasoseol-107311",
+     "company": "경신전선",
+     "end": "2026-12-02"
+    },
+    {
+     "id": "linkareer-366036",
+     "company": "팀모먼트",
+     "end": "2026-12-02"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Program Manager (29CM 커머스)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/227399"
+    },
+    {
+     "company": "아고다",
+     "title": "Social Media & Content Manager (Korean)",
+     "url": "https://job-boards.greenhouse.io/agoda/jobs/8437465"
+    }
+   ],
+   "total": 276,
+   "archiveTotal": 540,
+   "preds": 358,
+   "compTotal": 537
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
