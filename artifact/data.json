@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-01T22:50:37.546067+00:00",
+ "collectedAt": "2026-12-02T09:06:33.302684+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -152,7 +152,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-01",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
@@ -788,8 +788,8 @@
   {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
-   "title": "T&A 호주 사업개발 매니저",
-   "career": "-",
+   "title": "T&A 미주/대양주 사업개발 매니저",
+   "career": "경력무관",
    "emp": "정규직",
    "due": "상시",
    "link": "https://myrealtrip.career.greetinghr.com/ko/o/242599",
@@ -1068,20 +1068,6 @@
   {
    "회사": "무신사",
    "플랫폼": "greetinghr",
-   "title": "Associate MD (트렌드상품 & IP 기획)",
-   "career": "-",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://www.musinsacareers.com/ko/o/242947",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-11-18",
-   "new": false,
-   "found": "2026-11-04"
-  },
-  {
-   "회사": "무신사",
-   "플랫폼": "greetinghr",
    "title": "K-POP 파트너십 마케터",
    "career": "경력 1년~",
    "emp": "정규직",
@@ -1348,7 +1334,7 @@
   {
    "회사": "와디즈",
    "플랫폼": "greetinghr",
-   "title": "그로스 프로덕트 운영 인턴",
+   "title": "그로스(CRM) 프로덕트 운영 인턴",
    "career": "경력무관",
    "emp": "인턴",
    "due": "2026-12-07",
@@ -1586,20 +1572,6 @@
   {
    "회사": "팀스파르타",
    "플랫폼": "greetinghr",
-   "title": "B2G 사업운영 매니저 (미래내일 일경험 사업)",
-   "career": "경력 1년~3",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://career.spartaclub.kr/ko/o/239236",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-10-01",
-   "new": false,
-   "found": "2026-10-01"
-  },
-  {
-   "회사": "팀스파르타",
-   "플랫폼": "greetinghr",
    "title": "Sales Operation Manager 채용연계형 인턴",
    "career": "경력 0년~1",
    "emp": "인턴",
@@ -1652,6 +1624,20 @@
    "openDate": "2026-09-09",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "하이브",
+   "플랫폼": "greetinghr",
+   "title": "[HYBE Global Label Services] 카탈로그(구보 음반/음원) 기획",
+   "career": "경력 1년~5",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://careers.hybecorp.com/ko/o/247099",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-02",
+   "new": true,
+   "found": "2026-12-02"
   },
   {
    "회사": "하이브",
@@ -1776,20 +1762,6 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-07-21",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "하이브",
-   "플랫폼": "greetinghr",
-   "title": "[BIGHIT MUSIC] 콘텐츠기획(영상콘텐츠제작) (CORTIS 담당)*",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://careers.hybecorp.com/ko/o/202103",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-02-10",
    "new": false,
    "found": "2026-10-03"
   },
@@ -1958,7 +1930,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-11-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-01"
   },
   {
