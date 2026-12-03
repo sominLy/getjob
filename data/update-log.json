@@ -23630,7 +23630,35 @@
    "archiveTotal": 517,
    "preds": 358,
    "compTotal": 536
+  },
+  {
+   "date": "2026-12-04",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-107301",
+     "company": "어플라이드 머티어리얼즈 코리아",
+     "end": "2026-12-03"
+    },
+    {
+     "id": "linkareer-367628",
+     "company": "남양유업",
+     "end": "2026-12-03"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "세일즈포스",
+     "title": "Customer Success Manager",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Korea-Republic-of---Seoul/Customer-Success-Manager_JR369591"
+    }
+   ],
+   "total": 277,
+   "archiveTotal": 519,
+   "preds": 358,
+   "compTotal": 535
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-03T13:34:21.201375+00:00",
+ "collectedAt": "2026-12-03T22:50:26.477946+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -1454,7 +1454,7 @@
    "cat": "운영·오퍼레이션",
    "intern": true,
    "openDate": "2026-12-03",
-   "new": true,
+   "new": false,
    "found": "2026-12-03"
   },
   {
@@ -2468,20 +2468,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Customer Engineer, Google Cloud (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/110340509670482630",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-10-19",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Strategic Partner Manager (Fixed-Term Contract) (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2561,20 +2547,6 @@
    "intern": false,
    "new": false,
    "found": "2026-11-23",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Customer Engineer, Digital Native, Google Cloud (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/124964929953243846",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-03",
    "openDate": ""
   },
   {
