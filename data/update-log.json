@@ -23529,6 +23529,36 @@
      "roles": [],
      "end": "",
      "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e"
+    },
+    {
+     "id": "linkareer-368930",
+     "company": "홍천엠앤티",
+     "title": "요은글로벌 K-뷰티 동남아시아 해외영업 주니어 담당자 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-03-03",
+     "url": "https://linkareer.com/activity/368930"
+    },
+    {
+     "id": "linkareer-368898",
+     "company": "아이패밀리에스씨",
+     "title": "[국내사업팀] 온라인 & 자사몰 MD (신입 ~ 3년 미만)",
+     "roles": [
+      "MD"
+     ],
+     "end": "2026-12-17",
+     "url": "https://linkareer.com/activity/368898"
+    },
+    {
+     "id": "linkareer-368892",
+     "company": "엘리스그룹",
+     "title": "프로덕트 매니저",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2027-03-03",
+     "url": "https://linkareer.com/activity/368892"
     }
    ],
    "archived": [
@@ -23569,12 +23599,37 @@
      "company": "아고다",
      "title": "Social Media & Content Manager (Korean)",
      "url": "https://job-boards.greenhouse.io/agoda/jobs/8437465"
+    },
+    {
+     "company": "컬리",
+     "title": "컬리N마트 온사이트마케팅 매니저",
+     "url": "https://kurly.career.greetinghr.com/ko/o/247381"
+    },
+    {
+     "company": "스푼랩스",
+     "title": "[Vigloo Studio] Creator Marketing Manager (3년 이상)",
+     "url": "https://spoonradio.career.greetinghr.com/ko/o/246286"
+    },
+    {
+     "company": "하이브",
+     "title": "[PLEDIS Entertainment] 의전PM",
+     "url": "https://careers.hybecorp.com/ko/o/247380"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 오프라인 결제환경 개선 프로젝트 현장 운영 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/247386"
+    },
+    {
+     "company": "42dot",
+     "title": "Senior Business Development Manager (OEM Business)",
+     "url": "https://jobs.ashbyhq.com/42dot/c55f1a6c-e9c0-4b52-a8dc-24b9bdce9eff"
     }
    ],
-   "total": 276,
-   "archiveTotal": 540,
+   "total": 279,
+   "archiveTotal": 517,
    "preds": 358,
-   "compTotal": 537
+   "compTotal": 536
   }
  ],
  "updated": "2026-12-03"

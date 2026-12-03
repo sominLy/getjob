@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -10182,6 +10182,57 @@
       "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
       "hist": "Applied AI Engineer, Startups (Korean-speaking) · Go To Market",
       "found": "2026-12-02"
+    },
+    {
+      "id": "linkareer-368930",
+      "company": "홍천엠앤티",
+      "title": "요은글로벌 K-뷰티 동남아시아 해외영업 주니어 담당자 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-03",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368930",
+      "hist": "",
+      "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-368898",
+      "company": "아이패밀리에스씨",
+      "title": "[국내사업팀] 온라인 & 자사몰 MD (신입 ~ 3년 미만)",
+      "type": "",
+      "roles": [
+        "MD"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368898",
+      "hist": "",
+      "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-368892",
+      "company": "엘리스그룹",
+      "title": "프로덕트 매니저",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2027-03-03",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368892",
+      "hist": "",
+      "found": "2026-12-03"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T22:52:28.147Z",
+  "collectedAt": "2026-12-03T13:36:04.008Z",
   "errors": {},
   "jobs": [
     {
@@ -81,7 +81,6 @@
         "프로덕트 기획"
       ],
       "reqs": [
-        "금융 도메인",
         "B2B"
       ],
       "bucket": "senior",
@@ -600,6 +599,28 @@
       "fit": false,
       "firstSeen": "2026-10-28",
       "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\nExperience in product implementations, technical solutions consulting, or technical sales.\nExperience troubleshooting technical issues for internal/external partners or customers.\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Account Strategist, Google Customer Solutions (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Early",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/74963243889500870-account-strategist-google-customer-solutions-english-korean",
+      "years": 2,
+      "noLimit": false,
+      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
+      "roles": [
+        "솔루션·컨설팅",
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "junior",
+      "fit": false,
+      "firstSeen": "2026-12-03",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently in order to interact in this customer-facing role.\n"
     },
     {
       "source": "google",
