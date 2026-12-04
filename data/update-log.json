@@ -23658,7 +23658,130 @@
    "archiveTotal": 519,
    "preds": 358,
    "compTotal": 535
+  },
+  {
+   "date": "2026-12-05",
+   "added": [
+    {
+     "id": "linkareer-369252",
+     "company": "한국능률협회컨설팅",
+     "title": "정부정책 컨설팅 프로젝트 운영지원(BA) 모집",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-12",
+     "url": "https://linkareer.com/activity/369252"
+    },
+    {
+     "id": "linkareer-369235",
+     "company": "(주)유어유니콘",
+     "title": "[크런틴] MD 신입 채용",
+     "roles": [
+      "마케팅",
+      "MD"
+     ],
+     "end": "2027-03-04",
+     "url": "https://linkareer.com/activity/369235"
+    },
+    {
+     "id": "linkareer-369229",
+     "company": "경신홀딩스",
+     "title": "2026년 부문별 신입/경력사원 채용",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-17",
+     "url": "https://linkareer.com/activity/369229"
+    },
+    {
+     "id": "global-google-106511049988940486",
+     "company": "Google",
+     "title": "Customer Engineer, Google Cloud (English, Korean)",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-107097",
+     "company": "이삼오구",
+     "end": "2026-12-04"
+    },
+    {
+     "id": "jasoseol-107318",
+     "company": "한국교통안전공단(KOTSA)",
+     "end": "2026-12-04"
+    },
+    {
+     "id": "jasoseol-107324",
+     "company": "한국원자력안전기술원(KINS)",
+     "end": "2026-12-04"
+    },
+    {
+     "id": "jasoseol-107334",
+     "company": "카카오뱅크",
+     "end": "2026-12-04"
+    },
+    {
+     "id": "jasoseol-107189",
+     "company": "와이씨",
+     "end": "2026-12-04"
+    },
+    {
+     "id": "linkareer-366797",
+     "company": "유한킴벌리",
+     "end": "2026-12-04"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Product Manager (Global)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/247438"
+    },
+    {
+     "company": "컬리",
+     "title": "생활 MD (가전)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/247423"
+    },
+    {
+     "company": "메가스터디교육",
+     "title": "[경영지원] 유초중 온라인 사업 결산 담당자 채용",
+     "url": "https://megastudyedu.career.greetinghr.com/ko/o/247454"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 상생사업 업무 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/247470"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 오프라인결제 마케팅 업무 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/247435"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 서비스 마케팅 업무 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/247419"
+    },
+    {
+     "company": "Snowflake",
+     "title": "Snr Commercial Account Executive",
+     "url": "https://jobs.ashbyhq.com/snowflake/7103f9e3-2019-4c5f-a659-793908b078e6"
+    },
+    {
+     "company": "Snowflake",
+     "title": "Commercial Account Executive",
+     "url": "https://jobs.ashbyhq.com/snowflake/6fe7501a-aecb-426d-a3ce-ad482909395c"
+    }
+   ],
+   "total": 275,
+   "archiveTotal": 506,
+   "preds": 359,
+   "compTotal": 539
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

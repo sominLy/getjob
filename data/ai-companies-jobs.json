@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "구글/앤스로픽/노션/OpenAI 서울 오피스 공고 전체(직무·경력 무관).",
   "jobs": [
     {
@@ -196,6 +196,14 @@
     },
     {
       "company": "OpenAI",
+      "title": "Enablement Lead",
+      "location": "Seoul, South Korea",
+      "department": "Go To Market",
+      "url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
+      "updated": "2026-12-04"
+    },
+    {
+      "company": "OpenAI",
       "title": "Strategic Partnerships Manager, Korea",
       "location": "Seoul, South Korea",
       "department": "Partnerships",
@@ -233,6 +241,14 @@
       "department": "Go To Market",
       "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
       "updated": "2026-12-02"
+    },
+    {
+      "company": "Google",
+      "title": "Customer Engineer, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
+      "updated": ""
     },
     {
       "company": "Google",
@@ -360,14 +376,6 @@
       "location": "Seoul, South Korea",
       "department": "",
       "url": "https://www.google.com/about/careers/applications/jobs/results/139638833896399558",
-      "updated": ""
-    },
-    {
-      "company": "Google",
-      "title": "Measurement Specialist, Large Customer Sales",
-      "location": "Seoul, South Korea",
-      "department": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/105180448719545030",
       "updated": ""
     }
   ]

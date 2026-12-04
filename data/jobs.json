@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -201,7 +201,6 @@
       "source": "자체 채용페이지",
       "url": "",
       "hist": "25년 하반기 9월~10/1 (PB·IB·홀세일·리서치·디지털서비스기획·PF)",
-      "doneBy": "jasoseol-106211",
       "doneAt": "2026-10-19"
     },
     {
@@ -3973,26 +3972,6 @@
       "found": "2026-11-10"
     },
     {
-      "id": "jasoseol-107097",
-      "company": "이삼오구",
-      "title": "2359 MARKETER INTERNSHIP RUN-N-UP",
-      "type": "",
-      "roles": [
-        "마케팅",
-        "콘텐츠",
-        "MD",
-        "영업관리"
-      ],
-      "start": "2026-11-09",
-      "end": "2026-12-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://runup.2359.kr/",
-      "hist": "",
-      "found": "2026-11-10"
-    },
-    {
       "id": "jasoseol-107142",
       "company": "아주산업",
       "title": "2026년 모듈러사업팀 생산관리 매니저 채용",
@@ -4538,44 +4517,6 @@
       "found": "2026-11-20"
     },
     {
-      "id": "jasoseol-107318",
-      "company": "한국교통안전공단(KOTSA)",
-      "title": "2026년 제5차 기간제근로자 통합채용",
-      "type": "공기업",
-      "roles": [
-        "고객/CS",
-        "기획/전략",
-        "HR/인사",
-        "홍보/PR"
-      ],
-      "start": "2026-11-19",
-      "end": "2026-12-04",
-      "endTime": "10:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kotsa1.career.co.kr/",
-      "hist": "",
-      "found": "2026-11-20"
-    },
-    {
-      "id": "jasoseol-107324",
-      "company": "한국원자력안전기술원(KINS)",
-      "title": "2027년도 상반기 정규직 직원 채용",
-      "type": "공기업",
-      "roles": [
-        "PM/서비스기획",
-        "기획/전략"
-      ],
-      "start": "2026-11-19",
-      "end": "2026-12-04",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kins.recruiter.co.kr/",
-      "hist": "",
-      "found": "2026-11-20"
-    },
-    {
       "id": "global-anthropic-5474013008",
       "company": "Anthropic",
       "type": "외국계",
@@ -4587,23 +4528,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
       "hist": "Sales Director  · Sales",
       "found": "2026-11-19"
-    },
-    {
-      "id": "jasoseol-107334",
-      "company": "카카오뱅크",
-      "title": "AI 프로덕트 디자이너 (채용연계형 인턴)",
-      "type": "대기업",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "2026-11-20",
-      "end": "2026-12-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.kakaobank.com/jobs/273021",
-      "hist": "",
-      "found": "2026-11-21"
     },
     {
       "id": "jasoseol-107335",
@@ -4691,30 +4615,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
       "hist": "Manager, Applied AI Architect · Applied AI",
       "found": "2026-11-21"
-    },
-    {
-      "id": "jasoseol-107189",
-      "company": "와이씨",
-      "title": "2026년 하반기 신입사원 공개채용",
-      "type": "중견기업",
-      "roles": [
-        "고객/CS",
-        "영업",
-        "브랜드",
-        "콘텐츠",
-        "마케팅",
-        "MD",
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-11-22",
-      "end": "2026-12-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://yc-exicon-semcnsgroup.recruiter.co.kr/career/jobs/134118",
-      "hist": "",
-      "found": "2026-11-23"
     },
     {
       "id": "jasoseol-107293",
@@ -9709,23 +9609,6 @@
       "found": "2026-11-23"
     },
     {
-      "id": "linkareer-366797",
-      "company": "유한킴벌리",
-      "title": "유아용품마케팅팀 Brand & Product Manager 신입/경력 채용",
-      "type": "",
-      "roles": [
-        "브랜드"
-      ],
-      "start": "",
-      "end": "2026-12-04",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/366797",
-      "hist": "",
-      "found": "2026-11-25"
-    },
-    {
       "id": "linkareer-366781",
       "company": "대한장애인체육회",
       "title": "2026년 제4차 채용",
@@ -10197,6 +10080,71 @@
       "url": "https://linkareer.com/activity/368892",
       "hist": "",
       "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-369252",
+      "company": "한국능률협회컨설팅",
+      "title": "정부정책 컨설팅 프로젝트 운영지원(BA) 모집",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-12",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369252",
+      "hist": "",
+      "found": "2026-12-05"
+    },
+    {
+      "id": "linkareer-369235",
+      "company": "(주)유어유니콘",
+      "title": "[크런틴] MD 신입 채용",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "MD"
+      ],
+      "start": "",
+      "end": "2027-03-04",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369235",
+      "hist": "",
+      "found": "2026-12-05"
+    },
+    {
+      "id": "linkareer-369229",
+      "company": "경신홀딩스",
+      "title": "2026년 부문별 신입/경력사원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "11:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369229",
+      "hist": "",
+      "found": "2026-12-05"
+    },
+    {
+      "id": "global-google-106511049988940486",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
+      "hist": "Customer Engineer, Google Cloud (English, Korean)",
+      "found": "2026-12-04"
     }
   ]
 }

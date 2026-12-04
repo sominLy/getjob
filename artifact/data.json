@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-03T22:50:26.477946+00:00",
+ "collectedAt": "2026-12-04T19:46:02.693019+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -130,6 +130,20 @@
   {
    "회사": "BAT",
    "플랫폼": "greetinghr",
+   "title": "[인턴] 콘텐츠 매니저 (체험형)",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://bat.career.greetinghr.com/ko/o/177553",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-04",
+   "new": true,
+   "found": "2026-12-04"
+  },
+  {
+   "회사": "BAT",
+   "플랫폼": "greetinghr",
    "title": "[인턴] 인플루언서 마케터 (정규직 전환형)",
    "career": "-",
    "emp": "인턴",
@@ -168,20 +182,6 @@
    "openDate": "2026-11-26",
    "new": false,
    "found": "2026-11-26"
-  },
-  {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
-   "title": "HR 인력운영 담당자 (계약직)",
-   "career": "경력 1년~",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/244636",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-11-13",
-   "new": false,
-   "found": "2026-11-13"
   },
   {
    "회사": "CJ올리브영",
@@ -592,20 +592,6 @@
   {
    "회사": "넛지헬스케어",
    "플랫폼": "greetinghr",
-   "title": "[캐시워크] 콘텐츠/CRM마케팅 채용전환형 인턴",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://cashwalk12.career.greetinghr.com/ko/o/234579",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-08-26",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "넛지헬스케어",
-   "플랫폼": "greetinghr",
    "title": "[캐시워크] 퍼포먼스마케팅 채용전환형 인턴",
    "career": "신입",
    "emp": "인턴",
@@ -744,20 +730,6 @@
    "found": "2026-11-09"
   },
   {
-   "회사": "뤼튼",
-   "플랫폼": "greetinghr",
-   "title": "Content Translator (캬라푸)",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.wrtn.io/ko/o/238229",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-09-22",
-   "new": false,
-   "found": "2026-09-29"
-  },
-  {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
    "title": "T&A실 유럽팀 사업개발 매니저",
@@ -802,7 +774,7 @@
   {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
-   "title": "패키지실 사업개발(신사업) 매니저",
+   "title": "패키지실 국내PB팀 사업개발 매니저",
    "career": "-",
    "emp": "정규직",
    "due": "상시",
@@ -1306,6 +1278,20 @@
   {
    "회사": "에코마케팅",
    "플랫폼": "greetinghr",
+   "title": "마케팅 영상 크리에이터 채용",
+   "career": "경력무관",
+   "emp": "-",
+   "due": "상시",
+   "link": "https://career.echomarketing.co.kr/ko/o/247493",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-04",
+   "new": true,
+   "found": "2026-12-04"
+  },
+  {
+   "회사": "에코마케팅",
+   "플랫폼": "greetinghr",
    "title": "퍼포먼스 마케터 인턴/신입 채용",
    "career": "경력무관",
    "emp": "-",
@@ -1442,6 +1428,34 @@
    "openDate": "2026-10-16",
    "new": false,
    "found": "2026-10-16"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
+   "title": "[어시스턴트] 오프라인결제 마케팅 업무 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/247435",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-04",
+   "new": true,
+   "found": "2026-12-04"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
+   "title": "[어시스턴트] 서비스 마케팅 업무 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/247419",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-04",
+   "new": true,
+   "found": "2026-12-04"
   },
   {
    "회사": "카카오페이",
@@ -1694,20 +1708,6 @@
    "openDate": "2026-09-02",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "하이브",
-   "플랫폼": "greetinghr",
-   "title": "[BIGHIT MUSIC] 콘텐츠기획(영상콘텐츠제작) (BTS 담당)*",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://careers.hybecorp.com/ko/o/231174",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-11-26",
-   "new": false,
-   "found": "2026-11-27"
   },
   {
    "회사": "하이브",
@@ -2272,6 +2272,20 @@
   {
    "회사": "OpenAI",
    "플랫폼": "global",
+   "title": "Enablement Lead",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-04",
+   "openDate": "2026-12-04"
+  },
+  {
+   "회사": "OpenAI",
+   "플랫폼": "global",
    "title": "Strategic Partnerships Manager, Korea",
    "career": "-",
    "emp": "-",
@@ -2338,6 +2352,20 @@
    "new": false,
    "found": "2026-12-02",
    "openDate": "2026-12-02"
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Customer Engineer, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-04",
+   "openDate": ""
   },
   {
    "회사": "Google",
@@ -2561,20 +2589,6 @@
    "intern": false,
    "new": false,
    "found": "2026-11-25",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Measurement Specialist, Large Customer Sales",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/105180448719545030",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-26",
    "openDate": ""
   }
  ]
