@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-04T19:46:02.693019+00:00",
+ "collectedAt": "2026-12-05T19:22:07.706422+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -138,7 +138,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-04",
-   "new": true,
+   "new": false,
    "found": "2026-12-04"
   },
   {
@@ -1286,7 +1286,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-04",
-   "new": true,
+   "new": false,
    "found": "2026-12-04"
   },
   {
@@ -1440,7 +1440,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-04",
-   "new": true,
+   "new": false,
    "found": "2026-12-04"
   },
   {
@@ -1454,7 +1454,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-04",
-   "new": true,
+   "new": false,
    "found": "2026-12-04"
   },
   {
@@ -2279,7 +2279,7 @@
    "link": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-04",
    "openDate": "2026-12-04"
   },
@@ -2363,7 +2363,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-04",
    "openDate": ""
   },

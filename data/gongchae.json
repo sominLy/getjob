@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "rules": "공채 판별·직무별 JD·전략 신호는 scripts/build-gongchae.mjs 참고",
  "groups": [
   {
@@ -742,7 +742,7 @@
    "jdSource": "공고문 이미지 글자 인식",
    "oneOnly": false,
    "revenue": null,
-   "pastTracks": 8,
+   "pastTracks": 7,
    "tracks": [
     {
      "name": "국내외 마케팅 (채용연계형 인턴)",
