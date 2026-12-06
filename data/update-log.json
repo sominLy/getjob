@@ -23798,7 +23798,84 @@
    "archiveTotal": 498,
    "preds": 359,
    "compTotal": 537
+  },
+  {
+   "date": "2026-12-07",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-107216",
+     "company": "에르메스코리아",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107223",
+     "company": "모비데이즈",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107202",
+     "company": "화신",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107268",
+     "company": "퍼블릭보이드",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107271",
+     "company": "퍼블릭보이드",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-365812",
+     "company": "한국석유공업",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107330",
+     "company": "팀제이커브",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "jasoseol-107333",
+     "company": "OK금융그룹",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-366477",
+     "company": "에프앤자산평가",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-366475",
+     "company": "SFA반도체",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-366447",
+     "company": "현대종합금속",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-367079",
+     "company": "현대종합금속",
+     "end": "2026-12-06"
+    },
+    {
+     "id": "linkareer-367967",
+     "company": "현대드림투어",
+     "end": "2026-12-06"
+    }
+   ],
+   "removed": [],
+   "compNew": [],
+   "total": 261,
+   "archiveTotal": 495,
+   "preds": 359,
+   "compTotal": 521
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

@@ -1,6 +1,242 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "jobs": [
+    {
+      "id": "jasoseol-107216",
+      "company": "에르메스코리아",
+      "title": "2026 Hermes Retail Management Trainee 채용",
+      "type": "중견기업",
+      "roles": [
+        "영업",
+        "영업관리",
+        "HR/인사",
+        "MD",
+        "마케팅"
+      ],
+      "start": "2026-11-15",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://talents.hermes.com/ko/sites/CX/pages/170044?utm_source=js&utm_medium=popular&utm_campaign=hermes_korea_2026",
+      "hist": "",
+      "found": "2026-11-16"
+    },
+    {
+      "id": "jasoseol-107223",
+      "company": "모비데이즈",
+      "title": "36기 인턴십 12개 직무 모집 (채용연계형)",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "기획/전략",
+        "영업",
+        "PM/서비스기획",
+        "HR/인사"
+      ],
+      "start": "2026-11-15",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://intern.mobidays.com/?utm_source=jasoseol&utm_medium=job_board&utm_campaign=intern36",
+      "hist": "",
+      "found": "2026-11-16"
+    },
+    {
+      "id": "jasoseol-107202",
+      "company": "화신",
+      "title": "2026 하반기 신입(채용연계형인턴) & 경력 채용",
+      "type": "중견기업",
+      "roles": [
+        "영업",
+        "마케팅",
+        "기획/전략"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://hwashin.ninehire.site/",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107268",
+      "company": "퍼블릭보이드",
+      "title": "[bite] BL/로맨스 AI 숏폼 드라마 제작자 (풀재택)",
+      "type": "",
+      "roles": [],
+      "start": "2026-11-16",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55591231",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "jasoseol-107271",
+      "company": "퍼블릭보이드",
+      "title": "용용사주 크리에이티브 마케터",
+      "type": "",
+      "roles": [
+        "콘텐츠",
+        "마케팅"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55590817",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "linkareer-365812",
+      "company": "한국석유공업",
+      "title": "KP한석화학 케미칼사업부 영업직 채용(신입 및 경력)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/365812",
+      "hist": "",
+      "found": "2026-11-20"
+    },
+    {
+      "id": "jasoseol-107330",
+      "company": "팀제이커브",
+      "title": "공채 1기 AX 프로젝트 매니저 신입 모집",
+      "type": "",
+      "roles": [
+        "PM/서비스기획",
+        "기획/전략"
+      ],
+      "start": "2026-11-22",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://fci8mu63.ninehire.site/job_posting/DSTpiRXB",
+      "hist": "",
+      "found": "2026-11-23"
+    },
+    {
+      "id": "jasoseol-107333",
+      "company": "OK금융그룹",
+      "title": "2026 AI Native 채용형 인턴 공개모집",
+      "type": "금융",
+      "roles": [
+        "PM/서비스기획",
+        "금융/심사",
+        "영업",
+        "마케팅",
+        "기획/전략",
+        "HR/인사"
+      ],
+      "start": "2026-11-22",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.okfngroup.com/ko/o/245190",
+      "hist": "",
+      "found": "2026-11-23"
+    },
+    {
+      "id": "linkareer-366477",
+      "company": "에프앤자산평가",
+      "title": "평가사업본부(주식파생실, 금리파생실) 정규직 채용(~12/06)",
+      "type": "",
+      "roles": [
+        "금융/심사"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/366477",
+      "hist": "",
+      "found": "2026-11-24"
+    },
+    {
+      "id": "linkareer-366475",
+      "company": "SFA반도체",
+      "title": "[공채] 2026년 5차 수시채용_20개 부문 (12월 6일 마감)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/366475",
+      "hist": "",
+      "found": "2026-11-24"
+    },
+    {
+      "id": "linkareer-366447",
+      "company": "현대종합금속",
+      "title": "본사 수출영업(유럽) 신입사원 모집",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/366447",
+      "hist": "",
+      "found": "2026-11-24"
+    },
+    {
+      "id": "linkareer-367079",
+      "company": "현대종합금속",
+      "title": "본사 수출영업부(러시아) 신입사원 모집",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367079",
+      "hist": "",
+      "found": "2026-11-26"
+    },
+    {
+      "id": "linkareer-367967",
+      "company": "현대드림투어",
+      "title": "2027년 정규직 신입사원 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-06",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367967",
+      "hist": "",
+      "found": "2026-12-01"
+    },
     {
       "id": "jasoseol-106586",
       "company": "NHN Cloud",
@@ -8383,294 +8619,6 @@
       "url": "https://careers.kimchang.com/ko/guide/index.kc?category=H",
       "hist": "",
       "found": "2026-11-18"
-    },
-    {
-      "id": "jasoseol-106484",
-      "company": "한진",
-      "type": "대기업",
-      "roles": [
-        "영업",
-        "영업관리"
-      ],
-      "start": "2026-10-01",
-      "end": "2026-10-21",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.hanjin.com/kor/CMS/RecruitMgr/view.do?mCode=MN052&recruit_seq=146",
-      "hist": "",
-      "found": "2026-10-01",
-      "title": "2027 신입사원 채용"
-    },
-    {
-      "id": "jasoseol-106541",
-      "company": "휴온스메디텍",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "고객/CS",
-        "브랜드",
-        "마케팅"
-      ],
-      "start": "2026-09-30",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://huonsgroup.recruiter.co.kr/career/home",
-      "hist": "",
-      "found": "2026-10-01",
-      "title": "[휴온스그룹] 10월 각 부문 신입 및 경력직 모집"
-    },
-    {
-      "id": "jasoseol-106595",
-      "company": "부산항만공사",
-      "title": "체험형 청년인턴 채용 공고",
-      "type": "공기업",
-      "roles": [],
-      "start": "2026-10-13",
-      "end": "2026-10-21",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610060001458&handle=554F91A1730BEDA2E593D44ED8B53F8903D2F73F657219C2DF884FB43B422320",
-      "hist": "",
-      "found": "2026-10-07"
-    },
-    {
-      "id": "jasoseol-106614",
-      "company": "코원에너지서비스",
-      "title": "2026년 하반기 대졸 신입사원(G3) 모집",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사",
-        "마케팅",
-        "영업",
-        "영업관리",
-        "고객/CS",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-06",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.skcareers.com/Recruit/Detail/R250858",
-      "hist": "",
-      "found": "2026-10-07"
-    },
-    {
-      "id": "linkareer-355719",
-      "company": "부산도시가스",
-      "type": "",
-      "roles": [
-        "PM/서비스기획",
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/355719",
-      "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106615",
-      "company": "후성코퍼레이션",
-      "title": "2026 하반기 영업팀 채용",
-      "type": "",
-      "roles": [
-        "영업",
-        "영업관리",
-        "고객/CS"
-      ],
-      "start": "2026-10-07",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55224693&view_type=etc",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106621",
-      "company": "DN솔루션즈",
-      "title": "2026 하반기 신입사원 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "마케팅",
-        "브랜드",
-        "MD",
-        "기획/전략"
-      ],
-      "start": "2026-10-08",
-      "end": "2026-10-21",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dnsolutionsrecruit.kr/?utm_source=jasoseol&utm_medium=banner&utm_campaign=2610dnsolutions",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106625",
-      "company": "SK바이오사이언스",
-      "title": "2026 하반기 신입사원 채용",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-10-07",
-      "end": "2026-10-21",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://bit.ly/4hNRFfQ",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106635",
-      "company": "전남도시가스",
-      "title": "2026년 하반기 대졸 신입사원(G3) 모집",
-      "type": "대기업",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "2026-10-06",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262170",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106636",
-      "company": "케이더블유이코리아",
-      "title": "신입 및 경력사원 채용",
-      "type": "",
-      "roles": [
-        "영업관리",
-        "영업",
-        "HR/인사"
-      ],
-      "start": "2026-10-08",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kwe.recruiter.co.kr/career/job",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "jasoseol-106649",
-      "company": "SK이노베이션 E&S",
-      "title": "도시가스사 대졸 신입사원(G3) 모집",
-      "type": "대기업",
-      "roles": [
-        "HR/인사",
-        "마케팅",
-        "영업",
-        "고객/CS",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-08",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.skcareers.com/",
-      "hist": "",
-      "found": "2026-10-09"
-    },
-    {
-      "id": "jasoseol-106626",
-      "company": "기계설비건설공제조합",
-      "title": "2026년도 하반기 신입직원 채용",
-      "type": "공기업",
-      "roles": [
-        "HR/인사",
-        "금융/심사"
-      ],
-      "start": "2026-10-07",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://seolbi.career.greetinghr.com/o/238223",
-      "hist": "",
-      "found": "2026-10-12"
-    },
-    {
-      "id": "jasoseol-106673",
-      "company": "한국수력원자력(KHNP)",
-      "title": "2026년도 제2차 체험형 청년인턴 선발",
-      "type": "공기업",
-      "roles": [
-        "PM/서비스기획",
-        "HR/인사"
-      ],
-      "start": "2026-10-12",
-      "end": "2026-10-21",
-      "endTime": "15:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.khnp.co.kr/recruit/main/index.do",
-      "hist": "",
-      "found": "2026-10-12"
-    },
-    {
-      "id": "jasoseol-106704",
-      "company": "동국제약",
-      "title": "[동국제약] 신입/경력 채용(관리/마케팅/영업/연구 등 모집) ~ 10/21",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-12",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dkpharm.recruiter.co.kr/career/jobs/131088",
-      "hist": "",
-      "found": "2026-10-14"
-    },
-    {
-      "id": "jasoseol-106714",
-      "company": "일화",
-      "title": "신입/경력 사원 모집",
-      "type": "중견기업",
-      "roles": [
-        "영업관리"
-      ],
-      "start": "2026-10-14",
-      "end": "2026-10-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://ilhwa.recruiter.co.kr/career/careers?utm_source=jasoseol&utm_medium=banner&utm_campaign=2610ilhwa",
-      "hist": "",
-      "found": "2026-10-14"
-    },
-    {
-      "id": "jasoseol-106574",
-      "company": "NHN",
-      "title": "개인정보보호",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-10-01",
-      "end": "2026-10-21",
-      "endTime": "13:47",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4148113903310673616?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Corporate",
-      "hist": "",
-      "found": "2026-11-21"
     }
   ]
 }
