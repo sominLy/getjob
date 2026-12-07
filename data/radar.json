@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T19:24:37.154Z",
+  "collectedAt": "2026-12-07T22:52:47.772Z",
   "errors": {},
   "jobs": [
     {
@@ -517,67 +517,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Growth Manager, App Sales (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/132951558273802950-growth-manager-app-sales-english-korean",
-      "years": 2,
-      "noLimit": false,
-      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "junior",
-      "fit": true,
-      "firstSeen": "2026-10-08",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently to communicate in this customer-facing business role.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Industry Head, Lifestyle DTC, LCS (Korean, English)",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/90500171044922054-industry-head-lifestyle-dtc-lcs-korean-english",
-      "years": 11,
-      "noLimit": false,
-      "evidence": "11 years of industry experience in advertising, consultative sales, business development, or IT, or 8 years of experience with an advanced degree.",
-      "roles": [],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-05",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of industry experience in advertising, consultative sales, business development, or IT, or 8 years of experience with an advanced degree.\n\nAbility to communicate in Korean and English fluently to interact with internal and external stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Publisher Solutions Engineer, gTech (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/98185512509940422-publisher-solutions-engineer-gtech-english-korean",
-      "years": null,
-      "noLimit": false,
-      "evidence": "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "open",
-      "fit": false,
-      "firstSeen": "2026-10-28",
-      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\nExperience in product implementations, technical solutions consulting, or technical sales.\nExperience troubleshooting technical issues for internal/external partners or customers.\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Account Strategist, Google Customer Solutions (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Early",
@@ -618,44 +557,6 @@
       "fit": false,
       "firstSeen": "2026-09-17",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Director of Communications, Korea",
-      "location": "Seoul, South Korea",
-      "level": null,
-      "url": "https://www.google.com/about/careers/applications/jobs/results/87092778067993286-director-of-communications-korea",
-      "years": 15,
-      "noLimit": false,
-      "evidence": "15 years of communications experience in a business or consumer media environment.",
-      "roles": [],
-      "reqs": [],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-23",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n15 years of communications experience in a business or consumer media environment.\nExperience building relationships with media, writing external communications, working with social media creators, podcasters and shaping communications strategies.\nExperience serving as a communications partner to senior executives and Korea cross-functional leadership teams.\nExperience leading a team.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Technical Operations Manager, Third-Party Data Centers (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/79231714458510022-technical-operations-manager-thirdparty-data-centers-english-korean",
-      "years": 9,
-      "noLimit": false,
-      "evidence": "9 years of experience in facility operations or facility engineering experience within operations.",
-      "roles": [
-        "운영"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-06",
-      "jd": "Minimum qualifications\nAssociate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.\n9 years of experience in facility operations or facility engineering experience within operations.\nExperience in critical facility operations management and vendor management.\nExperience with electrical (Generators, UPS, battteries, switchgears, STS, ATS), mechanical (Chillers, air-conditioning units, air handling units), and fire systems in mission critical-operations environments.\nAbility to communicate in both English and Korean fluently to work with local and other internal stakeholders.\n"
     },
     {
       "source": "google",
@@ -811,6 +712,27 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "Technical Operations Manager, Third-Party Data Centers (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/88661088597353158-technical-operations-manager-thirdparty-data-centers-english-korean",
+      "years": 9,
+      "noLimit": false,
+      "evidence": "9 years of experience in facility operations or facility engineering experience within operations.",
+      "roles": [
+        "운영"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-07",
+      "jd": "Minimum qualifications\nAssociate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.\n9 years of experience in facility operations or facility engineering experience within operations.\nExperience in critical facility operations management and vendor management.\nExperience with electrical (Generators, UPS, battteries, switchgears, STS, ATS), mechanical (Chillers, air-conditioning units, air handling units), and fire systems in mission critical-operations environments.\nAbility to communicate in both English and Korean fluently to work with local and other internal stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Early",
@@ -848,25 +770,6 @@
       "fit": false,
       "firstSeen": "2026-12-04",
       "jd": "Minimum qualifications\nBachelor's degree in Network Engineering, Telecom Engineering, a related technical field, or equivalent practical experience.\n3 years of experience in Dense Wavelength Division Multiplexing (DWDM) or Transmission Control Protocol/Internet Protocol (TCP/IP) or system design operations methodology.\nAbility to communicate in English and Korean fluently in order to interact with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Performance Specialist (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/94627668976116422-performance-specialist-english-korean",
-      "years": 8,
-      "noLimit": false,
-      "evidence": "8 years of experience in digital media, sales, marketing, or product roles.",
-      "roles": [],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-05",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n8 years of experience in digital media, sales, marketing, or product roles.\nAbility to communicate in English and Korean fluently to engage with clients in the region.\n"
     },
     {
       "source": "google",
@@ -1054,25 +957,6 @@
       "fit": true,
       "firstSeen": "2026-11-30",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of experience in business development, semiconductor supply chain management, partnerships, or hardware operations.\nExperience working with executives, and leading cross-functional hardware or technology projects.\nAbility to communicate in Korean and English fluently to support client relationship management in this region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Account Manager, Large Customer Sales, Commerce",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/84971440033407686-account-manager-large-customer-sales-commerce",
-      "years": 2,
-      "noLimit": false,
-      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [],
-      "bucket": "junior",
-      "fit": false,
-      "firstSeen": "2026-11-06",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to travel for client meetings and training, as needed.\n"
     },
     {
       "source": "google",
@@ -1268,7 +1152,7 @@
       "bucket": "senior",
       "fit": true,
       "firstSeen": "2026-11-09",
-      "jd": "requirements and translate them into technical solutions, ensuring alignment between business objectives and technical implementation\n Serve as the primary technical advisor to enterprise customers across South Korea throughout their Claude adoption journey, from discovery to initial evaluation through deployment. You will need to coordinate internally across multiple teams &amp; stakeholders to drive customer success\n Support customers building with both the Claude API and Claude for Work&nbsp;\n Create and deliver compelling technical content tailored to different audiences across South Korea. You will need to be able to run the gamut from technical deep dives for engineering &amp; development teams up to business value focused conversations with executives\n Guide technical architecture decisions and help customers across South Korea integrate Claude effectively into their existing technology stack\n Help customers develop evaluation frameworks to measure Claude's performance for their specific use cases\n Identify common integration patterns and contribute insights back to our Product and Engineering teams\n Travel occasionally to customer sites for workshops, technical deep dives, and relationship building\n Maintain strong knowledge of the latest developments in LLM capabilities and implementation patterns\n Minimum qualifications\n Experience in technical customer-facing roles such as Solutions Architect, Sales Engineer, or Technical Account Manager\n Native-level Korean fluency and business-level English required\n Experience working with enterprise customers, navigating complex buying cycles involving multiple stakeholders\n Exceptional ability to build relationships with and communicate technical concepts to diverse stakeholders to include C-suite executives, engineering &amp; IT teams, and more\n Strong technical communication skills with the ability to translate customer requirements between technical and business stakeholders\n Preferred qualifications \n 5+ years of relevant experience\n Experience designing scalable cloud architectures and integrating with enterprise systems\n Comfortable with python\n Familiarity with common LLM frameworks and tools or a background in machine learning or data science\n Excitement for engaging in cross-organizational collaboration, working through trade-offs, and balancing competing priorities\n A love of teaching, mentoring, and helping others succeed\n Excellent communication and interpersonal skills, able to convey complicated topics in easily understandable terms to a diverse set of external and internal stakeholders. You enjoy engaging in cross-organizational collaboration, working through trade-offs, and balancing competing priorities\n Passion for thinking creatively about how to use technology in a way that is safe and beneficial, and ultimately furthers the goal of advancing safe AI systems\n Deadline to apply: None. Applications will be reviewed on a rolling basis.\n "
+      "jd": "requirements and translate them into technical solutions, ensuring alignment between business objectives and technical implementation\n Serve as the primary technical advisor to enterprise customers across South Korea throughout their Claude adoption journey, from discovery to initial evaluation through deployment. You will need to coordinate internally across multiple teams &amp; stakeholders to drive customer success\n Support customers building with both the Claude API and Claude for Work&nbsp;\n Create and deliver compelling technical content tailored to different audiences across South Korea. You will need to be able to run the gamut from technical deep dives for engineering &amp; development teams up to business value focused conversations with executives\n Guide technical architecture decisions and help customers across South Korea integrate Claude effectively into their existing technology stack\n Help customers develop evaluation frameworks to measure Claude's performance for their specific use cases\n Identify common integration patterns and contribute insights back to our Product and Engineering teams\n Travel occasionally to customer sites for workshops, technical deep dives, and relationship building\n Maintain strong knowledge of the latest developments in LLM capabilities and implementation patterns\n Minimum qualifications\n Experience in technical customer-facing roles such as Solutions Architect, Sales Engineer, or Technical Account Manager\n Fluent Korean and business-level English required\n Experience working with enterprise customers, navigating complex buying cycles involving multiple stakeholders\n Exceptional ability to build relationships with and communicate technical concepts to diverse stakeholders to include C-suite executives, engineering &amp; IT teams, and more\n Strong technical communication skills with the ability to translate customer requirements between technical and business stakeholders\n Preferred qualifications \n 5+ years of relevant experience\n Experience designing scalable cloud architectures and integrating with enterprise systems\n Comfortable with python\n Familiarity with common LLM frameworks and tools or a background in machine learning or data science\n Excitement for engaging in cross-organizational collaboration, working through trade-offs, and balancing competing priorities\n A love of teaching, mentoring, and helping others succeed\n Excellent communication and interpersonal skills, able to convey complicated topics in easily understandable terms to a diverse set of external and internal stakeholders. You enjoy engaging in cross-organizational collaboration, working through trade-offs, and balancing competing priorities\n Passion for thinking creatively about how to use technology in a way that is safe and beneficial, and ultimately furthers the goal of advancing safe AI systems\n Deadline to apply: None. Applications will be reviewed on a rolling basis.\n "
     },
     {
       "source": "anthropic",

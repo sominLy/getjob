@@ -1,6 +1,161 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "jobs": [
+    {
+      "id": "linkareer-349026",
+      "company": "아정네트웍스",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/349026",
+      "hist": "",
+      "found": "2026-09-08"
+    },
+    {
+      "id": "jasoseol-106645",
+      "company": "앱솔브랩",
+      "title": "글로벌 아마존 MD 인턴 채용",
+      "type": "",
+      "roles": [
+        "MD",
+        "마케팅"
+      ],
+      "start": "2026-10-07",
+      "end": "2026-12-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://celimax.ninehire.site/job_posting/qFKxY021",
+      "hist": "",
+      "found": "2026-10-08"
+    },
+    {
+      "id": "jasoseol-106656",
+      "company": "토스뱅크",
+      "title": "Visual Design Assistant",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-08",
+      "end": "2026-12-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://toss.im/career/job-detail?job_id=7626141003",
+      "hist": "",
+      "found": "2026-10-12"
+    },
+    {
+      "id": "jasoseol-107250",
+      "company": "서울문화재단(SFAC)",
+      "title": "2026년 제3차 직원(기간제계약직) 공개채용",
+      "type": "공기업",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-11-27",
+      "end": "2026-12-07",
+      "endTime": "17:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://jobiss.co.kr/sfac/main.php",
+      "hist": "",
+      "found": "2026-11-17"
+    },
+    {
+      "id": "jasoseol-107280",
+      "company": "토스뱅크",
+      "title": "HR Planning Manager (~12/7)",
+      "type": "대기업",
+      "roles": [
+        "HR/인사"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-12-07",
+      "endTime": "23:50",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://toss.im/career/job-detail?job_id=8204582003",
+      "hist": "",
+      "found": "2026-11-18"
+    },
+    {
+      "id": "jasoseol-107335",
+      "company": "카카오뱅크",
+      "title": "AI Native 인증 서비스 기획자 (채용연계형 인턴)",
+      "type": "대기업",
+      "roles": [
+        "PM/서비스기획",
+        "기획/전략"
+      ],
+      "start": "2026-11-20",
+      "end": "2026-12-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.kakaobank.com/jobs/273031",
+      "hist": "",
+      "found": "2026-11-21"
+    },
+    {
+      "id": "jasoseol-107293",
+      "company": "한국뇌연구원",
+      "title": "2026년도 제6차 직원 공개채용 공고",
+      "type": "공기업",
+      "roles": [
+        "기획/전략",
+        "HR/인사",
+        "홍보/PR",
+        "영업관리"
+      ],
+      "start": "2026-11-23",
+      "end": "2026-12-07",
+      "endTime": "17:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://kbri.recruiter.co.kr/",
+      "hist": "",
+      "found": "2026-11-23"
+    },
+    {
+      "id": "linkareer-367373",
+      "company": "서울우유협동조합",
+      "title": "2027년 대졸 신입직원 모집 (일반직/기술직)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-07",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367373",
+      "hist": "",
+      "found": "2026-11-27"
+    },
+    {
+      "id": "linkareer-367607",
+      "company": "아이디스",
+      "title": "2026년 11월 수시 채용 (신입/경력)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367607",
+      "hist": "",
+      "found": "2026-11-28"
+    },
     {
       "id": "jasoseol-107216",
       "company": "에르메스코리아",
@@ -8520,105 +8675,6 @@
       "url": "https://linkareer.com/activity/356625",
       "hist": "",
       "found": "2026-10-17"
-    },
-    {
-      "id": "jasoseol-106540",
-      "company": "한샘",
-      "title": "2026년 하반기 영업직 신입(TR) 공개 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-04",
-      "end": "2026-10-22",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.hanssem.com/job_posting/uVCaolkW?utm_source=JASO",
-      "hist": "",
-      "found": "2026-10-05"
-    },
-    {
-      "id": "jasoseol-106638",
-      "company": "kt ds",
-      "title": "2026년 신입사원 공개채용",
-      "type": "대기업",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-09",
-      "end": "2026-10-22",
-      "endTime": "16:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kt.recruiter.co.kr/career/jobs/129809",
-      "hist": "",
-      "found": "2026-10-09"
-    },
-    {
-      "id": "jasoseol-106841",
-      "company": "화신정공",
-      "title": "품질관리 사원모집(자동차부품 가공업체)",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-21",
-      "end": "2026-10-22",
-      "endTime": "16:33",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jasoseol.com/recruit/106841",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106844",
-      "company": "화신정공",
-      "title": "설비보전팀 사원 모집 (자동차부품 CNC / MCT업체)",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-21",
-      "end": "2026-10-22",
-      "endTime": "13:17",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jasoseol.com/recruit/106844",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106502",
-      "company": "NHN Cloud",
-      "title": "애플리케이션 보안 진단",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-28",
-      "end": "2026-10-22",
-      "endTime": "13:30",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4387139938134480074?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "found": "2026-11-14"
-    },
-    {
-      "id": "jasoseol-106581",
-      "company": "김앤장 법률사무소",
-      "title": "지식재산권부문 채용",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사",
-        "PM/서비스기획",
-        "영업"
-      ],
-      "start": "2026-10-06",
-      "end": "2026-10-22",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.kimchang.com/ko/guide/index.kc?category=H",
-      "hist": "",
-      "found": "2026-11-18"
     }
   ]
 }
