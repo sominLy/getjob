@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -4252,23 +4252,6 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/121216851580461766",
       "hist": "Associate Account Strategist, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "found": "2026-11-18"
-    },
-    {
-      "id": "linkareer-365810",
-      "company": "아이쓰리시스템",
-      "title": "국내 및 해외 영업 부문 신입사원 채용",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-08",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/365810",
-      "hist": "",
-      "found": "2026-11-20"
     },
     {
       "id": "jasoseol-107299",
@@ -9270,23 +9253,6 @@
       "found": "2026-11-23"
     },
     {
-      "id": "linkareer-366781",
-      "company": "대한장애인체육회",
-      "title": "2026년 제4차 채용",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-08",
-      "endTime": "15:00",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/366781",
-      "hist": "",
-      "found": "2026-11-25"
-    },
-    {
       "id": "linkareer-366779",
       "company": "필립스코리아",
       "title": "Service Contract Administrator",
@@ -9804,6 +9770,59 @@
       "url": "https://jobs.ashbyhq.com/openai/50f842ee-dcd1-4570-a9b6-bf52a9a1ad31",
       "hist": "Applied AI Delivery Lead · Go To Market",
       "found": "2026-12-07"
+    },
+    {
+      "id": "linkareer-369996",
+      "company": "이브자리",
+      "title": "이커머스팀 운영 MD(CS/물류관리) 수시 채용(신입)",
+      "type": "",
+      "roles": [
+        "MD"
+      ],
+      "start": "",
+      "end": "2027-03-08",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369996",
+      "hist": "",
+      "found": "2026-12-09"
+    },
+    {
+      "id": "linkareer-369987",
+      "company": "앳홈",
+      "title": "THOME Business Builder",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "PM/서비스기획",
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-08",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369987",
+      "hist": "",
+      "found": "2026-12-09"
+    },
+    {
+      "id": "linkareer-369983",
+      "company": "앳홈",
+      "title": "[톰(THOME)/글로벌] 해외세일즈 오퍼레이션 매니저",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-08",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369983",
+      "hist": "",
+      "found": "2026-12-09"
     }
   ]
 }

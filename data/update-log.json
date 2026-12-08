@@ -24064,7 +24064,108 @@
    "archiveTotal": 491,
    "preds": 360,
    "compTotal": 541
+  },
+  {
+   "date": "2026-12-09",
+   "added": [
+    {
+     "id": "linkareer-369996",
+     "company": "이브자리",
+     "title": "이커머스팀 운영 MD(CS/물류관리) 수시 채용(신입)",
+     "roles": [
+      "MD"
+     ],
+     "end": "2027-03-08",
+     "url": "https://linkareer.com/activity/369996"
+    },
+    {
+     "id": "linkareer-369987",
+     "company": "앳홈",
+     "title": "THOME Business Builder",
+     "roles": [
+      "기획/전략",
+      "PM/서비스기획",
+      "영업"
+     ],
+     "end": "2027-03-08",
+     "url": "https://linkareer.com/activity/369987"
+    },
+    {
+     "id": "linkareer-369983",
+     "company": "앳홈",
+     "title": "[톰(THOME)/글로벌] 해외세일즈 오퍼레이션 매니저",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-03-08",
+     "url": "https://linkareer.com/activity/369983"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-365810",
+     "company": "아이쓰리시스템",
+     "end": "2026-12-08"
+    },
+    {
+     "id": "linkareer-366781",
+     "company": "대한장애인체육회",
+     "end": "2026-12-08"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "B2B 특판 영업 담당자",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/247674"
+    },
+    {
+     "company": "무신사",
+     "title": "Product Manager (Core Partner Growth)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/243053"
+    },
+    {
+     "company": "컬리",
+     "title": "패션 MD 운영지원 담당자 (계약직)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/192241"
+    },
+    {
+     "company": "핀다",
+     "title": "[핀다][계약직] CX 매니저",
+     "url": "https://finda.career.greetinghr.com/ko/o/247813"
+    },
+    {
+     "company": "아우토크립트",
+     "title": "[아우토크립트 × AutoHack] 2027 인턴십 모집",
+     "url": "https://autocrypt.career.greetinghr.com/ko/o/247571"
+    },
+    {
+     "company": "하이브",
+     "title": "[BIGHIT MUSIC] 아티스트콘텐츠제작(사진)(CORTIS 담당)",
+     "url": "https://careers.hybecorp.com/ko/o/247847"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE] 글로벌전략 RA (Research Assistant)*",
+     "url": "https://careers.hybecorp.com/ko/o/247773"
+    },
+    {
+     "company": "하이브",
+     "title": "[SOURCE MUSIC] 아티스트 운영",
+     "url": "https://careers.hybecorp.com/ko/o/247732"
+    },
+    {
+     "company": "크몽",
+     "title": "2027 크몽 개발 인턴 채용 (정규직 전환형)",
+     "url": "https://kmong.career.greetinghr.com/ko/o/246685"
+    }
+   ],
+   "total": 257,
+   "archiveTotal": 493,
+   "preds": 360,
+   "compTotal": 533
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
