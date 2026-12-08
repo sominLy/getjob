@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "rules": "공채 판별·직무별 JD·전략 신호는 scripts/build-gongchae.mjs 참고",
  "groups": [
   {
@@ -111,7 +111,7 @@
    "jdSource": "공식 본문",
    "oneOnly": false,
    "revenue": null,
-   "pastTracks": 4,
+   "pastTracks": 2,
    "tracks": [
     {
      "name": "국내 영업 및 마케팅 전략기획",

@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "errors": {
-  "어도비": "429 https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-  "인텔": "429 https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "비자": "429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+  "인텔": "429 https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
  },
  "jobs": [
   {
@@ -3187,28 +3185,6 @@
     "서비스 운영": 1,
     "정산·계약": 2,
     "노코드·개발 이해": 1,
-    "플랫폼": 3,
-    "주도성": 1
-   },
-   "short": false,
-   "found": "2026-10-03"
-  },
-  {
-   "company": "CJ올리브영",
-   "title": "Product Manager - 광고/DMP",
-   "url": "https://career.oliveyoung.com/ko/o/219728",
-   "posted": "2026-06-02",
-   "years": 5,
-   "w": {
-    "서비스기획": 2,
-    "프로덕트·PO": 3,
-    "요구사항 정의": 2,
-    "화면설계·UX": 2,
-    "신사업·0to1": 1,
-    "이해관계자 조율": 3,
-    "데이터 분석": 1,
-    "지표·KPI": 1,
-    "서비스 운영": 1,
     "플랫폼": 3,
     "주도성": 1
    },
@@ -14410,6 +14386,38 @@
    "found": "2026-10-20"
   },
   {
+   "company": "비자",
+   "title": "Senior Director, Head of Marketing, Korea and Mongolia",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/KR---Seoul-South-Korea/Senior-Director--Head-of-Marketing--Korea-and-Mongolia_REF088552W",
+   "years": 15,
+   "w": {
+    "이해관계자 조율": 3,
+    "데이터 분석": 1,
+    "SQL·툴": 1,
+    "사용자 리서치": 1,
+    "인사이트 도출": 1,
+    "마케팅 기획": 3,
+    "퍼포먼스 마케팅": 2,
+    "그로스·CRM": 2,
+    "브랜드": 3,
+    "콘텐츠 기획·제작": 1,
+    "SNS·소셜": 3,
+    "커뮤니티": 1,
+    "행사·이벤트": 3,
+    "서비스 운영": 2,
+    "품질·검수": 1,
+    "위기·이슈 대응": 2,
+    "MD·상품기획": 1,
+    "B2C": 3,
+    "금융·핀테크": 1,
+    "글로벌·해외": 2,
+    "영어": 1,
+    "리더십·팀 리딩": 3
+   },
+   "short": false,
+   "found": "2026-10-04"
+  },
+  {
    "company": "텐센트",
    "title": "Media Services Solution Architect Intern — Korea",
    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Media-Services-Solution-Architect-Intern---Korea_R108444",
@@ -14471,63 +14479,6 @@
    },
    "short": false,
    "found": "2026-10-05"
-  },
-  {
-   "company": "넷플릭스",
-   "title": "Ads Sales Partner - Korea",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319711015",
-   "years": 8,
-   "w": {
-    "문제 정의": 2,
-    "사업개발·제휴": 2,
-    "이해관계자 조율": 2,
-    "SQL·툴": 2,
-    "시장·트렌드 분석": 1,
-    "인사이트 도출": 2,
-    "마케팅 기획": 3,
-    "그로스·CRM": 3,
-    "브랜드": 3,
-    "콘텐츠 기획·제작": 3,
-    "서비스 운영": 1,
-    "CX·고객경험": 1,
-    "품질·검수": 2,
-    "위기·이슈 대응": 1,
-    "영업·세일즈": 3,
-    "플랫폼": 1,
-    "글로벌·해외": 3,
-    "영어": 1,
-    "리더십·팀 리딩": 1,
-    "주도성": 1
-   },
-   "short": false,
-   "found": "2026-11-25"
-  },
-  {
-   "company": "넷플릭스",
-   "title": "Communications - Commerce (Ads/Business Partnership), Product and Corporate (Korea)",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319660706",
-   "years": 12,
-   "w": {
-    "문제 정의": 1,
-    "사업개발·제휴": 3,
-    "신사업·0to1": 3,
-    "이해관계자 조율": 2,
-    "인사이트 도출": 2,
-    "마케팅 기획": 3,
-    "브랜드": 3,
-    "SNS·소셜": 3,
-    "PR·홍보": 1,
-    "행사·이벤트": 2,
-    "위기·이슈 대응": 2,
-    "이커머스": 3,
-    "영업·세일즈": 1,
-    "B2C": 3,
-    "글로벌·해외": 3,
-    "영어": 1,
-    "리더십·팀 리딩": 1
-   },
-   "short": false,
-   "found": "2026-11-24"
   },
   {
    "company": "넷플릭스",
@@ -14610,6 +14561,87 @@
   },
   {
    "company": "넷플릭스",
+   "title": "Communications - Commerce (Ads/Business Partnership), Product and Corporate (Korea)",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319660706",
+   "years": 12,
+   "w": {
+    "문제 정의": 1,
+    "사업개발·제휴": 3,
+    "신사업·0to1": 3,
+    "이해관계자 조율": 2,
+    "인사이트 도출": 2,
+    "마케팅 기획": 3,
+    "브랜드": 3,
+    "SNS·소셜": 3,
+    "PR·홍보": 1,
+    "행사·이벤트": 2,
+    "위기·이슈 대응": 2,
+    "이커머스": 3,
+    "영업·세일즈": 1,
+    "B2C": 3,
+    "글로벌·해외": 3,
+    "영어": 1,
+    "리더십·팀 리딩": 1
+   },
+   "short": false,
+   "found": "2026-11-24"
+  },
+  {
+   "company": "넷플릭스",
+   "title": "Senior Ads Sales Partner - Export",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
+   "years": 15,
+   "w": {
+    "문제 정의": 1,
+    "사업개발·제휴": 3,
+    "이해관계자 조율": 3,
+    "지표·KPI": 1,
+    "SQL·툴": 1,
+    "마케팅 기획": 1,
+    "그로스·CRM": 2,
+    "브랜드": 1,
+    "콘텐츠 기획·제작": 1,
+    "CX·고객경험": 2,
+    "영업·세일즈": 3,
+    "글로벌·해외": 3,
+    "영어": 2,
+    "리더십·팀 리딩": 2
+   },
+   "short": false,
+   "found": "2026-10-19"
+  },
+  {
+   "company": "넷플릭스",
+   "title": "Ads Sales Partner - Korea",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319711015",
+   "years": 8,
+   "w": {
+    "문제 정의": 2,
+    "사업개발·제휴": 2,
+    "이해관계자 조율": 2,
+    "SQL·툴": 2,
+    "시장·트렌드 분석": 1,
+    "인사이트 도출": 2,
+    "마케팅 기획": 3,
+    "그로스·CRM": 3,
+    "브랜드": 3,
+    "콘텐츠 기획·제작": 3,
+    "서비스 운영": 1,
+    "CX·고객경험": 1,
+    "품질·검수": 2,
+    "위기·이슈 대응": 1,
+    "영업·세일즈": 3,
+    "플랫폼": 1,
+    "글로벌·해외": 3,
+    "영어": 1,
+    "리더십·팀 리딩": 1,
+    "주도성": 1
+   },
+   "short": false,
+   "found": "2026-11-25"
+  },
+  {
+   "company": "넷플릭스",
    "title": "Senior Ads Sales Partner - Korea",
    "url": "https://explore.jobs.netflix.net/careers/job/790319531762",
    "years": 12,
@@ -14664,30 +14696,6 @@
    },
    "short": false,
    "found": "2026-11-20"
-  },
-  {
-   "company": "넷플릭스",
-   "title": "Senior Ads Sales Partner - Export",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
-   "years": 15,
-   "w": {
-    "문제 정의": 1,
-    "사업개발·제휴": 3,
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "SQL·툴": 1,
-    "마케팅 기획": 1,
-    "그로스·CRM": 2,
-    "브랜드": 1,
-    "콘텐츠 기획·제작": 1,
-    "CX·고객경험": 2,
-    "영업·세일즈": 3,
-    "글로벌·해외": 3,
-    "영어": 2,
-    "리더십·팀 리딩": 2
-   },
-   "short": false,
-   "found": "2026-10-19"
   },
   {
    "company": "쏘카",
@@ -14887,38 +14895,6 @@
    },
    "short": false,
    "found": "2026-10-03"
-  },
-  {
-   "company": "비자",
-   "title": "Senior Director, Head of Marketing, Korea and Mongolia",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/KR---Seoul-South-Korea/Senior-Director--Head-of-Marketing--Korea-and-Mongolia_REF088552W",
-   "years": 15,
-   "w": {
-    "이해관계자 조율": 3,
-    "데이터 분석": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 1,
-    "인사이트 도출": 1,
-    "마케팅 기획": 3,
-    "퍼포먼스 마케팅": 2,
-    "그로스·CRM": 2,
-    "브랜드": 3,
-    "콘텐츠 기획·제작": 1,
-    "SNS·소셜": 3,
-    "커뮤니티": 1,
-    "행사·이벤트": 3,
-    "서비스 운영": 2,
-    "품질·검수": 1,
-    "위기·이슈 대응": 2,
-    "MD·상품기획": 1,
-    "B2C": 3,
-    "금융·핀테크": 1,
-    "글로벌·해외": 2,
-    "영어": 1,
-    "리더십·팀 리딩": 3
-   },
-   "short": false,
-   "found": "2026-10-04"
   }
  ],
  "seen": {
