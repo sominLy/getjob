@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -815,7 +815,8 @@
       "source": "링커리어",
       "url": "",
       "hist": "상시모집 · Product Manager 인턴 (채용연계형). 26년 상반기에 두 차례 게시",
-      "doneAt": "2026-10-11"
+      "doneAt": "2027-03-09",
+      "doneBy": "linkareer-370277"
     },
     {
       "id": "bunjang",
@@ -4508,18 +4509,6 @@
       "hist": "작년 12/04~12/28 ‘[신입/경력] 해외선물 영업직(글로벌비즈니스팀/국제영업팀) 채용’ 기준 예상"
     },
     {
-      "id": "pred-올품-202612",
-      "company": "올품",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-12-04",
-      "end": "2026-12-08",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101455",
-      "hist": "작년 12/05~12/09 ‘각 부문 신입/경력 채용’ 기준 예상"
-    },
-    {
       "id": "pred-램리서치코리아-202612",
       "company": "램리서치코리아",
       "type": "대기업",
@@ -8010,7 +7999,9 @@
       "confirmed": false,
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/103283",
-      "hist": "작년 03/30~04/12 ‘2026년 상반기 신입/경력사원 채용’ 기준 예상"
+      "hist": "작년 03/30~04/12 ‘2026년 상반기 신입/경력사원 채용’ 기준 예상",
+      "doneBy": "linkareer-370270",
+      "doneAt": "2026-12-20"
     },
     {
       "id": "pred-동국제강-202703",
@@ -9823,6 +9814,144 @@
       "url": "https://linkareer.com/activity/369983",
       "hist": "",
       "found": "2026-12-09"
+    },
+    {
+      "id": "linkareer-370304",
+      "company": "섹타나인",
+      "title": "모바일쿠폰 MD 신입 채용",
+      "type": "",
+      "roles": [
+        "MD"
+      ],
+      "start": "",
+      "end": "2026-12-13",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370304",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370301",
+      "company": "대원강업",
+      "title": "2027년 상반기 신입사원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370301",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370277",
+      "company": "마이리얼트립",
+      "title": "T&A실 유럽팀 사업개발 매니저",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2027-03-09",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370277",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370276",
+      "company": "마이리얼트립",
+      "title": "T&A 일본 사업개발 매니저",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "마케팅"
+      ],
+      "start": "",
+      "end": "2027-03-09",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370276",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370275",
+      "company": "마이리얼트립",
+      "title": "T&A 미주/대양주 사업개발 매니저",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2027-03-09",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370275",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370273",
+      "company": "교원그룹",
+      "title": "Wells 영업관리(BM) 호남권(신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370273",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370270",
+      "company": "경신",
+      "title": "2027년 1분기 신입/경력 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370270",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370240",
+      "company": "주식회사 투투",
+      "title": "초보 가능! 재택 주문관리 업무 직원모집(지역 장소무관)",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2027-03-09",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370240",
+      "hist": "",
+      "found": "2026-12-10"
     }
   ]
 }

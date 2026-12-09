@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "jobs": [
     {
       "id": "linkareer-365810",
@@ -8547,44 +8547,6 @@
       "url": "https://career.lottehotel.com/",
       "hist": "",
       "found": "2026-11-06"
-    },
-    {
-      "id": "jasoseol-105803",
-      "company": "앱솔브랩",
-      "type": "",
-      "roles": [
-        "브랜드",
-        "콘텐츠",
-        "마케팅"
-      ],
-      "start": "2026-08-24",
-      "end": "2026-10-24",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://celimax.ninehire.site/job_posting/9Vua8yHY",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "[셀리맥스] 유럽 마케팅 인턴 채용"
-    },
-    {
-      "id": "jasoseol-105824",
-      "company": "리멤버앤컴퍼니",
-      "type": "",
-      "roles": [
-        "기획/전략",
-        "고객/CS",
-        "HR/인사"
-      ],
-      "start": "2026-08-25",
-      "end": "2026-10-24",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://hello.remember.co.kr/recruit",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "교육 기획 및 운영 담당자(계약직)"
     }
   ]
 }

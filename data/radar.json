@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T22:31:42.249Z",
+  "collectedAt": "2026-12-09T22:53:01.479Z",
   "errors": {},
   "jobs": [
     {
@@ -538,24 +538,21 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Account Strategist, Google Customer Solutions (English, Korean)",
+      "title": "Industry Head, Lifestyle DTC, LCS (Korean, English)",
       "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/74963243889500870-account-strategist-google-customer-solutions-english-korean",
-      "years": 2,
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/99906412489908934-industry-head-lifestyle-dtc-lcs-korean-english",
+      "years": 11,
       "noLimit": false,
-      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
-      "roles": [
-        "솔루션·컨설팅",
-        "세일즈·파트너십"
-      ],
+      "evidence": "11 years of industry experience in advertising, consultative sales, business development, or IT, or 8 years of experience with an advanced degree.",
+      "roles": [],
       "reqs": [
         "영어"
       ],
-      "bucket": "junior",
+      "bucket": "senior",
       "fit": false,
-      "firstSeen": "2026-12-03",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently in order to interact in this customer-facing role.\n"
+      "firstSeen": "2026-12-09",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of industry experience in advertising, consultative sales, business development, or IT, or 8 years of experience with an advanced degree.\n\nAbility to communicate in Korean and English fluently to interact with internal and external stakeholders.\n"
     },
     {
       "source": "google",
@@ -599,28 +596,6 @@
       "fit": false,
       "firstSeen": "2026-11-10",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\nExperience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nExperience in Google Workspace applications, including docs, slides, sheets, and forms.\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "People Consultant (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/139150453165171398-people-consultant-english-korean",
-      "years": 7,
-      "noLimit": false,
-      "evidence": "7 years of experience as an HR Business Partner or HR Generalist providing consultations to the business on topics such as performance management, workplace concerns, etc.",
-      "roles": [
-        "솔루션·컨설팅",
-        "HR"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-17",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n7 years of experience as an HR Business Partner or HR Generalist providing consultations to the business on topics such as performance management, workplace concerns, etc.\n\nExperience of managing multiple stakeholders.\n\nAbility to communicate in English and Korean fluently to manage the client relationships in the area.\n"
     },
     {
       "source": "google",
@@ -733,27 +708,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Technical Operations Manager, Third-Party Data Centers (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/88661088597353158-technical-operations-manager-thirdparty-data-centers-english-korean",
-      "years": 9,
-      "noLimit": false,
-      "evidence": "9 years of experience in facility operations or facility engineering experience within operations.",
-      "roles": [
-        "운영"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-12-07",
-      "jd": "Minimum qualifications\nAssociate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.\n9 years of experience in facility operations or facility engineering experience within operations.\nExperience in critical facility operations management and vendor management.\nExperience with electrical (Generators, UPS, battteries, switchgears, STS, ATS), mechanical (Chillers, air-conditioning units, air handling units), and fire systems in mission critical-operations environments.\nAbility to communicate in both English and Korean fluently to work with local and other internal stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Early",
@@ -772,6 +726,27 @@
       "fit": false,
       "firstSeen": "2026-11-11",
       "jd": "Minimum qualifications\nBachelor’s degree in relevant STEM field (e.g., Computer Science, Information Systems, Management Information Systems), or equivalent practical experience.\nExperience working with databases, web technologies, machine learning, AI or cloud foundations (e.g., cloud computing) through certifications, internships, coursework, or relevant practical experience.\nExperience in customer service, communication, or leadership.\nExperience with one or more programming languages.\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Technical Operations Manager, Third-Party Data Centers (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/88661088597353158-technical-operations-manager-thirdparty-data-centers-english-korean",
+      "years": 9,
+      "noLimit": false,
+      "evidence": "9 years of experience in facility operations or facility engineering experience within operations.",
+      "roles": [
+        "운영"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-07",
+      "jd": "Minimum qualifications\nAssociate's degree, trade school certification, or other certified training in a related technical field, or equivalent practical experience.\n9 years of experience in facility operations or facility engineering experience within operations.\nExperience in critical facility operations management and vendor management.\nExperience with electrical (Generators, UPS, battteries, switchgears, STS, ATS), mechanical (Chillers, air-conditioning units, air handling units), and fire systems in mission critical-operations environments.\nAbility to communicate in both English and Korean fluently to work with local and other internal stakeholders.\n"
     },
     {
       "source": "google",
@@ -918,27 +893,6 @@
       "fit": false,
       "firstSeen": "2026-11-23",
       "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n\n5 years of experience with software development in one or more programming languages.\n3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.\n\n3 years of experience with one or more of the following: speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.\n\n3 years of experience with end-to-end machine learning (e.g., model deployment, model evaluation, data processing, debugging).\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Measurement Specialist, Large Customer Sales (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/98221144632369862-measurement-specialist-large-customer-sales-english-korean",
-      "years": 8,
-      "noLimit": false,
-      "evidence": "8 years of experience with campaign measurement (e.g., brand lift, multi-touch attribution, geo-experiments).",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-12-04",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n8 years of experience with campaign measurement (e.g., brand lift, multi-touch attribution, geo-experiments).\nExperience with digital advertising products (e.g., Google Ads, YouTube, programmatic platforms) and digital advertising measurement systems.\nExperience in performance marketing and digital marketing.\nExperience working with media and marketing measurement solutions and approaches, including Media Mix Modeling, incrementality studies and Brand measurement.\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",

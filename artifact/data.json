@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-08T22:29:15.182677+00:00",
+ "collectedAt": "2026-12-09T22:50:34.725983+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -154,6 +154,90 @@
    "openDate": "2025-04-03",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 안양점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/248004",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 송파점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/248003",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 성남점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/248002",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 경주점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/248000",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 오산점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/247999",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "도심물류매장 MFC 운영(무기계약직) - 고양점",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/247998",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
   },
   {
    "회사": "CJ올리브영",
@@ -730,20 +814,6 @@
    "found": "2026-10-22"
   },
   {
-   "회사": "뤼튼",
-   "플랫폼": "greetinghr",
-   "title": "Corp Dev 인턴",
-   "career": "경력무관",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.wrtn.io/ko/o/243918",
-   "cat": "전략·사업",
-   "intern": true,
-   "openDate": "2026-11-09",
-   "new": false,
-   "found": "2026-11-09"
-  },
-  {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
    "title": "T&A실 유럽팀 사업개발 매니저",
@@ -844,20 +914,6 @@
   {
    "회사": "마카롱팩토리",
    "플랫폼": "greetinghr",
-   "title": "CS 매니저 (전환형 인턴)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://mycle.career.greetinghr.com/ko/o/233167",
-   "cat": "세일즈·CX·제휴",
-   "intern": true,
-   "openDate": "2026-10-30",
-   "new": false,
-   "found": "2026-10-30"
-  },
-  {
-   "회사": "마카롱팩토리",
-   "플랫폼": "greetinghr",
    "title": "오피스 운영 담당자 - 총무/GA (전환형 인턴)",
    "career": "신입",
    "emp": "인턴",
@@ -868,6 +924,20 @@
    "openDate": "2026-11-17",
    "new": false,
    "found": "2026-11-18"
+  },
+  {
+   "회사": "마카롱팩토리",
+   "플랫폼": "greetinghr",
+   "title": "CS 매니저 (전환형 인턴)",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://mycle.career.greetinghr.com/ko/o/233167",
+   "cat": "세일즈·CX·제휴",
+   "intern": true,
+   "openDate": "2026-10-30",
+   "new": false,
+   "found": "2026-10-30"
   },
   {
    "회사": "마카롱팩토리",
@@ -910,6 +980,20 @@
    "openDate": "2026-12-07",
    "new": false,
    "found": "2026-12-07"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[러셀] 러셀기숙학원(여전문관) 회계/상담 채용",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "2026-12-13",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/238616",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
   },
   {
    "회사": "메가스터디교육",
@@ -1334,6 +1418,20 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
+   "title": "[어시스턴트] 대출 마케팅 업무 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/248020",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
    "title": "[어시스턴트] 해외 결제 마케팅 업무 지원",
    "career": "신입",
    "emp": "인턴",
@@ -1390,7 +1488,7 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 오프라인결제 마케팅 업무 지원",
+   "title": "[어시스턴트] 오프라인 결제 마케팅 업무 지원",
    "career": "신입",
    "emp": "인턴",
    "due": "상시",
@@ -1400,34 +1498,6 @@
    "openDate": "2026-12-04",
    "new": false,
    "found": "2026-12-04"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 서비스 마케팅 업무 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247419",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-04",
-   "new": false,
-   "found": "2026-12-04"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 오프라인 결제환경 개선 프로젝트 현장 운영 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247386",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-12-03",
-   "new": false,
-   "found": "2026-12-03"
   },
   {
    "회사": "카카오페이",
@@ -1496,20 +1566,6 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-06-26",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "팀스파르타",
-   "플랫폼": "greetinghr",
-   "title": "Account Executive (AX Consultant) 채용연계형 인턴",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.spartaclub.kr/ko/o/236589",
-   "cat": "세일즈·CX·제휴",
-   "intern": true,
-   "openDate": "2026-12-07",
    "new": false,
    "found": "2026-10-03"
   },
@@ -1594,7 +1650,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-08",
-   "new": true,
+   "new": false,
    "found": "2026-12-08"
   },
   {
@@ -1608,7 +1664,7 @@
    "cat": "데이터·리서치",
    "intern": false,
    "openDate": "2026-12-08",
-   "new": true,
+   "new": false,
    "found": "2026-12-08"
   },
   {
@@ -1670,8 +1726,22 @@
   {
    "회사": "하이브",
    "플랫폼": "greetinghr",
-   "title": "[HYBE]  IT시스템 기획/운영 및 PM",
+   "title": "[BIGHIT MUSIC] 콘텐츠기획(영상콘텐츠제작) (BTS 담당)*",
    "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://careers.hybecorp.com/ko/o/231174",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-09"
+  },
+  {
+   "회사": "하이브",
+   "플랫폼": "greetinghr",
+   "title": "[HYBE]  IT시스템 기획/운영 및 PM",
+   "career": "경력 0년~12",
    "emp": "정규직",
    "due": "상시",
    "link": "https://careers.hybecorp.com/ko/o/226791",
@@ -1708,20 +1778,6 @@
    "openDate": "2026-07-21",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "하이컨시",
-   "플랫폼": "greetinghr",
-   "title": "[시대인재 LEET] 학원 운영 담당자",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://hiconsy.career.greetinghr.com/ko/o/232346",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-11-11",
-   "new": false,
-   "found": "2026-11-11"
   },
   {
    "회사": "하이컨시",
@@ -1860,7 +1916,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-11-23",
-   "new": true,
+   "new": false,
    "found": "2026-12-08"
   },
   {
@@ -1904,6 +1960,20 @@
    "openDate": "2026-11-25",
    "new": false,
    "found": "2026-11-25"
+  },
+  {
+   "회사": "당근",
+   "플랫폼": "greenhouse",
+   "title": "Operations Manager (인턴) - 커머스",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "SEOUL",
+   "link": "https://about.daangn.com?gh_jid=7579295003",
+   "cat": "운영·오퍼레이션",
+   "intern": true,
+   "openDate": "2026-01-06",
+   "new": true,
+   "found": "2026-12-09"
   },
   {
    "회사": "Anthropic",
@@ -2365,20 +2435,6 @@
    "intern": false,
    "new": false,
    "found": "2026-11-10",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "People Consultant (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/139150453165171398",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-17",
    "openDate": ""
   },
   {

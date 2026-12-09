@@ -24165,7 +24165,162 @@
    "archiveTotal": 493,
    "preds": 360,
    "compTotal": 533
+  },
+  {
+   "date": "2026-12-10",
+   "added": [
+    {
+     "id": "linkareer-370304",
+     "company": "섹타나인",
+     "title": "모바일쿠폰 MD 신입 채용",
+     "roles": [
+      "MD"
+     ],
+     "end": "2026-12-13",
+     "url": "https://linkareer.com/activity/370304"
+    },
+    {
+     "id": "linkareer-370301",
+     "company": "대원강업",
+     "title": "2027년 상반기 신입사원 채용",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-27",
+     "url": "https://linkareer.com/activity/370301"
+    },
+    {
+     "id": "linkareer-370277",
+     "company": "마이리얼트립",
+     "title": "T&A실 유럽팀 사업개발 매니저",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2027-03-09",
+     "url": "https://linkareer.com/activity/370277"
+    },
+    {
+     "id": "linkareer-370276",
+     "company": "마이리얼트립",
+     "title": "T&A 일본 사업개발 매니저",
+     "roles": [
+      "기획/전략",
+      "마케팅"
+     ],
+     "end": "2027-03-09",
+     "url": "https://linkareer.com/activity/370276"
+    },
+    {
+     "id": "linkareer-370275",
+     "company": "마이리얼트립",
+     "title": "T&A 미주/대양주 사업개발 매니저",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2027-03-09",
+     "url": "https://linkareer.com/activity/370275"
+    },
+    {
+     "id": "linkareer-370273",
+     "company": "교원그룹",
+     "title": "Wells 영업관리(BM) 호남권(신입)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-16",
+     "url": "https://linkareer.com/activity/370273"
+    },
+    {
+     "id": "linkareer-370270",
+     "company": "경신",
+     "title": "2027년 1분기 신입/경력 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/370270"
+    },
+    {
+     "id": "linkareer-370240",
+     "company": "주식회사 투투",
+     "title": "초보 가능! 재택 주문관리 업무 직원모집(지역 장소무관)",
+     "roles": [
+      "기획/전략",
+      "PM/서비스기획"
+     ],
+     "end": "2027-03-09",
+     "url": "https://linkareer.com/activity/370240"
+    }
+   ],
+   "archived": [],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "세일즈 담당자 (PB 브랜드/캐주얼)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/246953"
+    },
+    {
+     "company": "무신사",
+     "title": "여성 잡화 MD (29CM)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248019"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 안양점",
+     "url": "https://career.oliveyoung.com/ko/o/248004"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 송파점",
+     "url": "https://career.oliveyoung.com/ko/o/248003"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 성남점",
+     "url": "https://career.oliveyoung.com/ko/o/248002"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 경주점",
+     "url": "https://career.oliveyoung.com/ko/o/248000"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 오산점",
+     "url": "https://career.oliveyoung.com/ko/o/247999"
+    },
+    {
+     "company": "CJ올리브영",
+     "title": "도심물류매장 MFC 운영(무기계약직) - 고양점",
+     "url": "https://career.oliveyoung.com/ko/o/247998"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 대출 마케팅 업무 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/248020"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[계약직] 사업 기획 및 제휴 담당자 - 혜택 결제 서비스",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/248018"
+    },
+    {
+     "company": "당근",
+     "title": "Operations Manager (인턴) - 커머스",
+     "url": "https://about.daangn.com?gh_jid=7579295003"
+    },
+    {
+     "company": "넷플릭스",
+     "title": "Sr. Account Manager (Korea)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319552098"
+    }
+   ],
+   "total": 265,
+   "archiveTotal": 491,
+   "preds": 357,
+   "compTotal": 537
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
