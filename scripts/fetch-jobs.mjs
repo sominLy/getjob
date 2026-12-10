@@ -186,9 +186,11 @@ async function fetchWanted() {
       const hit = classifyPosting({ title: item.position, company: item.company?.name });
       if (!hit || isNotJob(item.company?.name ?? "", item.position ?? "") || isTalentPool(item.position ?? "")) continue;
 
+      if (item.position) TITLES.set(`wanted-${item.id}`, item.position.trim());   // 이미 들어간 원티드 공고의 빈 제목도 채운다
       results.push({
         id: `wanted-${item.id}`,
         company: item.company?.name ?? "",
+        title: (item.position ?? "").trim(),
         type: "",
         roles: hit.roles,
         start: "",
