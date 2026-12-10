@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-09T22:50:34.725983+00:00",
+ "collectedAt": "2026-12-10T01:34:48.640269+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -166,7 +166,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -180,7 +180,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -194,7 +194,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -208,7 +208,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -222,7 +222,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -236,7 +236,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -746,7 +746,7 @@
   {
    "회사": "넛지헬스케어",
    "플랫폼": "greetinghr",
-   "title": "[캐시워크애즈] 데이터분석가 산업기능요원 모집",
+   "title": "[캐시워크애즈] 데이터분석가 산업기능요원",
    "career": "경력무관",
    "emp": "MILITARY_SERVICE_EXCEPTION",
    "due": "상시",
@@ -992,7 +992,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -1036,6 +1036,20 @@
    "openDate": "2026-12-07",
    "new": false,
    "found": "2026-12-07"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[러셀] 영상 콘텐츠 기획 및 제작 담당자 채용",
+   "career": "경력 0년~4",
+   "emp": "정규직",
+   "due": "2026-12-27",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/241841",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-10"
   },
   {
    "회사": "메가스터디교육",
@@ -1426,7 +1440,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -1734,7 +1748,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {
@@ -1972,7 +1986,7 @@
    "cat": "운영·오퍼레이션",
    "intern": true,
    "openDate": "2026-01-06",
-   "new": true,
+   "new": false,
    "found": "2026-12-09"
   },
   {

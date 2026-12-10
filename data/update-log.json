@@ -24250,10 +24250,46 @@
      ],
      "end": "2027-03-09",
      "url": "https://linkareer.com/activity/370240"
+    },
+    {
+     "id": "linkareer-370376",
+     "company": "교원프라퍼티",
+     "title": "Wells 영업관리(BM) 호남권(신입)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-16",
+     "url": "https://linkareer.com/activity/370376"
+    },
+    {
+     "id": "linkareer-370365",
+     "company": "네비웍스",
+     "title": "마케팅·기획 운영 담당자 채용 (신입~경력 3년)",
+     "roles": [
+      "마케팅"
+     ],
+     "end": "2027-03-09",
+     "url": "https://linkareer.com/activity/370365"
+    },
+    {
+     "id": "wanted-402657",
+     "company": "비모소프트",
+     "title": "",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2026-12-20",
+     "url": "https://www.wanted.co.kr/wd/402657"
     }
    ],
    "archived": [],
-   "removed": [],
+   "removed": [
+    {
+     "id": "linkareer-370240",
+     "company": "주식회사 투투",
+     "title": "초보 가능! 재택 주문관리 업무 직원모집(지역 장소무관)"
+    }
+   ],
    "compNew": [
     {
      "company": "무신사",
@@ -24316,10 +24352,10 @@
      "url": "https://explore.jobs.netflix.net/careers/job/790319552098"
     }
    ],
-   "total": 265,
-   "archiveTotal": 491,
-   "preds": 357,
-   "compTotal": 537
+   "total": 267,
+   "archiveTotal": 467,
+   "preds": 356,
+   "compTotal": 539
   }
  ],
  "updated": "2026-12-10"

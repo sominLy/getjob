@@ -781,8 +781,8 @@
       "source": "링커리어",
       "url": "https://recruit.kakaobank.com/jobs",
       "hist": "수시 · 체험형/채용연계형 인턴을 꾸준히 돌림. 26년 관측: 비즈니스 기획·운영(전자금융) ~3/20, 신사업(서베이) 운영·기획 어시스턴트 ~5/19, AI 서비스 기획 어시스턴트 ~5/26, 서비스 기획자(인증기획) ~7/13. 금융 도메인 이해가 사실상 전제",
-      "doneBy": "kakaobank-263159",
-      "doneAt": "2026-08-31"
+      "doneBy": "jasoseol-106803",
+      "doneAt": "2026-11-02"
     },
     {
       "id": "line",
@@ -4434,18 +4434,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101360",
       "hist": "작년 11/28~12/16 ‘2025년 하반기 수시채용 (언론홍보, 영상콘텐츠기획, 회원서비스, 부동’ 기준 예상"
-    },
-    {
-      "id": "pred-sk핀크스-202611",
-      "company": "SK핀크스",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-11-29",
-      "end": "2026-12-09",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101350",
-      "hist": "작년 11/30~12/10 ‘하반기 신입·경력 채용’ 기준 예상"
     },
     {
       "id": "pred-우리은행-202611",
@@ -9936,20 +9924,52 @@
       "found": "2026-12-10"
     },
     {
-      "id": "linkareer-370240",
-      "company": "주식회사 투투",
-      "title": "초보 가능! 재택 주문관리 업무 직원모집(지역 장소무관)",
+      "id": "linkareer-370376",
+      "company": "교원프라퍼티",
+      "title": "Wells 영업관리(BM) 호남권(신입)",
       "type": "",
       "roles": [
-        "기획/전략",
-        "PM/서비스기획"
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370376",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370365",
+      "company": "네비웍스",
+      "title": "마케팅·기획 운영 담당자 채용 (신입~경력 3년)",
+      "type": "",
+      "roles": [
+        "마케팅"
       ],
       "start": "",
       "end": "2027-03-09",
       "endTime": "23:59",
       "confirmed": true,
       "source": "링커리어",
-      "url": "https://linkareer.com/activity/370240",
+      "url": "https://linkareer.com/activity/370365",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "wanted-402657",
+      "company": "비모소프트",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/402657",
       "hist": "",
       "found": "2026-12-10"
     }
