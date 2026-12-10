@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-10T01:34:48.640269+00:00",
+ "collectedAt": "2026-12-10T22:50:26.466794+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -508,6 +508,20 @@
   {
    "회사": "pfct",
    "플랫폼": "greetinghr",
+   "title": "[체험형 인턴] 여신상품 운영 매니저",
+   "career": "경력무관",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://pfct.career.greetinghr.com/ko/o/245525",
+   "cat": "운영·오퍼레이션",
+   "intern": true,
+   "openDate": "2026-11-19",
+   "new": false,
+   "found": "2026-11-19"
+  },
+  {
+   "회사": "pfct",
+   "플랫폼": "greetinghr",
    "title": "[전환형 인턴] B2B AI Product Owner Intern(PO, 프로덕트 오너)",
    "career": "경력무관",
    "emp": "인턴",
@@ -532,20 +546,6 @@
    "openDate": "2026-09-08",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "pfct",
-   "플랫폼": "greetinghr",
-   "title": "[체험형 인턴] 여신상품 운영 매니저",
-   "career": "경력무관",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://pfct.career.greetinghr.com/ko/o/245525",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-11-19",
-   "new": false,
-   "found": "2026-11-19"
   },
   {
    "회사": "강남언니",
@@ -574,20 +574,6 @@
    "openDate": "2026-12-07",
    "new": false,
    "found": "2026-12-07"
-  },
-  {
-   "회사": "강남언니",
-   "플랫폼": "greetinghr",
-   "title": "[강남언니] 영미권 콘텐츠 마케팅 인턴 (체험형)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.gangnamunni.com/ko/o/241737",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-10-23",
-   "new": false,
-   "found": "2026-10-23"
   },
   {
    "회사": "강남언니",
@@ -898,20 +884,6 @@
    "found": "2026-10-03"
   },
   {
-   "회사": "마이리얼트립",
-   "플랫폼": "greetinghr",
-   "title": "정보보안실 보안취약점 진단 매니저",
-   "career": "-",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://myrealtrip.career.greetinghr.com/ko/o/191458",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2025-12-05",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
    "회사": "마카롱팩토리",
    "플랫폼": "greetinghr",
    "title": "오피스 운영 담당자 - 총무/GA (전환형 인턴)",
@@ -1048,7 +1020,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -1332,18 +1304,60 @@
    "found": "2026-12-04"
   },
   {
-   "회사": "에코마케팅",
+   "회사": "와디즈",
    "플랫폼": "greetinghr",
-   "title": "퍼포먼스 마케터 인턴/신입 채용",
-   "career": "경력무관",
+   "title": "[간편 지원] 프로덕트 (PO)",
+   "career": "-",
    "emp": "-",
-   "due": "2026-12-10",
-   "link": "https://career.echomarketing.co.kr/ko/o/245259",
+   "due": "상시",
+   "link": "https://job.wadiz.io/ko/o/248054",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-10"
+  },
+  {
+   "회사": "와디즈",
+   "플랫폼": "greetinghr",
+   "title": "[간편 지원] 개발(프로덕트 엔지니어)",
+   "career": "-",
+   "emp": "-",
+   "due": "상시",
+   "link": "https://job.wadiz.io/ko/o/248049",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-10"
+  },
+  {
+   "회사": "와디즈",
+   "플랫폼": "greetinghr",
+   "title": "[간편 지원] 비즈니스 (광고 · 해외영업)",
+   "career": "-",
+   "emp": "-",
+   "due": "상시",
+   "link": "https://job.wadiz.io/ko/o/248039",
    "cat": "마케팅·브랜딩",
    "intern": false,
-   "openDate": "2026-11-20",
-   "new": false,
-   "found": "2026-11-23"
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-10"
+  },
+  {
+   "회사": "와디즈",
+   "플랫폼": "greetinghr",
+   "title": "[간편 지원] 마케팅 · 콘텐츠 기획",
+   "career": "-",
+   "emp": "-",
+   "due": "상시",
+   "link": "https://job.wadiz.io/ko/o/248013",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-09",
+   "new": true,
+   "found": "2026-12-10"
   },
   {
    "회사": "직방",
@@ -1428,6 +1442,20 @@
    "openDate": "2026-10-16",
    "new": false,
    "found": "2026-10-16"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
+   "title": "[어시스턴트] BDA 광고 데이터 산출 업무 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/248047",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-10"
   },
   {
    "회사": "카카오페이",
@@ -2001,7 +2029,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-09",
-   "openDate": "2026-12-07"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2015,7 +2043,7 @@
    "intern": false,
    "new": false,
    "found": "2026-09-29",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2029,7 +2057,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2043,7 +2071,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2057,7 +2085,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2071,7 +2099,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2085,7 +2113,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2099,7 +2127,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2113,7 +2141,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-21",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2127,7 +2155,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-06",
-   "openDate": "2026-12-07"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2141,7 +2169,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-22",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Anthropic",
@@ -2155,7 +2183,21 @@
    "intern": false,
    "new": false,
    "found": "2026-11-19",
-   "openDate": "2026-12-01"
+   "openDate": "2026-12-10"
+  },
+  {
+   "회사": "Anthropic",
+   "플랫폼": "global",
+   "title": "[Seoul] Applied AI Architect, Cyber",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-10",
+   "openDate": "2026-12-10"
   },
   {
    "회사": "Notion",
@@ -2440,20 +2482,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Account Strategist, Commerce and Consumer, LCS (Fixed-Term Contract) (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/101347727278777030",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-10",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English and Korean)",
    "career": "-",
    "emp": "-",
@@ -2538,20 +2566,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Strategic Partner Manager (Fixed-Term Contract) (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/123599368723800774",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-10",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Head of gTech Ads, Large Customer Sales, Korea (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2631,6 +2645,20 @@
    "intern": false,
    "new": false,
    "found": "2026-11-25",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Strategy and Operations Lead, Greater China and Korea GTM (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-10",
    "openDate": ""
   }
  ]

@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "jobs": [
+    {
+      "id": "linkareer-351531",
+      "company": "AIA생명보험",
+      "type": "",
+      "roles": [
+        "금융/심사"
+      ],
+      "start": "",
+      "end": "2026-12-10",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/351531",
+      "hist": "",
+      "found": "2026-09-17"
+    },
+    {
+      "id": "linkareer-367612",
+      "company": "온라인팜",
+      "title": "디자이너, 개발자, 병원영업 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-10",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/367612",
+      "hist": "",
+      "found": "2026-11-28"
+    },
     {
       "id": "linkareer-365810",
       "company": "아이쓰리시스템",

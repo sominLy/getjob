@@ -24356,7 +24356,134 @@
    "archiveTotal": 467,
    "preds": 356,
    "compTotal": 539
+  },
+  {
+   "date": "2026-12-11",
+   "added": [
+    {
+     "id": "linkareer-370586",
+     "company": "사회복지법인월드비전",
+     "title": "경기서부사업본부 참여나눔팀 (법인정규직/신입·경력 /1명)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-21",
+     "url": "https://linkareer.com/activity/370586"
+    },
+    {
+     "id": "linkareer-370581",
+     "company": "유진자산운용",
+     "title": "채권운용본부 ESG리서치팀 신규직원 채용 공고",
+     "roles": [
+      "금융/심사"
+     ],
+     "end": "2026-12-31",
+     "url": "https://linkareer.com/activity/370581"
+    },
+    {
+     "id": "linkareer-370579",
+     "company": "ABC마트코리아",
+     "title": "사무직 각 부문별 신입/경력 사원 모집",
+     "roles": [
+      "PM/서비스기획",
+      "마케팅",
+      "MD"
+     ],
+     "end": "2026-12-15",
+     "url": "https://linkareer.com/activity/370579"
+    },
+    {
+     "id": "linkareer-370569",
+     "company": "한국에너지기술연구원",
+     "title": "2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-28",
+     "url": "https://linkareer.com/activity/370569"
+    },
+    {
+     "id": "linkareer-370562",
+     "company": "용마로지스",
+     "title": "2026년 12월, 각 부문별 신입 및 경력 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/370562"
+    },
+    {
+     "id": "wanted-402767",
+     "company": "세이프에이아이",
+     "title": " · 상시/수시 채용으로 추정(마감일 미표기)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "",
+     "url": "https://www.wanted.co.kr/wd/402767"
+    },
+    {
+     "id": "global-anthropic-5507449008",
+     "company": "Anthropic",
+     "title": "[Seoul] Applied AI Architect, Cyber · Applied AI",
+     "roles": [],
+     "end": "",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+    },
+    {
+     "id": "global-google-108704017340605126",
+     "company": "Google",
+     "title": "Strategy and Operations Lead, Greater China and Korea GTM (E",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-351531",
+     "company": "AIA생명보험",
+     "end": "2026-12-10"
+    },
+    {
+     "id": "linkareer-367612",
+     "company": "온라인팜",
+     "end": "2026-12-10"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Product Manager (주문/결제/클레임)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248069"
+    },
+    {
+     "company": "컬리",
+     "title": "글로벌 뷰티PB 콘텐츠 마케터 (인턴)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/248015"
+    },
+    {
+     "company": "여기어때",
+     "title": "AD Sales Manager [충청지역]",
+     "url": "https://gccompany.career.greetinghr.com/ko/o/248139"
+    },
+    {
+     "company": "하이브",
+     "title": "[NEWEPICBASE] 사업관리지원*",
+     "url": "https://careers.hybecorp.com/ko/o/248090"
+    },
+    {
+     "company": "42dot",
+     "title": "Brand Marketer",
+     "url": "https://jobs.ashbyhq.com/42dot/41f52596-d272-47d5-b712-0239a3879b9c"
+    }
+   ],
+   "total": 273,
+   "archiveTotal": 469,
+   "preds": 356,
+   "compTotal": 537
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

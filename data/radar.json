@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-10T01:37:15.787Z",
+  "collectedAt": "2026-12-10T22:52:50.936Z",
   "errors": {},
   "jobs": [
     {
@@ -207,24 +207,6 @@
       "fit": false,
       "firstSeen": "2026-12-04",
       "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스뱅크 인프라 전직군 집중 채용\n토스쇼핑 MD 전직군 집중 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
-    },
-    {
-      "source": "toss",
-      "company": "토스",
-      "title": "로 가기",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=7884093003&sub_position_id=7884093003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C&job_category=product",
-      "years": null,
-      "noLimit": true,
-      "evidence": "모바일 제품에 대한 이해와 농도짙은 경험이 필요해요. 단, 경험의 깊이는 연차와 비례하지 않아 연차에 제한을 두고 있지 않아요.",
-      "roles": [],
-      "reqs": [
-        "SQL·데이터"
-      ],
-      "bucket": "open",
-      "fit": false,
-      "firstSeen": "2026-12-04",
-      "jd": "이런 분과 함께하고 싶어요\n모바일 제품에 대한 이해와 농도짙은 경험이 필요해요. 단, 경험의 깊이는 연차와 비례하지 않아 연차에 제한을 두고 있지 않아요.\n문제 발굴 → 지표 수립 → 가설 검증 → 실험 → 이터레이션의 풀 사이클을 본인이 직접 주도해 본 경험이 필요해요.\nAARRR 퍼널을 전반적으로 분석하고, 제품 생애주기에 따라 개선이 필요한 퍼널 단계의 문제를 정의하여 지표를 개선해본 경험이 필요해요.\n애자일한 프로세스로 비즈니스와 제품에 유의미한 성과를 만들거나, 실패를 통해 러닝한 경험이 필요해요.\n데이터 기반으로 다양하고 복잡한 문제를 해결하는 Analytic Mindset이 필요해요.\nUser Interview, Usability Test, Survey 등을 통해 사용자 피드백을 도출한 경험이 있다면 더 좋아요.\n넓은 시야를 통해 틀에 갇히지 않는 새로운 기회를 발굴하며, 도전정신이 있는 분이면 더 좋아요.\n"
     },
     {
       "source": "toss",
@@ -579,27 +561,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Account Strategist, Commerce and Consumer, LCS (Fixed-Term Contract) (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/101347727278777030-account-strategist-commerce-and-consumer-lcs-fixedterm-contract-english-korean",
-      "years": null,
-      "noLimit": false,
-      "evidence": "Bachelor's degree or equivalent practical experience.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "open",
-      "fit": false,
-      "firstSeen": "2026-11-10",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\nExperience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nExperience in Google Workspace applications, including docs, slides, sheets, and forms.\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English and Korean)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -766,27 +727,6 @@
       "fit": false,
       "firstSeen": "2026-12-04",
       "jd": "Minimum qualifications\nBachelor's degree in Network Engineering, Telecom Engineering, a related technical field, or equivalent practical experience.\n3 years of experience in Dense Wavelength Division Multiplexing (DWDM) or Transmission Control Protocol/Internet Protocol (TCP/IP) or system design operations methodology.\nAbility to communicate in English and Korean fluently in order to interact with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Strategic Partner Manager (Fixed-Term Contract) (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/123599368723800774-strategic-partner-manager-fixedterm-contract-english-korean",
-      "years": null,
-      "noLimit": false,
-      "evidence": "Bachelor's degree or equivalent practical experience.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "open",
-      "fit": false,
-      "firstSeen": "2026-11-10",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n1 year of experience in business development, partnerships, management consulting, or investment banking.\nExperience in the consumer electronics, auto, OEMs, telecom, e-Commerce/retail, apps, ads, gaming, or technology industries.\nExperience working with C-level executives and cross-functionally across all levels of management.\n\nExperience managing agreements or partnerships.\nAbility to communicate in English and Korean fluently to interact in this customer-facing role.\n"
     },
     {
       "source": "google",
@@ -1346,6 +1286,28 @@
       "fit": false,
       "firstSeen": "2026-11-19",
       "jd": "qualifications \n 15+ years of enterprise sales experience, preferably driving adoption of SaaS or emerging technologies\n 5+ years of sales leadership experience within the Enterprise segment\n Proven track record of building and leading high-performing sales teams selling into large enterprises, with demonstrated success in coaching and developing AEs\n Experience establishing and scaling sales processes, tools, and methodologies in fast-growing organizations\n Strong technical acumen with ability to enable credible AI conversations\n Track record of successful partnership with technical teams throughout the customer journey\n Deep understanding of enterprise buying cycles, procurement frameworks, and common pain points across industries\n Demonstrated ability to navigate complex, multithreaded sales cycles across diverse stakeholder groups and drive cross-functional initiatives\n Experience managing complex enterprise sales cycles and helping AEs secure strategic deals\n Excellent communication skills and ability to build relationships across all levels, from individual contributors to C-suite executives\n Strategic approach to market analysis combined with tactical excellence in execution\n Passion for AI technology and commitment to its safe, responsible development\n Business-level Korean required; English proficiency strongly preferred\n "
+    },
+    {
+      "source": "anthropic",
+      "company": "Anthropic",
+      "title": "[Seoul] Applied AI Architect, Cyber",
+      "location": "Seoul, South Korea",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability manag",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-10",
+      "jd": "You may be a good fit if you have \n 5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability management\n Experience in a technical customer-facing role (Solutions Architect, Sales Engineer, security consultant, TAM), or on a security team where you had to win investment from leadership\n Experience with large Korean enterprise customers and complex, multi-stakeholder buying cycles, including working alongside the systems integrators, vendors, and partners already in the account\n The ability to translate between security teams, engineering teams, and executives\n Comfort with Python, CI/CD, and cloud environments, plus hands-on experience using LLMs for security work such as code review, vulnerability discovery, triage, or investigation\n A love of teaching and a collaborative approach to working across teams, time zones, and competing priorities\n Native-level Korean fluency and business-level English\n Strong candidates may also have \n Familiarity with Korean security and regulatory frameworks, such as ISMS-P, the Personal Information Protection Act (PIPA), financial-sector network separation rules, and the National Network Security Framework (N2SF)\n "
     }
   ]
 }

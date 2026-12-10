@@ -2530,22 +2530,6 @@
       "found": "2026-09-17"
     },
     {
-      "id": "linkareer-351531",
-      "company": "AIA생명보험",
-      "type": "",
-      "roles": [
-        "금융/심사"
-      ],
-      "start": "",
-      "end": "2026-12-10",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/351531",
-      "hist": "",
-      "found": "2026-09-17"
-    },
-    {
       "id": "my-BAT비에이티",
       "company": "BAT(비에이티)",
       "type": "스타트업",
@@ -9370,23 +9354,6 @@
       "found": "2026-11-28"
     },
     {
-      "id": "linkareer-367612",
-      "company": "온라인팜",
-      "title": "디자이너, 개발자, 병원영업 채용",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-10",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/367612",
-      "hist": "",
-      "found": "2026-11-28"
-    },
-    {
       "id": "linkareer-367977",
       "company": "신풍제약",
       "title": "2026년 하반기 마케팅팀 신입 및 경력 채용",
@@ -9971,6 +9938,135 @@
       "source": "원티드",
       "url": "https://www.wanted.co.kr/wd/402657",
       "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370586",
+      "company": "사회복지법인월드비전",
+      "title": "경기서부사업본부 참여나눔팀 (법인정규직/신입·경력 /1명)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370586",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370581",
+      "company": "유진자산운용",
+      "title": "채권운용본부 ESG리서치팀 신규직원 채용 공고",
+      "type": "",
+      "roles": [
+        "금융/심사"
+      ],
+      "start": "",
+      "end": "2026-12-31",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370581",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370579",
+      "company": "ABC마트코리아",
+      "title": "사무직 각 부문별 신입/경력 사원 모집",
+      "type": "",
+      "roles": [
+        "PM/서비스기획",
+        "마케팅",
+        "MD"
+      ],
+      "start": "",
+      "end": "2026-12-15",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370579",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370569",
+      "company": "한국에너지기술연구원",
+      "title": "2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "16:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370569",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370562",
+      "company": "용마로지스",
+      "title": "2026년 12월, 각 부문별 신입 및 경력 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370562",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "wanted-402767",
+      "company": "세이프에이아이",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "",
+      "endTime": "",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/402767",
+      "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "global-anthropic-5507449008",
+      "company": "Anthropic",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Anthropic 채용페이지",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+      "hist": "[Seoul] Applied AI Architect, Cyber · Applied AI",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "global-google-108704017340605126",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126",
+      "hist": "Strategy and Operations Lead, Greater China and Korea GTM (English, Korean)",
       "found": "2026-12-10"
     }
   ]
