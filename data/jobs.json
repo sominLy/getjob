@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -4239,24 +4239,6 @@
       "found": "2026-11-18"
     },
     {
-      "id": "jasoseol-107299",
-      "company": "에너지경제연구원(KEEI)",
-      "title": "2027년도 상반기 정규직(부연구위원 이상) 채용공고",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "리서치"
-      ],
-      "start": "2026-11-18",
-      "end": "2026-12-11",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478070&)",
-      "hist": "",
-      "found": "2026-11-20"
-    },
-    {
       "id": "jasoseol-107317",
       "company": "에이피알",
       "title": "[영업] 메디큐브 플래그십 스토어(성수/홍대) 계약직 사원 모집",
@@ -7819,7 +7801,9 @@
       "confirmed": false,
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/103265",
-      "hist": "작년 03/24~04/05 ‘신입사원 수시채용 - 설비엔지니어(기계)’ 기준 예상"
+      "hist": "작년 03/24~04/05 ‘신입사원 수시채용 - 설비엔지니어(기계)’ 기준 예상",
+      "doneBy": "linkareer-370836",
+      "doneAt": "2026-12-20"
     },
     {
       "id": "pred-한국도로공사-202703",
@@ -10011,7 +9995,8 @@
       "source": "원티드",
       "url": "https://www.wanted.co.kr/wd/402767",
       "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
-      "found": "2026-12-11"
+      "found": "2026-12-11",
+      "title": "[사업기획] 전략기획팀 담당자"
     },
     {
       "id": "global-anthropic-5507449008",
@@ -10056,6 +10041,108 @@
       "url": "https://linkareer.com/activity/370683",
       "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
       "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370852",
+      "company": "한국펀드파트너스",
+      "title": "경영관리팀 신입직원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370852",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-370849",
+      "company": "헥토데이터",
+      "title": "결제 시장을 새롭게 리드할 PG 영업 신입/경력 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-11",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370849",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-370848",
+      "company": "헥토",
+      "title": "Chairman Staff (커뮤니케이션 및 사업전략·글로벌)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2027-03-11",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370848",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-370847",
+      "company": "네패스아크",
+      "title": "영업/마케팅 담당자 모집",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-11",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370847",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-370836",
+      "company": "LS MnM",
+      "title": "신입/경력사원 수시채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370836",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "wanted-402997",
+      "company": "넥스트그라운드",
+      "title": "[인턴] 앱/웹 서비스 기획 (PM)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2026-12-25",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/402997",
+      "hist": "",
+      "found": "2026-12-12"
     }
   ]
 }

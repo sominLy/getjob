@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-11T04:29:27.815780+00:00",
+ "collectedAt": "2026-12-11T22:50:14.166439+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -798,6 +798,20 @@
    "openDate": "2026-10-22",
    "new": false,
    "found": "2026-10-22"
+  },
+  {
+   "회사": "뤼튼",
+   "플랫폼": "greetinghr",
+   "title": "Data Ops Manager",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.wrtn.io/ko/o/248274",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-11",
+   "new": true,
+   "found": "2026-12-11"
   },
   {
    "회사": "마이리얼트립",
@@ -2014,7 +2028,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-11"
   },
   {
@@ -2571,20 +2585,6 @@
    "emp": "-",
    "due": "Seoul, South Korea",
    "link": "https://www.google.com/about/careers/applications/jobs/results/134693011551331014",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-11",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Head of gTech Ads, Large Customer Sales, Korea (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/105591137787355846",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
    "new": false,

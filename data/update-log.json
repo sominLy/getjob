@@ -24494,7 +24494,116 @@
    "archiveTotal": 455,
    "preds": 354,
    "compTotal": 530
+  },
+  {
+   "date": "2026-12-12",
+   "added": [
+    {
+     "id": "linkareer-370852",
+     "company": "한국펀드파트너스",
+     "title": "경영관리팀 신입직원 채용",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-27",
+     "url": "https://linkareer.com/activity/370852"
+    },
+    {
+     "id": "linkareer-370849",
+     "company": "헥토데이터",
+     "title": "결제 시장을 새롭게 리드할 PG 영업 신입/경력 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-03-11",
+     "url": "https://linkareer.com/activity/370849"
+    },
+    {
+     "id": "linkareer-370848",
+     "company": "헥토",
+     "title": "Chairman Staff (커뮤니케이션 및 사업전략·글로벌)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2027-03-11",
+     "url": "https://linkareer.com/activity/370848"
+    },
+    {
+     "id": "linkareer-370847",
+     "company": "네패스아크",
+     "title": "영업/마케팅 담당자 모집",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-03-11",
+     "url": "https://linkareer.com/activity/370847"
+    },
+    {
+     "id": "linkareer-370836",
+     "company": "LS MnM",
+     "title": "신입/경력사원 수시채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/370836"
+    },
+    {
+     "id": "wanted-402997",
+     "company": "넥스트그라운드",
+     "title": "[인턴] 앱/웹 서비스 기획 (PM)",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2026-12-25",
+     "url": "https://www.wanted.co.kr/wd/402997"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-107299",
+     "company": "에너지경제연구원(KEEI)",
+     "end": "2026-12-11"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Growth Marketer (옴니채널)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248222"
+    },
+    {
+     "company": "무신사",
+     "title": "Global Contents Marketer (Beauty PB)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248227"
+    },
+    {
+     "company": "무신사",
+     "title": "Program Manager (AI Native)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248261"
+    },
+    {
+     "company": "무신사",
+     "title": "소싱/생산관리 담당자 (PB 브랜드/캐주얼)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/246831"
+    },
+    {
+     "company": "컬리",
+     "title": "컬리N마트 CRM Strategy Manager",
+     "url": "https://kurly.career.greetinghr.com/ko/o/248268"
+    },
+    {
+     "company": "당근",
+     "title": "Content Producer (계약직) - 로컬 비즈니스 (사업주 커뮤니케이션)",
+     "url": "https://about.daangn.com?gh_jid=8231371003"
+    }
+   ],
+   "total": 279,
+   "archiveTotal": 456,
+   "preds": 353,
+   "compTotal": 532
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

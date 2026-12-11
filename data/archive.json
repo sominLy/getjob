@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "jobs": [
+    {
+      "id": "jasoseol-107299",
+      "company": "에너지경제연구원(KEEI)",
+      "title": "2027년도 상반기 정규직(부연구위원 이상) 채용공고",
+      "type": "공기업",
+      "roles": [
+        "기획/전략",
+        "리서치"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-11",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478070&)",
+      "hist": "",
+      "found": "2026-11-20"
+    },
     {
       "id": "linkareer-351531",
       "company": "AIA생명보험",

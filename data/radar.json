@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T04:31:54.342Z",
+  "collectedAt": "2026-12-11T22:52:37.308Z",
   "errors": {},
   "jobs": [
     {
@@ -731,24 +731,23 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Head of gTech Ads, Large Customer Sales, Korea (English, Korean)",
+      "title": "Growth Manager, App Sales (English, Korean)",
       "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/105591137787355846-head-of-gtech-ads-large-customer-sales-korea-english-korean",
-      "years": 15,
+      "level": "Early",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/96634592303162054-growth-manager-app-sales-english-korean",
+      "years": 2,
       "noLimit": false,
-      "evidence": "15 years of experience working within commercial business organizations, technical project/program management, solutions consulting, or enterprise customer-facing roles, translating technical capabilities into commercial",
+      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
       "roles": [
         "세일즈·파트너십"
       ],
       "reqs": [
-        "영어",
-        "B2B"
+        "영어"
       ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-11",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n15 years of experience working within commercial business organizations, technical project/program management, solutions consulting, or enterprise customer-facing roles, translating technical capabilities into commercial goals.\n5 years of people management experience leading customer-facing technical or consultative services teams (e.g., engagement managers, solutions/deployment engineers, solutions architects, or technical consultants).\nAbility to communicate in English and Korean fluently to support executive client relationships and local market operations in Korea.\n"
+      "bucket": "junior",
+      "fit": true,
+      "firstSeen": "2026-12-11",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently to communicate in this customer-facing business role.\n"
     },
     {
       "source": "google",
