@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-10T22:50:26.466794+00:00",
+ "collectedAt": "2026-12-11T04:29:27.815780+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -1314,7 +1314,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -1328,7 +1328,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -1342,7 +1342,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -1356,7 +1356,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-09",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -1454,7 +1454,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-10"
   },
   {
@@ -2004,6 +2004,20 @@
    "found": "2026-11-25"
   },
   {
+   "회사": "쿠팡",
+   "플랫폼": "greenhouse",
+   "title": "[쿠팡CFS] 2026년 하반기 물류리더 START 1기 신입 팀캡틴 공개채용",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8475678",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-10",
+   "new": true,
+   "found": "2026-12-11"
+  },
+  {
    "회사": "당근",
    "플랫폼": "greenhouse",
    "title": "Operations Manager (인턴) - 커머스",
@@ -2195,7 +2209,7 @@
    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-10",
    "openDate": "2026-12-10"
   },
@@ -2657,7 +2671,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-10",
    "openDate": ""
   }

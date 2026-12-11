@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -4355,36 +4355,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
       "hist": "Manager, Applied AI Architect · Applied AI",
       "found": "2026-11-21"
-    },
-    {
-      "id": "pred-주택도시보증공사-202611",
-      "company": "주택도시보증공사(HUG)",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "영업",
-        "금융/심사"
-      ],
-      "start": "2026-11-25",
-      "end": "2026-12-10",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101332",
-      "hist": "작년 11/26~12/11 ‘2026년 상반기 체험형 청년인턴 채용공고’ 기준 예상"
-    },
-    {
-      "id": "pred-한국우편사업진흥원-202611",
-      "company": "한국우편사업진흥원(POSA)",
-      "type": "공기업",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-11-26",
-      "end": "2026-12-10",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101394",
-      "hist": "작년 11/27~12/11 ‘신규직원 채용공고’ 기준 예상"
     },
     {
       "id": "pred-sk멀티유틸리티-202611",
@@ -10068,6 +10038,24 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126",
       "hist": "Strategy and Operations Lead, Greater China and Korea GTM (English, Korean)",
       "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370683",
+      "company": "한화컴파운드",
+      "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획",
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370683",
+      "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
+      "found": "2026-12-11"
     }
   ]
 }

@@ -24437,6 +24437,17 @@
      "roles": [],
      "end": "",
      "url": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126"
+    },
+    {
+     "id": "linkareer-370683",
+     "company": "한화컴파운드",
+     "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+     "roles": [
+      "PM/서비스기획",
+      "기획/전략"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/370683"
     }
    ],
    "archived": [
@@ -24479,10 +24490,10 @@
      "url": "https://jobs.ashbyhq.com/42dot/41f52596-d272-47d5-b712-0239a3879b9c"
     }
    ],
-   "total": 273,
-   "archiveTotal": 469,
-   "preds": 356,
-   "compTotal": 537
+   "total": 274,
+   "archiveTotal": 455,
+   "preds": 354,
+   "compTotal": 530
   }
  ],
  "updated": "2026-12-11"
