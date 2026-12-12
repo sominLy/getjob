@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T04:21:18.070Z",
+  "collectedAt": "2026-12-12T22:52:36.132Z",
   "errors": {},
   "jobs": [
     {
@@ -1225,6 +1225,28 @@
     {
       "source": "anthropic",
       "company": "Anthropic",
+      "title": "Manager, Account Executive",
+      "location": "Seoul, South Korea",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
+      "years": 15,
+      "noLimit": false,
+      "evidence": "15+ years of enterprise sales experience, preferably driving adoption of SaaS or emerging technologies",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-11-19",
+      "jd": "qualifications \n 15+ years of enterprise sales experience, preferably driving adoption of SaaS or emerging technologies\n 5+ years of sales leadership experience within the Enterprise segment\n Proven track record of building and leading high-performing sales teams selling into large enterprises, with demonstrated success in coaching and developing AEs\n Experience establishing and scaling sales processes, tools, and methodologies in fast-growing organizations\n Strong technical acumen with ability to enable credible AI conversations\n Track record of successful partnership with technical teams throughout the customer journey\n Deep understanding of enterprise buying cycles, procurement frameworks, and common pain points across industries\n Demonstrated ability to navigate complex, multithreaded sales cycles across diverse stakeholder groups and drive cross-functional initiatives\n Experience managing complex enterprise sales cycles and helping AEs secure strategic deals\n Excellent communication skills and ability to build relationships across all levels, from individual contributors to C-suite executives\n Strategic approach to market analysis combined with tactical excellence in execution\n Passion for AI technology and commitment to its safe, responsible development\n Business-level Korean required; English proficiency strongly preferred\n "
+    },
+    {
+      "source": "anthropic",
+      "company": "Anthropic",
       "title": "Manager, Applied AI Architect",
       "location": "Seoul, South Korea",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
@@ -1263,28 +1285,6 @@
       "fit": false,
       "firstSeen": "2026-10-22",
       "jd": "Minimum qualifications \n PhD in Economics\n Strong track record of empirical research, particularly studies combining novel data sources and economic theory or implementing frontier methods in causal inference and machine learning\n Demonstrated experience working in, and relevant relationships across, the region\n Proficiency in Python, R, SQL, or similar tools for large-scale data analysis\n Demonstrated ability to lead complex research projects from conception to publication\n Demonstrated ability to communicate technical findings to diverse audiences\n Demonstrated ability to build relationships across academic, policy, and industry communities\n Preferred qualifications \n Experience relevant to the study of AI’s impact on the economy, such as labor market analysis and occupational change; task-based approaches to technological transformation; large-scale data analysis and econometric methods; large language models for social science research; policy-relevant economic research; experimental and quasi-experimental methods for causal inference; macroeconomic modeling and time series forecasting; or agent-based modeling and large-scale simulation\n Experience working with novel datasets and measurement systems\n Comfort learning new technical tools and frameworks\n Strong interest in ensuring AI development benefits humanity\n Comfort working with AI systems and ability to think critically about their capabilities and limitations\n Representative projects \n How Australia Uses Claude: Findings from the Anthropic Economic Index \n Anthropic Economic Index Report: Economic Primitives \n Anthropic Economic Index Report: Uneven Geographic and Enterprise AI Adoption \n Estimating AI productivity gains from Claude conversations \n The Anthropic Economic Index \n "
-    },
-    {
-      "source": "anthropic",
-      "company": "Anthropic",
-      "title": "Sales Director ",
-      "location": "Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
-      "years": 15,
-      "noLimit": false,
-      "evidence": "15+ years of enterprise sales experience, preferably driving adoption of SaaS or emerging technologies",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어",
-        "AI·LLM",
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-19",
-      "jd": "qualifications \n 15+ years of enterprise sales experience, preferably driving adoption of SaaS or emerging technologies\n 5+ years of sales leadership experience within the Enterprise segment\n Proven track record of building and leading high-performing sales teams selling into large enterprises, with demonstrated success in coaching and developing AEs\n Experience establishing and scaling sales processes, tools, and methodologies in fast-growing organizations\n Strong technical acumen with ability to enable credible AI conversations\n Track record of successful partnership with technical teams throughout the customer journey\n Deep understanding of enterprise buying cycles, procurement frameworks, and common pain points across industries\n Demonstrated ability to navigate complex, multithreaded sales cycles across diverse stakeholder groups and drive cross-functional initiatives\n Experience managing complex enterprise sales cycles and helping AEs secure strategic deals\n Excellent communication skills and ability to build relationships across all levels, from individual contributors to C-suite executives\n Strategic approach to market analysis combined with tactical excellence in execution\n Passion for AI technology and commitment to its safe, responsible development\n Business-level Korean required; English proficiency strongly preferred\n "
     },
     {
       "source": "anthropic",

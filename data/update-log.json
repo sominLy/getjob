@@ -24603,7 +24603,29 @@
    "archiveTotal": 450,
    "preds": 353,
    "compTotal": 533
+  },
+  {
+   "date": "2026-12-13",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106710",
+     "company": "아이지넷",
+     "end": "2026-12-12"
+    },
+    {
+     "id": "linkareer-369252",
+     "company": "한국능률협회컨설팅",
+     "end": "2026-12-12"
+    }
+   ],
+   "removed": [],
+   "compNew": [],
+   "total": 277,
+   "archiveTotal": 452,
+   "preds": 353,
+   "compTotal": 533
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "jobs": [
+    {
+      "id": "jasoseol-106710",
+      "company": "아이지넷",
+      "title": "각 부문별 신입·경력사원 채용",
+      "type": "",
+      "roles": [
+        "영업",
+        "고객/CS"
+      ],
+      "start": "2026-10-12",
+      "end": "2026-12-12",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://recruit.bodoc.co.kr/recruit",
+      "hist": "",
+      "found": "2026-10-14"
+    },
+    {
+      "id": "linkareer-369252",
+      "company": "한국능률협회컨설팅",
+      "title": "정부정책 컨설팅 프로젝트 운영지원(BA) 모집",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-12",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369252",
+      "hist": "",
+      "found": "2026-12-05"
+    },
     {
       "id": "jasoseol-107299",
       "company": "에너지경제연구원(KEEI)",
