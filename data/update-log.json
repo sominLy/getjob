@@ -24625,7 +24625,54 @@
    "archiveTotal": 445,
    "preds": 353,
    "compTotal": 533
+  },
+  {
+   "date": "2026-12-14",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106716",
+     "company": "NHN Enterprise",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-367116",
+     "company": "에프앤자산평가",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-367115",
+     "company": "에프앤자산평가",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-367977",
+     "company": "신풍제약",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-367963",
+     "company": "SFA반도체",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-369653",
+     "company": "녹십자웰빙",
+     "end": "2026-12-13"
+    },
+    {
+     "id": "linkareer-370304",
+     "company": "섹타나인",
+     "end": "2026-12-13"
+    }
+   ],
+   "removed": [],
+   "compNew": [],
+   "total": 270,
+   "archiveTotal": 452,
+   "preds": 353,
+   "compTotal": 525
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

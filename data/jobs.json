@@ -2891,21 +2891,6 @@
       "found": "2026-10-14"
     },
     {
-      "id": "jasoseol-106716",
-      "company": "NHN Enterprise",
-      "title": "IDC 운영자 (판교)",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-13",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4442959527668758638?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Enterprise_Tech",
-      "hist": "",
-      "found": "2026-10-14"
-    },
-    {
       "id": "global-google-104173546518782662",
       "company": "Google",
       "type": "외국계",
@@ -9195,40 +9180,6 @@
       "found": "2026-11-24"
     },
     {
-      "id": "linkareer-367116",
-      "company": "에프앤자산평가",
-      "title": "마케팅본부 정규직 채용(~12/13)",
-      "type": "",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/367116",
-      "hist": "",
-      "found": "2026-11-26"
-    },
-    {
-      "id": "linkareer-367115",
-      "company": "에프앤자산평가",
-      "title": "평가사업본부(외화채권실) 정규직원 채용(~12/13)",
-      "type": "",
-      "roles": [
-        "금융/심사"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/367115",
-      "hist": "",
-      "found": "2026-11-26"
-    },
-    {
       "id": "global-google-139638833896399558",
       "company": "Google",
       "type": "외국계",
@@ -9288,41 +9239,6 @@
       "url": "https://linkareer.com/activity/367625",
       "hist": "",
       "found": "2026-11-28"
-    },
-    {
-      "id": "linkareer-367977",
-      "company": "신풍제약",
-      "title": "2026년 하반기 마케팅팀 신입 및 경력 채용",
-      "type": "",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/367977",
-      "hist": "",
-      "found": "2026-12-01"
-    },
-    {
-      "id": "linkareer-367963",
-      "company": "SFA반도체",
-      "title": "[공채] [신입] PKG기술팀 Back-End 공정 Engineer",
-      "type": "",
-      "roles": [
-        "PM/서비스기획",
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/367963",
-      "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
-      "found": "2026-12-01"
     },
     {
       "id": "global-openai-1b4d1f86-7b2a-438c-aa6a-",
@@ -9588,23 +9504,6 @@
       "found": "2026-12-08"
     },
     {
-      "id": "linkareer-369653",
-      "company": "녹십자웰빙",
-      "title": "병의원영업(MR)_수도권(신입/경력)",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/369653",
-      "hist": "",
-      "found": "2026-12-08"
-    },
-    {
       "id": "linkareer-369650",
       "company": "비씨월드제약",
       "title": "헬스케어 2026년 4차 정기채용",
@@ -9688,23 +9587,6 @@
       "url": "https://linkareer.com/activity/369983",
       "hist": "",
       "found": "2026-12-09"
-    },
-    {
-      "id": "linkareer-370304",
-      "company": "섹타나인",
-      "title": "모바일쿠폰 MD 신입 채용",
-      "type": "",
-      "roles": [
-        "MD"
-      ],
-      "start": "",
-      "end": "2026-12-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/370304",
-      "hist": "",
-      "found": "2026-12-10"
     },
     {
       "id": "linkareer-370301",
