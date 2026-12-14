@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "jobs": [
+    {
+      "id": "jasoseol-106722",
+      "company": "신세계인터내셔날",
+      "title": "국내/해외 영업·디자인 인턴 모집 (퍼셀·스튜디오 톰보이·어뮤즈)",
+      "type": "대기업",
+      "roles": [
+        "영업관리",
+        "영업",
+        "콘텐츠",
+        "마케팅"
+      ],
+      "start": "2026-10-14",
+      "end": "2026-12-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://jasoseol.com/recruit/106722",
+      "hist": "",
+      "found": "2026-10-25"
+    },
+    {
+      "id": "jasoseol-107208",
+      "company": "삼구아이앤씨",
+      "title": "신세계인터내셔날 코스메틱부문 비디비치 마케팅팀 글로벌 인턴 채용",
+      "type": "중견기업",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-11-11",
+      "end": "2026-12-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://linkareer.com/activity/361040",
+      "hist": "",
+      "found": "2026-11-13"
+    },
+    {
+      "id": "jasoseol-106754",
+      "company": "NHN Cloud",
+      "title": "법무",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-14",
+      "end": "2026-12-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4393119308199846458?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Corporate",
+      "hist": "",
+      "found": "2026-11-22"
+    },
+    {
+      "id": "linkareer-369650",
+      "company": "비씨월드제약",
+      "title": "헬스케어 2026년 4차 정기채용",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "마케팅",
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369650",
+      "hist": "",
+      "found": "2026-12-08"
+    },
     {
       "id": "jasoseol-106716",
       "company": "NHN Enterprise",

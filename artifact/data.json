@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-14T02:32:31.151440+00:00",
+ "collectedAt": "2026-12-14T22:50:01.402327+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -19,7 +19,7 @@
    "회사": "BAT",
    "플랫폼": "greetinghr",
    "title": "콘텐츠 PD (1~3년이하)",
-   "career": "경력 1년~8",
+   "career": "경력 1년~3",
    "emp": "정규직",
    "due": "상시",
    "link": "https://bat.career.greetinghr.com/ko/o/240861",
@@ -54,20 +54,6 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-08-06",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "BAT",
-   "플랫폼": "greetinghr",
-   "title": "뷰티 매거진 콘텐츠 매니저 (1-3년차)",
-   "career": "경력 1년~",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://bat.career.greetinghr.com/ko/o/233195",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-08-14",
    "new": false,
    "found": "2026-10-03"
   },
@@ -676,6 +662,20 @@
   {
    "회사": "넛지헬스케어",
    "플랫폼": "greetinghr",
+   "title": "[캐시워크] 콘텐츠/CRM마케팅 채용전환형 인턴",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://cashwalk12.career.greetinghr.com/ko/o/234579",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-14",
+   "new": true,
+   "found": "2026-12-14"
+  },
+  {
+   "회사": "넛지헬스케어",
+   "플랫폼": "greetinghr",
    "title": "[캐시워크] 퍼포먼스마케팅 채용전환형 인턴",
    "career": "신입",
    "emp": "인턴",
@@ -816,6 +816,20 @@
   {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
+   "title": "국내사업실 국내 T&A팀 사업개발 매니저",
+   "career": "-",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://myrealtrip.career.greetinghr.com/ko/o/248391",
+   "cat": "전략·사업",
+   "intern": false,
+   "openDate": "2026-12-14",
+   "new": true,
+   "found": "2026-12-14"
+  },
+  {
+   "회사": "마이리얼트립",
+   "플랫폼": "greetinghr",
    "title": "T&A실 유럽팀 사업개발 매니저",
    "career": "-",
    "emp": "정규직",
@@ -950,7 +964,7 @@
    "cat": "데이터·리서치",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -964,7 +978,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -978,7 +992,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -992,7 +1006,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1006,7 +1020,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1020,7 +1034,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1048,7 +1062,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1062,7 +1076,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1488,20 +1502,6 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 해외 결제 마케팅 업무 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247682",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-07",
-   "new": false,
-   "found": "2026-12-07"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
    "title": "[어시스턴트] 브랜드 마케팅 업무 지원",
    "career": "신입",
    "emp": "인턴",
@@ -1628,6 +1628,20 @@
   {
    "회사": "팀스파르타",
    "플랫폼": "greetinghr",
+   "title": "Account Executive (AX Consultant)",
+   "career": "경력 1년~5",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://career.spartaclub.kr/ko/o/236582",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-09-10",
+   "new": true,
+   "found": "2026-12-14"
+  },
+  {
+   "회사": "팀스파르타",
+   "플랫폼": "greetinghr",
    "title": "B2B 사업 운영 매니저 (AX 교육사업)",
    "career": "경력 1년~5",
    "emp": "정규직",
@@ -1694,6 +1708,20 @@
    "openDate": "2026-09-09",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "하이브",
+   "플랫폼": "greetinghr",
+   "title": "[DRIMAGE] 아티스트 IP 콘텐츠·시나리오 기획",
+   "career": "경력 1년~",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://careers.hybecorp.com/ko/o/248406",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-14",
+   "new": true,
+   "found": "2026-12-14"
   },
   {
    "회사": "하이브",
@@ -1864,20 +1892,6 @@
    "found": "2026-10-02"
   },
   {
-   "회사": "하이컨시",
-   "플랫폼": "greetinghr",
-   "title": "[시대인재] 성인교육 사업 부문별 신입/경력 채용 (온라인 교육 사업/상품 기획)",
-   "career": "경력무관",
-   "emp": "-",
-   "due": "상시",
-   "link": "https://hiconsy.career.greetinghr.com/ko/o/239439",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-10-02",
-   "new": false,
-   "found": "2026-10-02"
-  },
-  {
    "회사": "헥토",
    "플랫폼": "greetinghr",
    "title": "[헥토] Chairman Staff (커뮤니케이션 및 사업전략·글로벌)",
@@ -1992,20 +2006,6 @@
   {
    "회사": "쿠팡",
    "플랫폼": "greenhouse",
-   "title": "[쿠팡] 중/소형 셀러 광고 영업 담당자(신입/정규직) (Ads SMB Sales)",
-   "career": "주니어(제목 기준)",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8416462",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-11-25",
-   "new": false,
-   "found": "2026-11-25"
-  },
-  {
-   "회사": "쿠팡",
-   "플랫폼": "greenhouse",
    "title": "[쿠팡CFS] 2026년 하반기 물류리더 START 1기 신입 팀캡틴 공개채용",
    "career": "주니어(제목 기준)",
    "emp": "-",
@@ -2086,6 +2086,20 @@
    "new": false,
    "found": "2026-10-03",
    "openDate": "2026-12-10"
+  },
+  {
+   "회사": "Anthropic",
+   "플랫폼": "global",
+   "title": "Cybersecurity Sales Specialist",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-14",
+   "openDate": "2026-12-13"
   },
   {
    "회사": "Anthropic",
@@ -2480,6 +2494,20 @@
    "openDate": "2026-12-02"
   },
   {
+   "회사": "OpenAI",
+   "플랫폼": "global",
+   "title": "Applied AI Architect, Cyber | Korea",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-14",
+   "openDate": "2026-12-14"
+  },
+  {
    "회사": "Google",
    "플랫폼": "global",
    "title": "Customer Engineer, Google Cloud (English, Korean)",
@@ -2491,20 +2519,6 @@
    "intern": false,
    "new": false,
    "found": "2026-12-04",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English and Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/125177182942044870",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-10-28",
    "openDate": ""
   },
   {
@@ -2552,20 +2566,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Agentic Data Cloud Sales Specialist III, Google Cloud (Korean, English)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/108530052911506118",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-10-28",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2575,6 +2575,20 @@
    "intern": false,
    "new": false,
    "found": "2026-11-11",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-14",
    "openDate": ""
   },
   {

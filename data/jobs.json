@@ -3257,26 +3257,6 @@
       "found": "2026-10-23"
     },
     {
-      "id": "jasoseol-106722",
-      "company": "신세계인터내셔날",
-      "title": "국내/해외 영업·디자인 인턴 모집 (퍼셀·스튜디오 톰보이·어뮤즈)",
-      "type": "대기업",
-      "roles": [
-        "영업관리",
-        "영업",
-        "콘텐츠",
-        "마케팅"
-      ],
-      "start": "2026-10-14",
-      "end": "2026-12-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jasoseol.com/recruit/106722",
-      "hist": "",
-      "found": "2026-10-25"
-    },
-    {
       "id": "jasoseol-106892",
       "company": "NHN Enterprise",
       "title": "클라우드 서비스 QA",
@@ -4062,23 +4042,6 @@
       "found": "2026-11-11"
     },
     {
-      "id": "jasoseol-107208",
-      "company": "삼구아이앤씨",
-      "title": "신세계인터내셔날 코스메틱부문 비디비치 마케팅팀 글로벌 인턴 채용",
-      "type": "중견기업",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "2026-11-11",
-      "end": "2026-12-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://linkareer.com/activity/361040",
-      "hist": "",
-      "found": "2026-11-13"
-    },
-    {
       "id": "jasoseol-107210",
       "company": "피에스케이",
       "title": "안전관리 분야 장애인 계약직 채용",
@@ -4276,21 +4239,6 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/127375594164757190",
       "hist": "Senior Technical Solutions Consultant, Auto Partner Engineering (Korean, English, Chinese)",
       "found": "2026-11-20"
-    },
-    {
-      "id": "jasoseol-106754",
-      "company": "NHN Cloud",
-      "title": "법무",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-14",
-      "end": "2026-12-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4393119308199846458?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Corporate",
-      "hist": "",
-      "found": "2026-11-22"
     },
     {
       "id": "global-anthropic-5480986008",
@@ -9490,25 +9438,6 @@
       "found": "2026-12-08"
     },
     {
-      "id": "linkareer-369650",
-      "company": "비씨월드제약",
-      "title": "헬스케어 2026년 4차 정기채용",
-      "type": "",
-      "roles": [
-        "기획/전략",
-        "마케팅",
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/369650",
-      "hist": "",
-      "found": "2026-12-08"
-    },
-    {
       "id": "global-openai-50f842ee-dcd1-4570-a9b6-",
       "company": "OpenAI",
       "type": "외국계",
@@ -9992,6 +9921,96 @@
       "source": "링커리어",
       "url": "https://linkareer.com/activity/370937",
       "hist": "",
+      "found": "2026-12-14"
+    },
+    {
+      "id": "linkareer-371163",
+      "company": "한강식품",
+      "title": "2026년 1월 수시채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-17",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371163",
+      "hist": "",
+      "found": "2026-12-15"
+    },
+    {
+      "id": "linkareer-371136",
+      "company": "강원문화재단",
+      "title": "2026년 제3회 직원 공개모집",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371136",
+      "hist": "",
+      "found": "2026-12-15"
+    },
+    {
+      "id": "linkareer-371126",
+      "company": "국순당",
+      "title": "[신입/경력] 와인영업(ON 채널) 인재채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371126",
+      "hist": "",
+      "found": "2026-12-15"
+    },
+    {
+      "id": "global-anthropic-5509434008",
+      "company": "Anthropic",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Anthropic 채용페이지",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
+      "hist": "Cybersecurity Sales Specialist · Sales",
+      "found": "2026-12-14"
+    },
+    {
+      "id": "global-openai-f9c0b8a4-d62f-417d-9650-",
+      "company": "OpenAI",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "OpenAI 채용페이지",
+      "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+      "hist": "Applied AI Architect, Cyber | Korea · Go To Market",
+      "found": "2026-12-14"
+    },
+    {
+      "id": "global-google-129839602943828678",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
+      "hist": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "found": "2026-12-14"
     }
   ]

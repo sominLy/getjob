@@ -36,6 +36,14 @@
     },
     {
       "company": "Anthropic",
+      "title": "Cybersecurity Sales Specialist",
+      "location": "Seoul, South Korea",
+      "department": "Sales",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
+      "updated": "2026-12-13"
+    },
+    {
+      "company": "Anthropic",
       "title": "Enterprise Account Executive - DNB",
       "location": "Seoul, South Korea",
       "department": "Sales",
@@ -259,19 +267,19 @@
       "updated": "2026-12-02"
     },
     {
+      "company": "OpenAI",
+      "title": "Applied AI Architect, Cyber | Korea",
+      "location": "Seoul, South Korea",
+      "department": "Go To Market",
+      "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+      "updated": "2026-12-14"
+    },
+    {
       "company": "Google",
       "title": "Customer Engineer, Google Cloud (English, Korean)",
       "location": "Seoul, South Korea",
       "department": "",
       "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
-      "updated": ""
-    },
-    {
-      "company": "Google",
-      "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English and Korean)",
-      "location": "Seoul, South Korea",
-      "department": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/125177182942044870",
       "updated": ""
     },
     {
@@ -300,18 +308,18 @@
     },
     {
       "company": "Google",
-      "title": "Agentic Data Cloud Sales Specialist III, Google Cloud (Korean, English)",
-      "location": "Seoul, South Korea",
-      "department": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/108530052911506118",
-      "updated": ""
-    },
-    {
-      "company": "Google",
       "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "location": "Seoul, South Korea",
       "department": "",
       "url": "https://www.google.com/about/careers/applications/jobs/results/134693011551331014",
+      "updated": ""
+    },
+    {
+      "company": "Google",
+      "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
       "updated": ""
     },
     {
