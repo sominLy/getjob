@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -4304,20 +4304,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
       "hist": "Manager, Applied AI Architect · Applied AI",
       "found": "2026-11-21"
-    },
-    {
-      "id": "pred-sk멀티유틸리티-202611",
-      "company": "SK멀티유틸리티",
-      "type": "대기업",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-11-26",
-      "end": "2026-12-13",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101419",
-      "hist": "작년 11/27~12/14 ‘사업관리 담당 매니저 채용 (신입, 경력)’ 기준 예상"
     },
     {
       "id": "pred-한국경제인협회-202611",
@@ -9990,6 +9976,23 @@
       "url": "https://www.wanted.co.kr/wd/402997",
       "hist": "",
       "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-370937",
+      "company": "무무즈",
+      "title": "퍼포먼스 마케터 (주니어)",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "",
+      "end": "2027-03-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370937",
+      "hist": "",
+      "found": "2026-12-14"
     }
   ]
 }

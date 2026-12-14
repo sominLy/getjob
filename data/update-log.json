@@ -24628,7 +24628,18 @@
   },
   {
    "date": "2026-12-14",
-   "added": [],
+   "added": [
+    {
+     "id": "linkareer-370937",
+     "company": "무무즈",
+     "title": "퍼포먼스 마케터 (주니어)",
+     "roles": [
+      "마케팅"
+     ],
+     "end": "2027-03-14",
+     "url": "https://linkareer.com/activity/370937"
+    }
+   ],
    "archived": [
     {
      "id": "jasoseol-106716",
@@ -24668,10 +24679,10 @@
    ],
    "removed": [],
    "compNew": [],
-   "total": 270,
-   "archiveTotal": 452,
-   "preds": 353,
-   "compTotal": 525
+   "total": 271,
+   "archiveTotal": 448,
+   "preds": 352,
+   "compTotal": 528
   }
  ],
  "updated": "2026-12-14"
