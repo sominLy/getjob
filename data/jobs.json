@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -9161,41 +9161,6 @@
       "found": "2026-12-02"
     },
     {
-      "id": "linkareer-368285",
-      "company": "한국문학번역원",
-      "title": "2027년도 제1차 NCS기반 공개채용 공고",
-      "type": "",
-      "roles": [
-        "기획/전략",
-        "PM/서비스기획"
-      ],
-      "start": "",
-      "end": "2026-12-15",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/368285",
-      "hist": "",
-      "found": "2026-12-02"
-    },
-    {
-      "id": "linkareer-368276",
-      "company": "코닝정밀소재",
-      "title": "대졸 정규직 신입 채용",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-15",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/368276",
-      "hist": "",
-      "found": "2026-12-02"
-    },
-    {
       "id": "linkareer-368275",
       "company": "신원",
       "title": "수출부문 KNIT 해외영업 신입 채용",
@@ -9646,25 +9611,6 @@
       "found": "2026-12-11"
     },
     {
-      "id": "linkareer-370579",
-      "company": "ABC마트코리아",
-      "title": "사무직 각 부문별 신입/경력 사원 모집",
-      "type": "",
-      "roles": [
-        "PM/서비스기획",
-        "마케팅",
-        "MD"
-      ],
-      "start": "",
-      "end": "2026-12-15",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/370579",
-      "hist": "",
-      "found": "2026-12-11"
-    },
-    {
       "id": "linkareer-370569",
       "company": "한국에너지기술연구원",
       "title": "2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
@@ -9980,6 +9926,58 @@
       "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
       "hist": "Manager, Applied AI Architects · Go To Market",
       "found": "2026-12-15"
+    },
+    {
+      "id": "linkareer-371478",
+      "company": "사조푸디스트",
+      "title": "[영업] 유통영업관리 신입/경력사원 모집(김해)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371478",
+      "hist": "",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "linkareer-371473",
+      "company": "에스엠컬처앤콘텐츠",
+      "title": "호텔 예약대행 및 영업기획 신입/경력직 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-31",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371473",
+      "hist": "",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "linkareer-371456",
+      "company": "경동제약",
+      "title": "2027년 수시채용 뷰티 마케팅 (신입)",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "콘텐츠"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371456",
+      "hist": "",
+      "found": "2026-12-16"
     }
   ]
 }
