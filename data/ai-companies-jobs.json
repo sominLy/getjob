@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "구글/앤스로픽/노션/OpenAI 서울 오피스 공고 전체(직무·경력 무관).",
   "jobs": [
     {
@@ -273,6 +273,14 @@
       "department": "Go To Market",
       "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
       "updated": "2026-12-14"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Manager, Applied AI Architects",
+      "location": "Seoul, South Korea",
+      "department": "Go To Market",
+      "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
+      "updated": "2026-12-15"
     },
     {
       "company": "Google",

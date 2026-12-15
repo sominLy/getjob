@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-14T22:52:08.590Z",
+  "collectedAt": "2026-12-15T08:47:26.696Z",
   "errors": {},
   "jobs": [
     {
@@ -46,25 +46,6 @@
       "title": "로 가기",
       "location": "서울",
       "url": "https://toss.im/career/job-detail?job_id=6355421003&job_category=product",
-      "years": null,
-      "noLimit": false,
-      "evidence": "토스증권 제품 조직 데이터 엔제니어 적극 채용",
-      "roles": [],
-      "reqs": [
-        "AI·LLM",
-        "금융 도메인"
-      ],
-      "bucket": "unstated",
-      "fit": false,
-      "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 제품 조직 데이터 엔제니어 적극 채용\n토스쇼핑 MD 전직군 집중 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
-    },
-    {
-      "source": "toss",
-      "company": "토스",
-      "title": "로 가기",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=7746633003&sub_position_id=7746633003&company=%ED%86%A0%EC%8A%A4&job_category=product",
       "years": null,
       "noLimit": false,
       "evidence": "토스증권 제품 조직 데이터 엔제니어 적극 채용",

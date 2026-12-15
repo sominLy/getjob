@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-14T22:50:01.402327+00:00",
+ "collectedAt": "2026-12-15T08:45:18.648773+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -634,6 +634,20 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
+   "title": "[신사업] 해외고객 채팅 상담 세일즈 컨설턴트",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.gangnamunni.com/ko/o/204702",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-11",
+   "new": true,
+   "found": "2026-12-15"
+  },
+  {
+   "회사": "강남언니",
+   "플랫폼": "greetinghr",
    "title": "[언니가이드] 글로벌 고객 리셉션 컨시어지 - 영어 (계약직)",
    "career": "경력무관",
    "emp": "계약직",
@@ -670,7 +684,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -824,7 +838,7 @@
    "cat": "전략·사업",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1636,7 +1650,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-09-10",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1720,7 +1734,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-14",
-   "new": true,
+   "new": false,
    "found": "2026-12-14"
   },
   {
@@ -1848,6 +1862,20 @@
    "openDate": "2026-07-21",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "하이컨시",
+   "플랫폼": "greetinghr",
+   "title": "[하이컨시북스] 사이트 운영/관리 및 마케팅 담당자",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://hiconsy.career.greetinghr.com/ko/o/240378",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-15",
+   "new": true,
+   "found": "2026-12-15"
   },
   {
    "회사": "하이컨시",
@@ -2097,7 +2125,7 @@
    "link": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-14",
    "openDate": "2026-12-13"
   },
@@ -2503,9 +2531,23 @@
    "link": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-14",
    "openDate": "2026-12-14"
+  },
+  {
+   "회사": "OpenAI",
+   "플랫폼": "global",
+   "title": "Manager, Applied AI Architects",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-15",
+   "openDate": "2026-12-15"
   },
   {
    "회사": "Google",
@@ -2587,7 +2629,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-14",
    "openDate": ""
   },

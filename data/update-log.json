@@ -24740,6 +24740,14 @@
      "roles": [],
      "end": "",
      "url": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678"
+    },
+    {
+     "id": "global-openai-ede45956-201e-4f46-b149-",
+     "company": "OpenAI",
+     "title": "Manager, Applied AI Architects · Go To Market",
+     "roles": [],
+     "end": "",
+     "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25"
     }
    ],
    "archived": [
@@ -24795,12 +24803,37 @@
      "company": "하이브",
      "title": "[HYBE] Global Strategy 팀원 (글로벌전략)",
      "url": "https://careers.hybecorp.com/ko/o/248399"
+    },
+    {
+     "company": "컬리",
+     "title": "그로스 마케터 (루션)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/248478"
+    },
+    {
+     "company": "여기어때",
+     "title": "Product Owner [Customer Experience]",
+     "url": "https://gccompany.career.greetinghr.com/ko/o/248504"
+    },
+    {
+     "company": "카카오모빌리티",
+     "title": "[Assistant] Agent사업팀 업무보조",
+     "url": "https://kakaomobility.career.greetinghr.com/ko/o/248564"
+    },
+    {
+     "company": "카카오모빌리티",
+     "title": "[Contract] 전기자전거 런칭센터 운영 지원 담당자",
+     "url": "https://kakaomobility.career.greetinghr.com/ko/o/248084"
+    },
+    {
+     "company": "쏘카",
+     "title": "[계약직] 구독 계약·차량 재고 운영 매니저",
+     "url": "https://socar.career.greetinghr.com/ko/o/248521"
     }
    ],
-   "total": 273,
-   "archiveTotal": 452,
-   "preds": 352,
-   "compTotal": 525
+   "total": 274,
+   "archiveTotal": 441,
+   "preds": 349,
+   "compTotal": 528
   }
  ],
  "updated": "2026-12-15"
