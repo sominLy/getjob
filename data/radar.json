@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T22:52:16.748Z",
+  "collectedAt": "2026-12-16T05:08:19.200Z",
   "errors": {},
   "jobs": [
     {
@@ -1030,6 +1030,28 @@
     {
       "source": "anthropic",
       "company": "Anthropic",
+      "title": "Applied AI Architect, Cyber",
+      "location": "Seoul, South Korea",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability manag",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-10",
+      "jd": "You may be a good fit if you have \n 5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability management\n Experience in a technical customer-facing role (Solutions Architect, Sales Engineer, security consultant, TAM), or on a security team where you had to win investment from leadership\n Experience with large Korean enterprise customers and complex, multi-stakeholder buying cycles, including working alongside the systems integrators, vendors, and partners already in the account\n The ability to translate between security teams, engineering teams, and executives\n Comfort with Python, CI/CD, and cloud environments, plus hands-on experience using LLMs for security work such as code review, vulnerability discovery, triage, or investigation\n A love of teaching and a collaborative approach to working across teams, time zones, and competing priorities\n Native-level Korean fluency and business-level English\n Strong candidates may also have \n Familiarity with Korean security and regulatory frameworks, such as ISMS-P, the Personal Information Protection Act (PIPA), financial-sector network separation rules, and the National Network Security Framework (N2SF)\n "
+    },
+    {
+      "source": "anthropic",
+      "company": "Anthropic",
       "title": "Applied AI Architects, Partner",
       "location": "Seoul, South Korea",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432554008",
@@ -1266,28 +1288,6 @@
       "fit": false,
       "firstSeen": "2026-10-22",
       "jd": "Minimum qualifications \n PhD in Economics\n Strong track record of empirical research, particularly studies combining novel data sources and economic theory or implementing frontier methods in causal inference and machine learning\n Demonstrated experience working in, and relevant relationships across, the region\n Proficiency in Python, R, SQL, or similar tools for large-scale data analysis\n Demonstrated ability to lead complex research projects from conception to publication\n Demonstrated ability to communicate technical findings to diverse audiences\n Demonstrated ability to build relationships across academic, policy, and industry communities\n Preferred qualifications \n Experience relevant to the study of AI’s impact on the economy, such as labor market analysis and occupational change; task-based approaches to technological transformation; large-scale data analysis and econometric methods; large language models for social science research; policy-relevant economic research; experimental and quasi-experimental methods for causal inference; macroeconomic modeling and time series forecasting; or agent-based modeling and large-scale simulation\n Experience working with novel datasets and measurement systems\n Comfort learning new technical tools and frameworks\n Strong interest in ensuring AI development benefits humanity\n Comfort working with AI systems and ability to think critically about their capabilities and limitations\n Representative projects \n How Australia Uses Claude: Findings from the Anthropic Economic Index \n Anthropic Economic Index Report: Economic Primitives \n Anthropic Economic Index Report: Uneven Geographic and Enterprise AI Adoption \n Estimating AI productivity gains from Claude conversations \n The Anthropic Economic Index \n "
-    },
-    {
-      "source": "anthropic",
-      "company": "Anthropic",
-      "title": "[Seoul] Applied AI Architect, Cyber",
-      "location": "Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-      "years": 5,
-      "noLimit": false,
-      "evidence": "5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability manag",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "영어",
-        "AI·LLM",
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-12-10",
-      "jd": "You may be a good fit if you have \n 5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability management\n Experience in a technical customer-facing role (Solutions Architect, Sales Engineer, security consultant, TAM), or on a security team where you had to win investment from leadership\n Experience with large Korean enterprise customers and complex, multi-stakeholder buying cycles, including working alongside the systems integrators, vendors, and partners already in the account\n The ability to translate between security teams, engineering teams, and executives\n Comfort with Python, CI/CD, and cloud environments, plus hands-on experience using LLMs for security work such as code review, vulnerability discovery, triage, or investigation\n A love of teaching and a collaborative approach to working across teams, time zones, and competing priorities\n Native-level Korean fluency and business-level English\n Strong candidates may also have \n Familiarity with Korean security and regulatory frameworks, such as ISMS-P, the Personal Information Protection Act (PIPA), financial-sector network separation rules, and the National Network Security Framework (N2SF)\n "
     }
   ]
 }

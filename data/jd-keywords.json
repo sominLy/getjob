@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "jobs": [
   {
    "src": "board",
@@ -1549,6 +1549,51 @@
    }
   },
   {
+   "src": "board",
+   "id": "wanted-403516",
+   "company": "앱솔브랩(셀리맥스)",
+   "type": "",
+   "title": "PM/서비스기획",
+   "url": "https://www.wanted.co.kr/wd/403516",
+   "end": "",
+   "posted": "",
+   "found": "2026-12-16",
+   "years": 0,
+   "w": {
+    "서비스기획": 1,
+    "프로덕트·PO": 3,
+    "사업기획·전략": 1,
+    "신사업·0to1": 1,
+    "이해관계자 조율": 2,
+    "AI·LLM": 2,
+    "뷰티·패션": 1
+   }
+  },
+  {
+   "src": "board",
+   "id": "wanted-403419",
+   "company": "와이브랜즈",
+   "type": "",
+   "title": "기획/전략",
+   "url": "https://www.wanted.co.kr/wd/403419",
+   "end": "2026-12-28",
+   "posted": "",
+   "found": "2026-12-16",
+   "years": 0,
+   "w": {
+    "화면설계·UX": 1,
+    "이해관계자 조율": 1,
+    "데이터 분석": 1,
+    "지표·KPI": 2,
+    "A/B 테스트·실험": 1,
+    "시장·트렌드 분석": 1,
+    "콘텐츠 기획·제작": 3,
+    "SNS·소셜": 1,
+    "문서화·가이드": 1,
+    "교육": 1
+   }
+  },
+  {
    "src": "radar",
    "company": "토스",
    "title": "로 가기",
@@ -2383,6 +2428,24 @@
   {
    "src": "radar",
    "company": "Anthropic",
+   "title": "Applied AI Architect, Cyber",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "end": "",
+   "found": "2026-12-10",
+   "years": 5,
+   "w": {
+    "이해관계자 조율": 1,
+    "SQL·툴": 1,
+    "영업·세일즈": 1,
+    "B2B": 1,
+    "AI·LLM": 1,
+    "영어": 1,
+    "리더십·팀 리딩": 1
+   }
+  },
+  {
+   "src": "radar",
+   "company": "Anthropic",
    "title": "Applied AI Architects, Partner",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432554008",
    "end": "",
@@ -2591,24 +2654,6 @@
     "SNS·소셜": 1,
     "B2B": 1,
     "AI·LLM": 3
-   }
-  },
-  {
-   "src": "radar",
-   "company": "Anthropic",
-   "title": "[Seoul] Applied AI Architect, Cyber",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "end": "",
-   "found": "2026-12-10",
-   "years": 5,
-   "w": {
-    "이해관계자 조율": 1,
-    "SQL·툴": 1,
-    "영업·세일즈": 1,
-    "B2B": 1,
-    "AI·LLM": 1,
-    "영어": 1,
-    "리더십·팀 리딩": 1
    }
   },
   {
@@ -3216,6 +3261,32 @@
     "글로벌·해외": 1,
     "영어": 1,
     "일본어": 2
+   }
+  },
+  {
+   "src": "junior",
+   "company": "강남언니",
+   "title": "[강남언니] 커뮤니티 & 인플루언서 마케터 (인턴)",
+   "url": "https://career.gangnamunni.com/ko/o/248531",
+   "end": "",
+   "posted": "2026-12-15",
+   "found": "2026-12-16",
+   "years": null,
+   "w": {
+    "프로덕트·PO": 2,
+    "이해관계자 조율": 3,
+    "사용자 리서치": 2,
+    "시장·트렌드 분석": 1,
+    "콘텐츠 기획·제작": 3,
+    "SNS·소셜": 3,
+    "인플루언서": 3,
+    "커뮤니티": 3,
+    "행사·이벤트": 2,
+    "프로세스 개선": 3,
+    "품질·검수": 1,
+    "AI·LLM": 3,
+    "뷰티·패션": 2,
+    "헬스케어": 2
    }
   },
   {
@@ -5550,42 +5621,6 @@
    },
    "posted": "2026-08-04",
    "found": "2026-11-10"
-  },
-  {
-   "src": "company",
-   "company": "무신사",
-   "title": "Affiliate & Creator Partnership Specialist (인플루언서사업)",
-   "url": "https://musinsa.career.greetinghr.com/ko/o/240962",
-   "end": "",
-   "years": 3,
-   "w": {
-    "문제 정의": 2,
-    "사업개발·제휴": 3,
-    "이해관계자 조율": 3,
-    "지표·KPI": 2,
-    "사용자 리서치": 3,
-    "시장·트렌드 분석": 1,
-    "마케팅 기획": 3,
-    "그로스·CRM": 3,
-    "브랜드": 3,
-    "콘텐츠 기획·제작": 3,
-    "인플루언서": 3,
-    "커뮤니티": 2,
-    "행사·이벤트": 1,
-    "서비스 운영": 1,
-    "CX·고객경험": 1,
-    "문서화·가이드": 2,
-    "품질·검수": 1,
-    "정산·계약": 2,
-    "이커머스": 3,
-    "MD·상품기획": 1,
-    "플랫폼": 3,
-    "교육": 1,
-    "뷰티·패션": 3,
-    "부동산·프롭테크": 1
-   },
-   "posted": "2026-10-19",
-   "found": "2026-10-19"
   },
   {
    "src": "company",
@@ -10245,6 +10280,36 @@
   {
    "src": "company",
    "company": "컬리",
+   "title": "상품마케팅 전략 분석 담당자",
+   "url": "https://kurly.career.greetinghr.com/ko/o/248631",
+   "end": "",
+   "years": 7,
+   "w": {
+    "문제 정의": 1,
+    "사업기획·전략": 1,
+    "신사업·0to1": 1,
+    "프로젝트 관리": 1,
+    "이해관계자 조율": 3,
+    "데이터 분석": 3,
+    "지표·KPI": 3,
+    "SQL·툴": 3,
+    "A/B 테스트·실험": 2,
+    "사용자 리서치": 2,
+    "시장·트렌드 분석": 1,
+    "인사이트 도출": 2,
+    "마케팅 기획": 3,
+    "프로세스 개선": 1,
+    "품질·검수": 1,
+    "이커머스": 3,
+    "여행·모빌리티": 1,
+    "글로벌·해외": 1
+   },
+   "posted": "2026-12-16",
+   "found": "2026-12-16"
+  },
+  {
+   "src": "company",
+   "company": "컬리",
    "title": "커머스 Product Manager (프로모션)",
    "url": "https://kurly.career.greetinghr.com/ko/o/242524",
    "end": "",
@@ -13811,6 +13876,38 @@
    },
    "posted": "2026-10-08",
    "found": "2026-10-08"
+  },
+  {
+   "src": "company",
+   "company": "하이브",
+   "title": "[BIGHIT MUSIC] 레이블사업관리/기획 (BTS 담당)",
+   "url": "https://careers.hybecorp.com/ko/o/248622",
+   "end": "",
+   "years": 7,
+   "w": {
+    "문제 정의": 1,
+    "사업기획·전략": 3,
+    "사업개발·제휴": 3,
+    "신사업·0to1": 2,
+    "이해관계자 조율": 3,
+    "데이터 분석": 1,
+    "지표·KPI": 3,
+    "시장·트렌드 분석": 2,
+    "인사이트 도출": 1,
+    "콘텐츠 기획·제작": 2,
+    "커뮤니티": 3,
+    "서비스 운영": 1,
+    "문서화·가이드": 1,
+    "품질·검수": 1,
+    "위기·이슈 대응": 2,
+    "정산·계약": 1,
+    "교육": 1,
+    "엔터·IP": 3,
+    "글로벌·해외": 3,
+    "영어": 1
+   },
+   "posted": "2026-12-16",
+   "found": "2026-12-16"
   },
   {
    "src": "company",
@@ -17781,81 +17878,6 @@
   },
   {
    "src": "company",
-   "company": "텐센트",
-   "title": "Senior Strategic Sales Executive｜腾讯云韩国销售经理",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Senior-Strategic-Sales-Executive-_R107873-3",
-   "end": "",
-   "years": 5,
-   "w": {
-    "사업기획·전략": 1,
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 2,
-    "데이터 분석": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 1,
-    "시장·트렌드 분석": 1,
-    "인사이트 도출": 1,
-    "커뮤니티": 1,
-    "영업·세일즈": 3,
-    "B2B": 3,
-    "AI·LLM": 3,
-    "여행·모빌리티": 1,
-    "글로벌·해외": 1
-   },
-   "posted": "",
-   "found": "2026-10-05"
-  },
-  {
-   "src": "company",
-   "company": "넷플릭스",
-   "title": "HR Business Partner - Korea",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318403387",
-   "end": "",
-   "years": 10,
-   "w": {
-    "문제 정의": 1,
-    "사업기획·전략": 2,
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 2,
-    "인사이트 도출": 1,
-    "그로스·CRM": 2,
-    "글로벌·해외": 3,
-    "영어": 1,
-    "리더십·팀 리딩": 1
-   },
-   "posted": "",
-   "found": "2026-10-19"
-  },
-  {
-   "src": "company",
-   "company": "넷플릭스",
-   "title": "Senior Ads Sales Partner - Export",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
-   "end": "",
-   "years": 15,
-   "w": {
-    "문제 정의": 1,
-    "사업개발·제휴": 3,
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "SQL·툴": 1,
-    "마케팅 기획": 1,
-    "그로스·CRM": 2,
-    "브랜드": 1,
-    "콘텐츠 기획·제작": 1,
-    "CX·고객경험": 2,
-    "영업·세일즈": 3,
-    "글로벌·해외": 3,
-    "영어": 2,
-    "리더십·팀 리딩": 2
-   },
-   "posted": "",
-   "found": "2026-10-19"
-  },
-  {
-   "src": "company",
    "company": "넷플릭스",
    "title": "Marketing Partnerships Creative Manager - Korea",
    "url": "https://explore.jobs.netflix.net/careers/job/790318793899",
@@ -17886,6 +17908,55 @@
    },
    "posted": "",
    "found": "2026-10-20"
+  },
+  {
+   "src": "company",
+   "company": "넷플릭스",
+   "title": "Senior Ads Sales Partner - Export",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
+   "end": "",
+   "years": 15,
+   "w": {
+    "문제 정의": 1,
+    "사업개발·제휴": 3,
+    "이해관계자 조율": 3,
+    "지표·KPI": 1,
+    "SQL·툴": 1,
+    "마케팅 기획": 1,
+    "그로스·CRM": 2,
+    "브랜드": 1,
+    "콘텐츠 기획·제작": 1,
+    "CX·고객경험": 2,
+    "영업·세일즈": 3,
+    "글로벌·해외": 3,
+    "영어": 2,
+    "리더십·팀 리딩": 2
+   },
+   "posted": "",
+   "found": "2026-10-19"
+  },
+  {
+   "src": "company",
+   "company": "넷플릭스",
+   "title": "HR Business Partner - Korea",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318403387",
+   "end": "",
+   "years": 10,
+   "w": {
+    "문제 정의": 1,
+    "사업기획·전략": 2,
+    "사업개발·제휴": 1,
+    "이해관계자 조율": 1,
+    "SQL·툴": 1,
+    "사용자 리서치": 2,
+    "인사이트 도출": 1,
+    "그로스·CRM": 2,
+    "글로벌·해외": 3,
+    "영어": 1,
+    "리더십·팀 리딩": 1
+   },
+   "posted": "",
+   "found": "2026-10-19"
   },
   {
    "src": "company",
@@ -18111,34 +18182,6 @@
    },
    "posted": "",
    "found": "2026-11-12"
-  },
-  {
-   "src": "company",
-   "company": "쏘카(나인투원)",
-   "title": "[쏘카일레클] 사업기획 팀장",
-   "url": "https://socar.career.greetinghr.com/o/240561",
-   "end": "",
-   "years": 8,
-   "w": {
-    "요구사항 정의": 1,
-    "사업기획·전략": 3,
-    "사업개발·제휴": 3,
-    "신사업·0to1": 1,
-    "이해관계자 조율": 3,
-    "데이터 분석": 2,
-    "지표·KPI": 3,
-    "SQL·툴": 2,
-    "사용자 리서치": 1,
-    "시장·트렌드 분석": 1,
-    "마케팅 기획": 1,
-    "영업·세일즈": 1,
-    "플랫폼": 1,
-    "여행·모빌리티": 3,
-    "리더십·팀 리딩": 1,
-    "주도성": 1
-   },
-   "posted": "",
-   "found": "2026-10-15"
   },
   {
    "src": "company",

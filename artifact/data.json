@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-15T22:50:09.402692+00:00",
+ "collectedAt": "2026-12-16T05:06:06.280267+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -550,6 +550,20 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
+   "title": "[강남언니] 커뮤니티 & 인플루언서 마케터 (인턴)",
+   "career": "경력무관",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://career.gangnamunni.com/ko/o/248531",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-15",
+   "new": true,
+   "found": "2026-12-16"
+  },
+  {
+   "회사": "강남언니",
+   "플랫폼": "greetinghr",
    "title": "[강남언니] 태국 콘텐츠 마케터 (계약직)",
    "career": "경력무관",
    "emp": "계약직",
@@ -600,7 +614,7 @@
    "cat": "전략·사업",
    "intern": true,
    "openDate": "2026-12-15",
-   "new": true,
+   "new": false,
    "found": "2026-12-15"
   },
   {
@@ -2076,6 +2090,20 @@
   {
    "회사": "Anthropic",
    "플랫폼": "global",
+   "title": "Applied AI Architect, Cyber",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": false,
+   "found": "2026-12-10",
+   "openDate": "2026-12-15"
+  },
+  {
+   "회사": "Anthropic",
+   "플랫폼": "global",
    "title": "Applied AI Architects, Partner",
    "career": "-",
    "emp": "-",
@@ -2239,20 +2267,6 @@
    "intern": false,
    "new": false,
    "found": "2026-10-22",
-   "openDate": "2026-12-10"
-  },
-  {
-   "회사": "Anthropic",
-   "플랫폼": "global",
-   "title": "[Seoul] Applied AI Architect, Cyber",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-12-10",
    "openDate": "2026-12-10"
   },
   {

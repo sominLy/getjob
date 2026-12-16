@@ -4254,41 +4254,6 @@
       "found": "2026-11-21"
     },
     {
-      "id": "pred-한국경제인협회-202611",
-      "company": "한국경제인협회",
-      "type": "공기업",
-      "roles": [
-        "홍보/PR",
-        "콘텐츠",
-        "마케팅",
-        "영업관리",
-        "고객/CS",
-        "영업"
-      ],
-      "start": "2026-11-27",
-      "end": "2026-12-15",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101360",
-      "hist": "작년 11/28~12/16 ‘2025년 하반기 수시채용 (언론홍보, 영상콘텐츠기획, 회원서비스, 부동’ 기준 예상"
-    },
-    {
-      "id": "pred-교보에스비아이저축은행-202612",
-      "company": "교보에스비아이저축은행",
-      "type": "금융",
-      "roles": [
-        "기획/전략",
-        "마케팅",
-        "금융/심사"
-      ],
-      "start": "2026-12-01",
-      "end": "2026-12-15",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101395",
-      "hist": "작년 12/02~12/16 ‘AICT 신입사원 공개채용’ 기준 예상"
-    },
-    {
       "id": "pred-유진투자선물-202612",
       "company": "유진투자선물",
       "type": "금융",
@@ -9976,6 +9941,40 @@
       "confirmed": true,
       "source": "링커리어",
       "url": "https://linkareer.com/activity/371456",
+      "hist": "",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "wanted-403516",
+      "company": "앱솔브랩(셀리맥스)",
+      "title": "프로덕트 매니저(PM/PO)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "",
+      "endTime": "",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/403516",
+      "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "wanted-403419",
+      "company": "와이브랜즈",
+      "title": "브랜드기획팀 전자담배 콘텐츠 마케터(신입 가능)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/403419",
       "hist": "",
       "found": "2026-12-16"
     }

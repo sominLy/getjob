@@ -24868,6 +24868,26 @@
      ],
      "end": "2026-12-28",
      "url": "https://linkareer.com/activity/371456"
+    },
+    {
+     "id": "wanted-403516",
+     "company": "앱솔브랩(셀리맥스)",
+     "title": "프로덕트 매니저(PM/PO)",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "",
+     "url": "https://www.wanted.co.kr/wd/403516"
+    },
+    {
+     "id": "wanted-403419",
+     "company": "와이브랜즈",
+     "title": "브랜드기획팀 전자담배 콘텐츠 마케터(신입 가능)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-28",
+     "url": "https://www.wanted.co.kr/wd/403419"
     }
    ],
    "archived": [
@@ -24908,11 +24928,26 @@
      "company": "세일즈포스",
      "title": "Account Executive, Slack (Enterprise/Mid Market)",
      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Korea-Republic-of---Seoul/Account-Executive--Slack--Enterprise-Mid-Market-_JR372349-1"
+    },
+    {
+     "company": "컬리",
+     "title": "상품마케팅 전략 분석 담당자",
+     "url": "https://kurly.career.greetinghr.com/ko/o/248631"
+    },
+    {
+     "company": "강남언니",
+     "title": "[강남언니] 커뮤니티 & 인플루언서 마케터 (인턴)",
+     "url": "https://career.gangnamunni.com/ko/o/248531"
+    },
+    {
+     "company": "하이브",
+     "title": "[BIGHIT MUSIC] 레이블사업관리/기획 (BTS 담당)",
+     "url": "https://careers.hybecorp.com/ko/o/248622"
     }
    ],
-   "total": 274,
-   "archiveTotal": 444,
-   "preds": 349,
+   "total": 276,
+   "archiveTotal": 424,
+   "preds": 347,
    "compTotal": 530
   }
  ],
