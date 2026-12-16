@@ -24949,7 +24949,99 @@
    "archiveTotal": 424,
    "preds": 347,
    "compTotal": 530
+  },
+  {
+   "date": "2026-12-17",
+   "added": [
+    {
+     "id": "linkareer-371766",
+     "company": "대원제약",
+     "title": "2026 DNA채용(수시채용)",
+     "roles": [
+      "마케팅",
+      "브랜드",
+      "영업"
+     ],
+     "end": "2027-01-03",
+     "url": "https://linkareer.com/activity/371766"
+    },
+    {
+     "id": "linkareer-368966",
+     "company": "현대케피코",
+     "title": "2027년 상반기 신입 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/368966"
+    },
+    {
+     "id": "global-openai-2283bb05-5ed7-439f-88c9-",
+     "company": "OpenAI",
+     "title": "Head of Korea Policy, Global Affairs · Global Affairs",
+     "roles": [],
+     "end": "",
+     "url": "https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71"
+    },
+    {
+     "id": "global-google-123361636915258054",
+     "company": "Google",
+     "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, E",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/123361636915258054"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-351546",
+     "company": "클래스101",
+     "end": "2026-12-16"
+    },
+    {
+     "id": "jasoseol-106756",
+     "company": "윗유",
+     "end": "2026-12-16"
+    },
+    {
+     "id": "linkareer-368633",
+     "company": "LG에너지솔루션",
+     "end": "2026-12-16"
+    },
+    {
+     "id": "linkareer-368631",
+     "company": "울산과학기술원",
+     "end": "2026-12-16"
+    },
+    {
+     "id": "linkareer-370273",
+     "company": "교원그룹",
+     "end": "2026-12-16"
+    },
+    {
+     "id": "linkareer-370376",
+     "company": "교원프라퍼티",
+     "end": "2026-12-16"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "컬리",
+     "title": "생활 MD (생활용품/유아동)",
+     "url": "https://kurly.career.greetinghr.com/ko/o/248766"
+    },
+    {
+     "company": "42dot",
+     "title": "Product Manager(Mobility Data Platform)",
+     "url": "https://jobs.ashbyhq.com/42dot/66cb1b52-630f-4ba5-a846-9fb099eb1dcb"
+    }
+   ],
+   "total": 274,
+   "archiveTotal": 430,
+   "preds": 346,
+   "compTotal": 525
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

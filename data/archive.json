@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "jobs": [
+    {
+      "id": "linkareer-351546",
+      "company": "클래스101",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/351546",
+      "hist": "",
+      "found": "2026-09-17"
+    },
+    {
+      "id": "jasoseol-106756",
+      "company": "윗유",
+      "title": "[전환형 인턴십] 글로벌 틱톡샵 어필리에이트 마케터 (수료 축하금 100만원 지급)",
+      "type": "",
+      "roles": [
+        "브랜드",
+        "콘텐츠",
+        "마케팅"
+      ],
+      "start": "2026-10-15",
+      "end": "2026-12-16",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://witu.co.kr/careers",
+      "hist": "",
+      "found": "2026-10-16"
+    },
+    {
+      "id": "linkareer-368633",
+      "company": "LG에너지솔루션",
+      "title": "2026년 하반기(12월) 영업·마케팅(일본 담당) 신입사원 수시채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368633",
+      "hist": "",
+      "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-368631",
+      "company": "울산과학기술원",
+      "title": "2026년 제4차 직원 채용 공고",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368631",
+      "hist": "",
+      "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-370273",
+      "company": "교원그룹",
+      "title": "Wells 영업관리(BM) 호남권(신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370273",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370376",
+      "company": "교원프라퍼티",
+      "title": "Wells 영업관리(BM) 호남권(신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-16",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370376",
+      "hist": "",
+      "found": "2026-12-10"
+    },
     {
       "id": "linkareer-368285",
       "company": "한국문학번역원",
