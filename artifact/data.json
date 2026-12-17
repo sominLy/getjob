@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-16T20:20:50.090021+00:00",
+ "collectedAt": "2026-12-17T17:16:09.733913+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -536,6 +536,20 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
+   "title": "HR 운영 인턴 (체험형)",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://career.gangnamunni.com/ko/o/189108",
+   "cat": "운영·오퍼레이션",
+   "intern": true,
+   "openDate": "2026-12-17",
+   "new": true,
+   "found": "2026-12-17"
+  },
+  {
+   "회사": "강남언니",
+   "플랫폼": "greetinghr",
    "title": "[강남언니] 영미권 콘텐츠 마케터 (계약직)",
    "career": "경력 1년~",
    "emp": "계약직",
@@ -872,20 +886,6 @@
   {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
-   "title": "Growth실 Ad Sales & Account Manager",
-   "career": "-",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://myrealtrip.career.greetinghr.com/ko/o/236050",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-09-07",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "마이리얼트립",
-   "플랫폼": "greetinghr",
    "title": "정보보안실 보안 분석&대응 매니저",
    "career": "-",
    "emp": "정규직",
@@ -914,20 +914,6 @@
   {
    "회사": "마카롱팩토리",
    "플랫폼": "greetinghr",
-   "title": "CS 매니저 (전환형 인턴)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://mycle.career.greetinghr.com/ko/o/233167",
-   "cat": "세일즈·CX·제휴",
-   "intern": true,
-   "openDate": "2026-10-30",
-   "new": false,
-   "found": "2026-10-30"
-  },
-  {
-   "회사": "마카롱팩토리",
-   "플랫폼": "greetinghr",
    "title": "파트너 영업지원 담당자 (전환형 인턴)",
    "career": "신입",
    "emp": "인턴",
@@ -950,7 +936,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-11",
-   "new": true,
+   "new": false,
    "found": "2026-12-16"
   },
   {
@@ -2440,20 +2426,6 @@
   {
    "회사": "OpenAI",
    "플랫폼": "global",
-   "title": "Deployment Lead (DL), FDE - Seoul",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-18",
-   "openDate": "2026-11-17"
-  },
-  {
-   "회사": "OpenAI",
-   "플랫폼": "global",
    "title": "Product Marketing Manager, Hardware (Korea)",
    "career": "-",
    "emp": "-",
@@ -2531,7 +2503,7 @@
    "link": "https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-16",
    "openDate": "2026-12-16"
   },
@@ -2573,7 +2545,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/123361636915258054",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-16",
    "openDate": ""
   },

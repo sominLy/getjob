@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "jobs": [
+    {
+      "id": "linkareer-368898",
+      "company": "아이패밀리에스씨",
+      "title": "[국내사업팀] 온라인 & 자사몰 MD (신입 ~ 3년 미만)",
+      "type": "",
+      "roles": [
+        "MD"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368898",
+      "hist": "",
+      "found": "2026-12-03"
+    },
+    {
+      "id": "linkareer-369229",
+      "company": "경신홀딩스",
+      "title": "2026년 부문별 신입/경력사원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "11:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369229",
+      "hist": "",
+      "found": "2026-12-05"
+    },
+    {
+      "id": "linkareer-371136",
+      "company": "강원문화재단",
+      "title": "2026년 제3회 직원 공개모집",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-17",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371136",
+      "hist": "",
+      "found": "2026-12-15"
+    },
     {
       "id": "linkareer-351546",
       "company": "클래스101",
@@ -6952,548 +7003,6 @@
       "url": "https://shinwon.career.greetinghr.com/ko/o/226251",
       "hist": "",
       "found": "2026-11-18"
-    },
-    {
-      "id": "jasoseol-105974",
-      "company": "써지케어",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-09-01",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://surgicare.ninehire.site/",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "각 부문별 신입·경력사원 채용"
-    },
-    {
-      "id": "jasoseol-105998",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-01",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4412429663707058264?utm_source=linkareer&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "데이터센터 구축 (기계/자동제어 설비)"
-    },
-    {
-      "id": "jasoseol-105999",
-      "company": "채널코퍼레이션",
-      "type": "",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-09-02",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://channel.io/kr/careers/3e8c7326-71a6-49ff-8aaa-cd8d01e7e7bd",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "Recruiting Coordinator"
-    },
-    {
-      "id": "jasoseol-106012",
-      "company": "토스플레이스",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toss.im/career/job-detail?job_id=5705787003&sub_position_id=5705787003&company=%ED%86%A0%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "Business Operations Assistant"
-    },
-    {
-      "id": "jasoseol-106017",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-01",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4412653394431636377?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Corporate",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "내부감사"
-    },
-    {
-      "id": "jasoseol-106018",
-      "company": "토스뱅크",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toss.im/career/job-detail?job_id=7551680003",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "Product Design Assistant"
-    },
-    {
-      "id": "jasoseol-106019",
-      "company": "토스뱅크",
-      "type": "",
-      "roles": [
-        "고객/CS",
-        "리서치"
-      ],
-      "start": "2026-09-02",
-      "end": "2026-11-01",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toss.im/career/job-detail?job_id=6330365003",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "User Interview Assistant"
-    },
-    {
-      "id": "jasoseol-106219",
-      "company": "아주산업",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-09-14",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://career.aju.co.kr/recruitNotice/RecruitNotice.do?enterCd=AP00&recSeq=1285",
-      "hist": "",
-      "found": "2026-09-15",
-      "title": "2026년 모듈러사업팀(설계) 리더 인재채용"
-    },
-    {
-      "id": "jasoseol-106221",
-      "company": "아주산업",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-09-14",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://career.aju.co.kr/recruitNotice/RecruitNotice.do?enterCd=AP00&recSeq=1286",
-      "hist": "",
-      "found": "2026-09-15",
-      "title": "2026년 모듈러사업팀(품질, 생산관리) 매니저 인재채용"
-    },
-    {
-      "id": "jasoseol-106423",
-      "company": "코르트",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-09-23",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://korot.career.greetinghr.com/ko/o/238310",
-      "hist": "",
-      "found": "2026-09-23",
-      "title": "(📌서류 프리패스 전형) 2026년 하반기 영업 담당자 채용(신입)"
-    },
-    {
-      "id": "jasoseol-106670",
-      "company": "피유코어",
-      "title": "2026년 하반기 대졸 신입 공개채용",
-      "type": "대기업",
-      "roles": [
-        "영업",
-        "기획/전략"
-      ],
-      "start": "2026-10-13",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://pucore.recruiter.co.kr/career/resume?utm_source=jasoseol&utm_medium=banner&utm_campaign=2610pucore",
-      "hist": "",
-      "found": "2026-10-13"
-    },
-    {
-      "id": "jasoseol-106695",
-      "company": "이크레더블",
-      "title": "준법감시 부문 경력사원 수시채용",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-13",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50158746?Oem_Code=C1",
-      "hist": "",
-      "found": "2026-10-13"
-    },
-    {
-      "id": "jasoseol-106705",
-      "company": "GS글로벌",
-      "title": "2026년 하반기 신입사원 채용",
-      "type": "대기업",
-      "roles": [
-        "영업",
-        "기획/전략",
-        "리서치",
-        "금융/심사",
-        "HR/인사"
-      ],
-      "start": "2026-10-18",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://gsgcorp.recruiter.co.kr/career/jobs/130527",
-      "hist": "",
-      "found": "2026-10-15"
-    },
-    {
-      "id": "jasoseol-106752",
-      "company": "이노션",
-      "title": "글로벌 앱 기획 및 운영 계약직 (육아휴직 대체)",
-      "type": "대기업",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-14",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://innocean.recruiter.co.kr/career/jobs/131395",
-      "hist": "",
-      "found": "2026-10-15"
-    },
-    {
-      "id": "jasoseol-106753",
-      "company": "이노션",
-      "title": "글로벌 웹 기획 및 운영 채용 (계약직/인턴)",
-      "type": "대기업",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-14",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://innocean.recruiter.co.kr/career/jobs/131401",
-      "hist": "",
-      "found": "2026-10-15"
-    },
-    {
-      "id": "jasoseol-106751",
-      "company": "다이닝브랜즈그룹",
-      "title": "대졸 신입사원 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "영업관리",
-        "HR/인사",
-        "브랜드",
-        "마케팅"
-      ],
-      "start": "2026-10-18",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://diningbrands.career.greetinghr.com/ko/intro",
-      "hist": "",
-      "found": "2026-10-18"
-    },
-    {
-      "id": "jasoseol-106760",
-      "company": "로지스올",
-      "title": "2027년 신입사원 채용공고",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "영업관리"
-      ],
-      "start": "2026-10-18",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://logisall.recruiter.co.kr/career/apply",
-      "hist": "",
-      "found": "2026-10-18"
-    },
-    {
-      "id": "jasoseol-106802",
-      "company": "녹십자웰빙",
-      "title": "병의원영업(MR) 수도권 신입/경력 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.gcbiopharma.com/job/%EB%85%B9%EC%8B%AD%EC%9E%90%EC%9B%B0%EB%B9%99-%EB%B3%91%EC%9D%98%EC%9B%90%EC%98%81%EC%97%85%28MR%29_%EC%88%98%EB%8F%84%EA%B6%8C%28%EC%8B%A0%EC%9E%85%EA%B2%BD%EB%A0%A5%29/4565950/",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106806",
-      "company": "울산알루미늄",
-      "title": "기계 엔지니어 정규직 (신입) 채용",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-20",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://ulsanaluminum.com/home/recruit/recruit03_01.jsp?ulaRcMode=view&rcId=ULARC000000000000200&retUrl=&pageIndex=1&searchCondition=&searchKeyword=",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106810",
-      "company": "한온시스템",
-      "title": "2026년 하반기 채용연계형 인턴십",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-01",
-      "endTime": "23:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://hanonsystems.recruiter.co.kr/career/home",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106820",
-      "company": "마이다스그룹",
-      "title": "영상 콘텐츠 디자이너 채용",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-20",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://midas.recruiter.co.kr/career/jobs/131891",
-      "hist": "",
-      "found": "2026-10-21"
-    },
-    {
-      "id": "jasoseol-106826",
-      "company": "제너럴모터스",
-      "title": "구매부분 신입사원 모집 (AI Tool Lead, ML/DL Expert, Automation Specialist)",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-21",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://search-careers.gm.com/en/jobs/jr-202622572/%ED%95%9C%EA%B5%ADgm-global-purchasing-supply-chain-%EC%8B%A0%EC%9E%85%EC%82%AC%EC%9B%90-%EB%AA%A8%EC%A7%91/",
-      "hist": "",
-      "found": "2026-10-21"
-    },
-    {
-      "id": "jasoseol-106847",
-      "company": "KB손해보험",
-      "title": "2026 하반기 4급 신입사원 공개채용",
-      "type": "금융",
-      "roles": [
-        "PM/서비스기획",
-        "기획/전략",
-        "마케팅",
-        "영업관리",
-        "MD",
-        "금융/심사",
-        "영업",
-        "고객/CS"
-      ],
-      "start": "2026-10-22",
-      "end": "2026-11-01",
-      "endTime": "23:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=270052",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106852",
-      "company": "에코마케팅",
-      "title": "기획하는 광고 디자이너(뷰티) 신입/경력 채용",
-      "type": "",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "2026-10-21",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://career.echomarketing.co.kr/ko/o/241441",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106866",
-      "company": "KIS정보통신",
-      "title": "2026년 하반기 신입/경력 수시 채용",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-22",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://nice.career.greetinghr.com/ko/o/241654",
-      "hist": "",
-      "found": "2026-10-23"
-    },
-    {
-      "id": "jasoseol-106871",
-      "company": "자화전자",
-      "title": "2026년 하반기 신입 및 경력 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "고객/CS",
-        "HR/인사",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-25",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jahwa.career.greetinghr.com/ko/recruit",
-      "hist": "",
-      "found": "2026-10-25"
-    },
-    {
-      "id": "linkareer-356636",
-      "company": "GS글로벌",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/356636",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "jasoseol-106887",
-      "company": "아세아제지",
-      "title": "대졸 신입/경력 사원 채용",
-      "type": "중견기업",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-23",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://asiapaper.career.greetinghr.com/ko/apply",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "jasoseol-106895",
-      "company": "바이엘코리아",
-      "title": "QC Assistant (대전공장, 3개월 계약직)",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-10-25",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://bayer.saramin.co.kr/apply_site/recruit/view",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "jasoseol-106781",
-      "company": "금호타이어",
-      "title": "26년 하반기 수시 채용(IR)",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-16",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kumhotire.recruiter.co.kr/career/home",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
-      "id": "jasoseol-106913",
-      "company": "와디즈",
-      "title": "채용 담당자 (채용연계형 인턴) 채용",
-      "type": "",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-01",
-      "endTime": "08:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://job.wadiz.io/ko/o/242007",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
-      "id": "jasoseol-106763",
-      "company": "일성아이에스",
-      "title": "2026 하반기 신입·경력 수시채용",
-      "type": "",
-      "roles": [
-        "기획/전략",
-        "영업",
-        "MD",
-        "마케팅"
-      ],
-      "start": "2026-10-18",
-      "end": "2026-11-01",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://ilsungis.com/sub_recruit/recruitment_job.php",
-      "hist": "",
-      "found": "2026-11-06"
     }
   ]
 }

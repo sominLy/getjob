@@ -25041,7 +25041,127 @@
    "archiveTotal": 430,
    "preds": 346,
    "compTotal": 525
+  },
+  {
+   "date": "2026-12-18",
+   "added": [
+    {
+     "id": "linkareer-372062",
+     "company": "펜타시큐리티시스템",
+     "title": "기획실 Product Manager 인재 모집 (신입/경력)",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2027-01-29",
+     "url": "https://linkareer.com/activity/372062"
+    },
+    {
+     "id": "linkareer-372041",
+     "company": "아이티센클로잇",
+     "title": "[신입] PDM (Partner Development Manager)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-23",
+     "url": "https://linkareer.com/activity/372041"
+    },
+    {
+     "id": "linkareer-372036",
+     "company": "아이티센클로잇",
+     "title": "[신입] 엔터프라이즈분야 영업",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-23",
+     "url": "https://linkareer.com/activity/372036"
+    },
+    {
+     "id": "linkareer-372033",
+     "company": "아이티센클로잇",
+     "title": "[신입] IT스포츠분야 영업",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-23",
+     "url": "https://linkareer.com/activity/372033"
+    },
+    {
+     "id": "linkareer-372028",
+     "company": "JW홀딩스",
+     "title": "12월 정규직 수시채용",
+     "roles": [
+      "마케팅",
+      "영업"
+     ],
+     "end": "2027-01-03",
+     "url": "https://linkareer.com/activity/372028"
+    },
+    {
+     "id": "linkareer-372025",
+     "company": "한솔홈데코",
+     "title": "신입·경력사원 채용",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2026-12-20",
+     "url": "https://linkareer.com/activity/372025"
+    },
+    {
+     "id": "linkareer-372015",
+     "company": "앳홈",
+     "title": "[톰(THOME)] 글로벌 이커머스 아마존·틱톡샵 AMD (신입 채용)",
+     "roles": [
+      "MD"
+     ],
+     "end": "2027-03-17",
+     "url": "https://linkareer.com/activity/372015"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-368898",
+     "company": "아이패밀리에스씨",
+     "end": "2026-12-17"
+    },
+    {
+     "id": "linkareer-369229",
+     "company": "경신홀딩스",
+     "end": "2026-12-17"
+    },
+    {
+     "id": "linkareer-371136",
+     "company": "강원문화재단",
+     "end": "2026-12-17"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "HR Business Partner",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/248879"
+    },
+    {
+     "company": "여기어때",
+     "title": "Brand Marketer",
+     "url": "https://gccompany.career.greetinghr.com/ko/o/246116"
+    },
+    {
+     "company": "강남언니",
+     "title": "HR 운영 인턴 (체험형)",
+     "url": "https://career.gangnamunni.com/ko/o/189108"
+    },
+    {
+     "company": "세일즈포스",
+     "title": "Sales Development Representative",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Korea-Republic-of---Seoul/Sales-Development-Representative_JR372859"
+    }
+   ],
+   "total": 278,
+   "archiveTotal": 401,
+   "preds": 347,
+   "compTotal": 523
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

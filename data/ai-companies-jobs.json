@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "구글/앤스로픽/노션/OpenAI 서울 오피스 공고 전체(직무·경력 무관).",
   "jobs": [
     {
@@ -233,14 +233,6 @@
       "department": "Partnerships",
       "url": "https://jobs.ashbyhq.com/openai/25c2d971-56b4-43c2-8d17-8e168d45add5",
       "updated": "2026-10-22"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Deployment Lead (DL), FDE - Seoul",
-      "location": "Seoul, South Korea",
-      "department": "Forward Deployed Engineering",
-      "url": "https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-      "updated": "2026-11-17"
     },
     {
       "company": "OpenAI",
