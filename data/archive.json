@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "jobs": [
+    {
+      "id": "jasoseol-106792",
+      "company": "NHN",
+      "title": "게임사운드(계약직)",
+      "type": "대기업",
+      "roles": [],
+      "start": "2026-10-18",
+      "end": "2026-12-18",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4446571456005845334?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Design",
+      "hist": "",
+      "found": "2026-10-19"
+    },
     {
       "id": "linkareer-368898",
       "company": "아이패밀리에스씨",
@@ -6750,259 +6765,6 @@
       "url": "https://kosti.recruiter.co.kr/appsite/company/index",
       "hist": "",
       "found": "2026-11-15"
-    },
-    {
-      "id": "jasoseol-106024",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-02",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4413185974344171318?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "클라우드 시스템 엔지니어(네트워크)"
-    },
-    {
-      "id": "jasoseol-106025",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-02",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4412703212378063000?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "데이터센터 및 AI컴퓨팅 네트워크 구축"
-    },
-    {
-      "id": "jasoseol-106036",
-      "company": "NHN Cloud",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-02",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4413318011717657332?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "클라우드 시스템 엔지니어(컴퓨팅)"
-    },
-    {
-      "id": "jasoseol-106038",
-      "company": "엑시나",
-      "type": "",
-      "roles": [
-        "마케팅",
-        "영업"
-      ],
-      "start": "2026-09-03",
-      "end": "2026-11-02",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://litt.ly/recruit_xcena?utm_source=jasoseol&utm_medium=display&utm_campaign=xcena_2026h1",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "2026 인재 신입 학사 및 석박사 채용"
-    },
-    {
-      "id": "jasoseol-106040",
-      "company": "NHN",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-09-02",
-      "end": "2026-11-02",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4413318345634587442?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "endTime": "23:59",
-      "found": "2026-09-06",
-      "title": "인프라 데브옵스 엔지니어"
-    },
-    {
-      "id": "jasoseol-106764",
-      "company": "에스엘",
-      "title": "2026 하반기 신입사원 공개채용",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "영업관리"
-      ],
-      "start": "2026-10-19",
-      "end": "2026-11-02",
-      "endTime": "12:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://slworld.recruiter.co.kr/career/notice?utm_source=jasoseol&utm_medium=jobboard&utm_campaign=2026_h2_recruit",
-      "hist": "",
-      "found": "2026-10-19"
-    },
-    {
-      "id": "jasoseol-106793",
-      "company": "한국재정정보원",
-      "title": "2026년도 제5차 채용 공고 (일반직·연구직·운영직·인턴)",
-      "type": "공기업",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-10-23",
-      "end": "2026-11-02",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://fis.hrdms.kr",
-      "hist": "",
-      "found": "2026-10-19"
-    },
-    {
-      "id": "jasoseol-106797",
-      "company": "한국건강증진개발원",
-      "title": "2026년 하반기 직원(일반직) 채용",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사",
-        "리서치",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-21",
-      "end": "2026-11-02",
-      "endTime": "17:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://khepi-hr.jobnlab.co.kr/",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106803",
-      "company": "카카오뱅크",
-      "title": "금융거래정보제공 업무 담당자 (채용연계형 인턴) 채용",
-      "type": "대기업",
-      "roles": [
-        "금융/심사"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.kakaobank.com/jobs/269299",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106804",
-      "company": "카카오뱅크",
-      "title": "인증 플랫폼 기획 담당자 (채용연계형 인턴) 채용",
-      "type": "대기업",
-      "roles": [
-        "PM/서비스기획",
-        "기획/전략"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.kakaobank.com/jobs/269180",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106824",
-      "company": "켑코솔라",
-      "title": "2026년도 4차 신규직원 모집",
-      "type": "대기업",
-      "roles": [
-        "HR/인사",
-        "기획/전략"
-      ],
-      "start": "2026-10-21",
-      "end": "2026-11-02",
-      "endTime": "13:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55289810&is_apply_statics_auto_focus=&proposal_idx=0#seq=0",
-      "hist": "",
-      "found": "2026-10-21"
-    },
-    {
-      "id": "jasoseol-106883",
-      "company": "메디테라피",
-      "title": "크리에이티브 마케팅 인턴 모집",
-      "type": "",
-      "roles": [
-        "콘텐츠",
-        "마케팅"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careermeditherapy.ninehire.site/job_posting/ILJc7V2u",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "linkareer-360133",
-      "company": "신한라이프생명보험",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/360133",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
-      "id": "linkareer-361093",
-      "company": "종근당바이오",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/361093",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-106680",
-      "company": "신원",
-      "title": "수출부문 KNIT 해외영업 신입 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-12",
-      "end": "2026-11-02",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://shinwon.career.greetinghr.com/ko/o/226251",
-      "hist": "",
-      "found": "2026-11-18"
     }
   ]
 }

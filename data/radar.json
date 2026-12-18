@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T17:18:17.191Z",
+  "collectedAt": "2026-12-18T16:52:31.378Z",
   "errors": {},
   "jobs": [
     {
@@ -438,27 +438,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Agency Business Development Manager, DV360 (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/84970505878020806-agency-business-development-manager-dv360-english-korean",
-      "years": 8,
-      "noLimit": false,
-      "evidence": "8 years of industry experience in digital advertising, consultative sales, business development, or digital marketing.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-17",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n8 years of industry experience in digital advertising, consultative sales, business development, or digital marketing.\n\nAbility to communicate in English and Korean fluently to interact in this customer-facing role.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Customer Engineer, Google Cloud (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Early",
@@ -495,49 +474,6 @@
       "fit": false,
       "firstSeen": "2026-12-09",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of industry experience in advertising, consultative sales, business development, or IT, or 8 years of experience with an advanced degree.\n\nAbility to communicate in Korean and English fluently to interact with internal and external stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Field Sales Representative, Digital Natives, Google Cloud (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/94302880596402886-field-sales-representative-digital-natives-google-cloud-english-korean",
-      "years": 7,
-      "noLimit": false,
-      "evidence": "7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어",
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-09-17",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Practice Customer Engineer, Migrations, Infrastructure and App",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/77872640777167558-practice-customer-engineer-migrations-infrastructure-and-app",
-      "years": 10,
-      "noLimit": false,
-      "evidence": "10 years of experience with cloud native architecture in a customer-facing or support role.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-02",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with enterprise architectures and migration strategies for technologies such as Oracle, VMware, or SAP.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience in building product demonstrations and prototypes as part of a technical workshop or executive briefing.\nExperience engaging with, and presenting to, technical stakeholders and executive leaders.\n"
     },
     {
       "source": "google",
@@ -714,27 +650,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Strategic Partnerships Manager, YouTube Product Partnerships (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/138732638746616518-strategic-partnerships-manager-youtube-product-partnerships-english-korean",
-      "years": 7,
-      "noLimit": false,
-      "evidence": "7 years of experience in business development, partnerships, sales or management consulting.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-17",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n7 years of experience in business development, partnerships, sales or management consulting.\nExperience negotiating and managing the implementation and execution of term sheets and signed agreements with partners, and managing partner/internal stakeholders.\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "AI Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -833,6 +748,27 @@
       "fit": true,
       "firstSeen": "2026-11-30",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of experience in business development, semiconductor supply chain management, partnerships, or hardware operations.\nExperience working with executives, and leading cross-functional hardware or technology projects.\nAbility to communicate in Korean and English fluently to support client relationship management in this region.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/133108326459155142-strategic-partnerships-manager-sellside-monetization-fixedterm-contract-english-korean",
+      "years": 4,
+      "noLimit": false,
+      "evidence": "4 years of experience in business development, partnerships, management consulting, or investment banking, in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-18",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n4 years of experience in business development, partnerships, management consulting, or investment banking, in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries.\nExperience working with C-level executives and cross-functionally across all levels of management.\n\nExperience managing agreements or partnerships.\n\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
     },
     {
       "source": "google",
@@ -985,6 +921,27 @@
       "fit": false,
       "firstSeen": "2026-10-01",
       "jd": "SKILLS YOU'LL NEED TO BRING:\n\n - 5+ years of experience in tech services/consulting, solutions architecture, implementation, customer engineering, or a similar customer-facing role.\n\n - Proven ability to translate ambiguous customer goals into clear workflows, implementation plans, solution architectures, and measurable success criteria.\n\n - Strong consultative discovery skills, including the ability to map current-state workflows, identify customer pain, understand operating models, surface technical constraints, and define practical future-state solutions.\n\n - Hands-on AI builder mindset, with experience using AI tools to design, prototype, automate, or improve real business workflows.\n\n - Proven track record of designing and deploying AI-powered workflows or agents in production for customers.\n\n - Hands-on technical depth in data modeling and permission design, API and integration patterns, agent design and evaluation, enterprise security and governance, and data validation with SQL or scripts. You do not need to write production code.\n\n - Strong experience delivering implementations that drive adoption, change management and long-term customer value.\n\n - Strong project and engagement management skills, including ownership of scope, timeline, deliverables, stakeholder alignment, risks, decisions, dependencies and launch readiness.\n\n - Experience scoping Services work, estimating effort and delivering within agreed commercial boundaries.\n\n - Exceptional written and verbal communication, with the ability to simplify complex technical concepts for business, technical, and executive audiences.\n\n - Strong executive presence and customer judgment, with the ability to build trust, frame tradeoffs clearly, and move ambiguous decisions forward.\n\n - Experience coaching consultants or architects, and building methods, reference architectures or packaged services that others adopt.\n\n - Bias toward action, high learning velocity, and comfort building in fast-changing AI-native product environments.\n\n - Professional fluency in Korean and English.\n\n\n\n\nNICE TO HAVES:\n\n - Experience with Notion, APIs, MCPs, Workers, coding agents or developer platform workflows.\n\n - Experience delivering for large Korean enterprises and navigating complex, multi-stakeholder decision processes.\n\n - Experience enabling or co-delivering with implementation partners.\n\n - Previous experience in a fast-paced, high-growth technology environment.\n\n\n\n\nA NOTE ON AI\n\nYou don’t need deep AI experti"
+    },
+    {
+      "source": "notion",
+      "company": "Notion",
+      "title": "Customer Security Assurance Analyst",
+      "location": "Seoul, South Korea",
+      "url": "https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823",
+      "years": 2,
+      "noLimit": false,
+      "evidence": "- At least 2-5 years of experience in information security, governance, risk, compliance, security assurance, or related management roles, with demonstrated ownership of complex programs.",
+      "roles": [],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "금융 도메인",
+        "B2B"
+      ],
+      "bucket": "junior",
+      "fit": false,
+      "firstSeen": "2026-12-18",
+      "jd": "SKILLS YOU'LL NEED TO BRING: \n\n - At least 2-5 years of experience in information security, governance, risk, compliance, security assurance, or related management roles, with demonstrated ownership of complex programs.\n\n - A strong drive to learn and grow in AI governance and the fast-changing security and compliance landscape, and a willingness to unlearn old habits and try new ways of working.\n\n - Professional fluency in Korean and English, including the ability to discuss technical and regulatory matters with Korean customers and global internal stakeholders.\n\n - Strong understanding of cybersecurity, cloud security, commercial and regulatory compliance, and the Korean security landscape.\n\n - Experience building trust with enterprise customers and communicating effectively with auditors, security leaders, and other external stakeholders.\n\n - Experience leading audits or assessments, collecting and presenting evidence, coordinating remediation, and building sustainable compliance programs.\n\n - Working knowledge of AWS, Azure, Google Cloud, or a comparable cloud provider, and the ability to translate security controls into practical guidance for technical and business teams.\n\n - Strong judgment, empathy, and communication skills, with the ability to navigate ambiguity and work independently across functions and time zones.\n\n\n\n\nNICE TO HAVES:\n\n - Experience in SaaS, cloud services, or supporting financial-services customers in Korea.\n\n - Experience with the K-FSI CSP evaluation or comparable Korean financial-sector security assessments.\n\n - Cloud architecture knowledge at the level of AWS Certified Solutions Architect – Associate (the certification itself is not required).\n\n - Familiarity with global security frameworks and certifications such as SOC 2, ISO 27001, PCI, or NIST, and other regional programs such as ISMAP.\n\n - Relevant certifications such as CISSP or CISM, or a degree in information security, computer science, or a related field.\n   \n   \n\n\nEARLY PRIORITIES AND SUCCESS\n\n - Establish relationships with Korea go-to-market, global security and compliance partners, and key customers; become a trusted point of contact for security assurance.\n\n - Assess the current K-FSI evaluation program, upcoming requirements, outstanding findings, and ownership; agree a practical plan with the global compliance team.\n\n - Participate in priority customer security reviews and build a repeatable process for responding to local requests, escalating issues, and trac"
     },
     {
       "source": "notion",
