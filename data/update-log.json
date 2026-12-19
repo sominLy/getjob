@@ -25285,7 +25285,18 @@
    "archiveTotal": 387,
    "preds": 346,
    "compTotal": 523
+  },
+  {
+   "date": "2026-12-20",
+   "added": [],
+   "archived": [],
+   "removed": [],
+   "compNew": [],
+   "total": 284,
+   "archiveTotal": 381,
+   "preds": 346,
+   "compTotal": 523
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
