@@ -1,6 +1,253 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
+    {
+      "id": "jasoseol-106823",
+      "company": "토스뱅크",
+      "title": "Savings Operations Specialist 계약직 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-10-21",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://toss.im/career/job-detail?job_id=8039736003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "jasoseol-106832",
+      "company": "에이피알",
+      "title": "[마케팅] 메디큐브 미국·유럽 인플루언서 마케팅(PR) 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-10-21",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/azsyNitw",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "jasoseol-106833",
+      "company": "에이피알",
+      "title": "[마케팅] 메디큐브 미국 온라인 MD 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "브랜드",
+        "콘텐츠",
+        "마케팅"
+      ],
+      "start": "2026-10-21",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/YHyxWLGz",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "jasoseol-106834",
+      "company": "에이피알",
+      "title": "[마케팅] 메디큐브 이탈리아 인플루언서 마케팅(PR) 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "브랜드",
+        "콘텐츠",
+        "마케팅",
+        "MD"
+      ],
+      "start": "2026-10-21",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/TwOj0q7D",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "jasoseol-106835",
+      "company": "에이피알",
+      "title": "[마케팅] 메디큐브 유럽 틱톡샵 어필리에이트 마케팅(스페인/이탈리아) 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "브랜드",
+        "콘텐츠",
+        "마케팅",
+        "MD"
+      ],
+      "start": "2026-10-21",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/sgj06NYI",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "jasoseol-106837",
+      "company": "에이피알",
+      "title": "에이프릴스킨 온라인 마케팅 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "콘텐츠"
+      ],
+      "start": "2026-10-20",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/ZrCZlUN4",
+      "hist": "",
+      "found": "2026-10-21"
+    },
+    {
+      "id": "linkareer-369661",
+      "company": "한국유나이티드제약",
+      "title": "해외영업팀 신입/경력사원 모집",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/369661",
+      "hist": "",
+      "found": "2026-12-08"
+    },
+    {
+      "id": "linkareer-370270",
+      "company": "경신",
+      "title": "2027년 1분기 신입/경력 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370270",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "wanted-402657",
+      "company": "비모소프트",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/402657",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370562",
+      "company": "용마로지스",
+      "title": "2026년 12월, 각 부문별 신입 및 경력 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370562",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370683",
+      "company": "한화컴파운드",
+      "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획",
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370683",
+      "hist": "대졸 신입 공채 — 기획 트랙이 있는지 공고에서 확인하세요",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-370836",
+      "company": "LS MnM",
+      "title": "신입/경력사원 수시채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370836",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-368966",
+      "company": "현대케피코",
+      "title": "2027년 상반기 신입 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368966",
+      "hist": "",
+      "found": "2026-12-17"
+    },
+    {
+      "id": "linkareer-372025",
+      "company": "한솔홈데코",
+      "title": "신입·경력사원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372025",
+      "hist": "",
+      "found": "2026-12-18"
+    },
     {
       "id": "jasoseol-106792",
       "company": "NHN",
@@ -6460,209 +6707,6 @@
       "url": "https://careers.nhn.com/recruits/4458981684137321691?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Corporate",
       "hist": "",
       "found": "2026-11-05"
-    },
-    {
-      "id": "jasoseol-106518",
-      "company": "엠에이피건축종합건축사사무소",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-30",
-      "end": "2026-11-04",
-      "endTime": "17:30",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://mapgroup.recruiter.co.kr/career/jobs/129671?utm_source=jasoseol&utm_medium=banner&utm_campaign=2609map",
-      "hist": "",
-      "found": "2026-10-01",
-      "title": "2027년도 신입사원 공개채용"
-    },
-    {
-      "id": "jasoseol-106622",
-      "company": "드림라인",
-      "title": "2026 경영지원 신입사원 모집",
-      "type": "대기업",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-05",
-      "end": "2026-11-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55192597&location=ts&searchword=%EB%93%9C%EB%A6%BC%EB%9D%BC%EC%9D%B8&searchType=search&paid_fl=n&search_uuid=ff4681b5-462d-4894-a330-3c8b5fa0498c&t_ref=search&t_ref_content=generic#seq=0",
-      "hist": "",
-      "found": "2026-10-08"
-    },
-    {
-      "id": "linkareer-358370",
-      "company": "위마케팅",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-11-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/358370",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106690",
-      "company": "국가독성과학연구소",
-      "title": "제2026-2차 정규직 채용공고",
-      "type": "공기업",
-      "roles": [
-        "HR/인사",
-        "기획/전략"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-04",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kit.fairy.im/announcement/detail/17",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106796",
-      "company": "여수광양항만공사",
-      "title": "2026년 직원 채용 공고",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-10-27",
-      "end": "2026-11-04",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610190000935&handle=84CC309F614CFF4113397859F73FDCD3F953A734F38EA003108569522684F54D",
-      "hist": "",
-      "found": "2026-10-20"
-    },
-    {
-      "id": "jasoseol-106843",
-      "company": "AXA손해보험",
-      "title": "재무계리팀 일반보험 결산 담당자 채용 (계약직)",
-      "type": "금융",
-      "roles": [
-        "금융/심사"
-      ],
-      "start": "2026-10-22",
-      "end": "2026-11-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://axa.career.greetinghr.com/ko/o/241483",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106874",
-      "company": "PKC",
-      "title": "신입사원 모집",
-      "type": "중견기업",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-10-23",
-      "end": "2026-11-04",
-      "endTime": "23:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://job.scout.co.kr/jobinfo/jobinfo_view.aspx?id=2101",
-      "hist": "",
-      "found": "2026-10-23"
-    },
-    {
-      "id": "jasoseol-106884",
-      "company": "대한산업안전협회",
-      "title": "2026년 정규직 채용(제한경쟁)",
-      "type": "공기업",
-      "roles": [
-        "HR/인사",
-        "기획/전략"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-04",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://safety.career.co.kr/",
-      "hist": "",
-      "found": "2026-10-23"
-    },
-    {
-      "id": "jasoseol-106910",
-      "company": "IBK투자증권",
-      "title": "2027년도 신입사원 공개채용",
-      "type": "금융",
-      "roles": [
-        "영업",
-        "금융/심사",
-        "영업관리",
-        "고객/CS"
-      ],
-      "start": "2026-10-27",
-      "end": "2026-11-04",
-      "endTime": "11:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dware.intojob.co.kr/main/recruit/116/index.jsp",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
-      "id": "jasoseol-106967",
-      "company": "세아제강",
-      "title": "2026년 하반기 포항공장 현장전문직(정비) 채용",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-10-27",
-      "end": "2026-11-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://seahsteel.recruiter.co.kr/career/jobs/132463",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-107024",
-      "company": "마이다스그룹",
-      "title": "급여(Payroll) 담당자 채용",
-      "type": "",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-11-01",
-      "end": "2026-11-04",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://midas.recruiter.co.kr/career/jobs/133134",
-      "hist": "",
-      "found": "2026-11-03"
-    },
-    {
-      "id": "jasoseol-106512",
-      "company": "NHN Cloud",
-      "title": "PaaS 백엔드 개발",
-      "type": "",
-      "roles": [],
-      "start": "2026-09-29",
-      "end": "2026-11-04",
-      "endTime": "11:13",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4345782544040635308?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "found": "2026-11-15"
     }
   ]
 }

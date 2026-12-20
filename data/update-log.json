@@ -25296,7 +25296,95 @@
    "archiveTotal": 381,
    "preds": 346,
    "compTotal": 523
+  },
+  {
+   "date": "2026-12-21",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106823",
+     "company": "토스뱅크",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "jasoseol-106832",
+     "company": "에이피알",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "jasoseol-106833",
+     "company": "에이피알",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "jasoseol-106834",
+     "company": "에이피알",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "jasoseol-106835",
+     "company": "에이피알",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "jasoseol-106837",
+     "company": "에이피알",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-369661",
+     "company": "한국유나이티드제약",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-370270",
+     "company": "경신",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "wanted-402657",
+     "company": "비모소프트",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-370562",
+     "company": "용마로지스",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-370683",
+     "company": "한화컴파운드",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-370836",
+     "company": "LS MnM",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-368966",
+     "company": "현대케피코",
+     "end": "2026-12-20"
+    },
+    {
+     "id": "linkareer-372025",
+     "company": "한솔홈데코",
+     "end": "2026-12-20"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "비자",
+     "title": "Manager, Account Executive Korea",
+     "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/KR---Seoul-South-Korea/Manager--Account-Executive-Korea_REF091935W"
+    }
+   ],
+   "total": 270,
+   "archiveTotal": 383,
+   "preds": 346,
+   "compTotal": 525
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
