@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T16:14:56.124Z",
+  "collectedAt": "2026-12-21T20:20:32.277Z",
   "errors": {},
   "jobs": [
     {
@@ -417,6 +417,27 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614-regional-product-lead-for-ai-performance-solutions-leadgen-mms-psa-korean",
+      "years": 4,
+      "noLimit": false,
+      "evidence": "4 years of experience in product management, marketing, management consulting, or project management in technology.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-21",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n4 years of experience in product management, marketing, management consulting, or project management in technology.\nExperience working with Product Management or Engineering teams, executive leadership, and cross-functional stakeholders.\nExperience developing business strategies or managing cross-functional initiatives.\nExperience in partner go-to-market (GTM) or business-to-business product activation.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Head of YouTube Music Partnerships (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -602,27 +623,6 @@
       "fit": false,
       "firstSeen": "2026-12-04",
       "jd": "Minimum qualifications\nBachelor's degree in Network Engineering, Telecom Engineering, a related technical field, or equivalent practical experience.\n3 years of experience in Dense Wavelength Division Multiplexing (DWDM) or Transmission Control Protocol/Internet Protocol (TCP/IP) or system design operations methodology.\nAbility to communicate in English and Korean fluently in order to interact with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Growth Manager, App Sales (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/96634592303162054-growth-manager-app-sales-english-korean",
-      "years": 2,
-      "noLimit": false,
-      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "junior",
-      "fit": true,
-      "firstSeen": "2026-12-11",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently to communicate in this customer-facing business role.\n"
     },
     {
       "source": "google",

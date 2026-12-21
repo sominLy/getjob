@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "jobs": [
+    {
+      "id": "linkareer-352652",
+      "company": "한국휴렛팩커드주식회사",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/352652",
+      "hist": "",
+      "found": "2026-09-22"
+    },
+    {
+      "id": "jasoseol-106857",
+      "company": "NHN Enterprise",
+      "title": "MSP/DevOps Engineer",
+      "type": "중견기업",
+      "roles": [],
+      "start": "2026-10-21",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4448884278818848527?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Enterprise_Tech",
+      "hist": "",
+      "found": "2026-10-22"
+    },
+    {
+      "id": "linkareer-368275",
+      "company": "신원",
+      "title": "수출부문 KNIT 해외영업 신입 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/368275",
+      "hist": "",
+      "found": "2026-12-02"
+    },
+    {
+      "id": "linkareer-370586",
+      "company": "사회복지법인월드비전",
+      "title": "경기서부사업본부 참여나눔팀 (법인정규직/신입·경력 /1명)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370586",
+      "hist": "",
+      "found": "2026-12-11"
+    },
     {
       "id": "jasoseol-106823",
       "company": "토스뱅크",
@@ -6572,141 +6637,6 @@
       "url": "https://hyundai-bngsteel.applyin.co.kr/",
       "hist": "",
       "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-106791",
-      "company": "온라인팜",
-      "title": "약국영업(서울경기, 경남) 신입/경력 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-18",
-      "end": "2026-11-05",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://hanmi.recruiter.co.kr/career/jobs/131633",
-      "hist": "",
-      "found": "2026-10-19"
-    },
-    {
-      "id": "jasoseol-106815",
-      "company": "한국예술인복지재단",
-      "title": "2027년 제1차 직원 채용(정규직, 계약직)",
-      "type": "공기업",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-10-21",
-      "end": "2026-11-05",
-      "endTime": "10:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kawf.recruiter.co.kr/career/jobs/131787",
-      "hist": "",
-      "found": "2026-10-21"
-    },
-    {
-      "id": "jasoseol-106784",
-      "company": "한국전자기술연구원",
-      "title": "2026년 정규직 공개채용",
-      "type": "공기업",
-      "roles": [
-        "콘텐츠",
-        "마케팅",
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-10-22",
-      "end": "2026-11-05",
-      "endTime": "13:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jrs.jobkorea.co.kr/keti/keti262",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106842",
-      "company": "공무원연금공단(GEPS)",
-      "title": "2026년 하반기 신입직원 채용",
-      "type": "공기업",
-      "roles": [],
-      "start": "2026-10-22",
-      "end": "2026-11-05",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://geps.recruitcenter.kr/",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106853",
-      "company": "울산항만공사",
-      "title": "신입직원 (채용형 인턴) 및 체험형 청년인턴 채용",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "영업관리",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-29",
-      "end": "2026-11-05",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://upa.incruit.com/main/main.asp",
-      "hist": "",
-      "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106872",
-      "company": "세종학당재단",
-      "title": "2026년 하반기 3차 국외 파견 한국어 교원 선발",
-      "type": "공기업",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-05",
-      "endTime": "13:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "http://ksif.recruiter.co.kr/",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "jasoseol-106977",
-      "company": "케이씨텍",
-      "title": "[신입] 반도체 장비 출고담당자 계약직 모집(안성)",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-29",
-      "end": "2026-11-05",
-      "endTime": "23:55",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kc-group.recruiter.co.kr/career/jobs/132861",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-107098",
-      "company": "NHN",
-      "title": "회계",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-11-04",
-      "end": "2026-11-05",
-      "endTime": "16:20",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4458981684137321691?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Corporate",
-      "hist": "",
-      "found": "2026-11-05"
     }
   ]
 }

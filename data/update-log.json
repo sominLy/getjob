@@ -25384,7 +25384,79 @@
    "archiveTotal": 383,
    "preds": 346,
    "compTotal": 525
+  },
+  {
+   "date": "2026-12-22",
+   "added": [
+    {
+     "id": "linkareer-372677",
+     "company": "제피러스랩",
+     "title": "스타트업 액셀러레이팅 Associate (신입·인턴)",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2027-01-31",
+     "url": "https://linkareer.com/activity/372677"
+    },
+    {
+     "id": "global-google-113003721985532614",
+     "company": "Google",
+     "title": "Regional Product Lead for AI Performance Solutions, LeadGen ",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-352652",
+     "company": "한국휴렛팩커드주식회사",
+     "end": "2026-12-21"
+    },
+    {
+     "id": "jasoseol-106857",
+     "company": "NHN Enterprise",
+     "end": "2026-12-21"
+    },
+    {
+     "id": "linkareer-368275",
+     "company": "신원",
+     "end": "2026-12-21"
+    },
+    {
+     "id": "linkareer-370586",
+     "company": "사회복지법인월드비전",
+     "end": "2026-12-21"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "캐치테이블",
+     "title": "Product Manager (Search & Discovery)",
+     "url": "https://catchtable.career.greetinghr.com/ko/o/249235"
+    },
+    {
+     "company": "여기어때",
+     "title": "Global Hotel Sourcing & Operations Manager",
+     "url": "https://gccompany.career.greetinghr.com/ko/o/243699"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE Global Label Service] 음반·음원 제작 및 유통 PM (Project Manage",
+     "url": "https://careers.hybecorp.com/ko/o/249205"
+    },
+    {
+     "company": "당근",
+     "title": "Operations Manager - 서비스 운영",
+     "url": "https://about.daangn.com?gh_jid=7804386003"
+    }
+   ],
+   "total": 268,
+   "archiveTotal": 379,
+   "preds": 344,
+   "compTotal": 519
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

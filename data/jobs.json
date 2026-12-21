@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -2586,22 +2586,6 @@
       "found": "2026-09-22"
     },
     {
-      "id": "linkareer-352652",
-      "company": "한국휴렛팩커드주식회사",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/352652",
-      "hist": "",
-      "found": "2026-09-22"
-    },
-    {
       "id": "global-anthropic-5430869008",
       "company": "Anthropic",
       "type": "외국계",
@@ -2985,21 +2969,6 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/110340509670482630",
       "hist": "Customer Engineer, Google Cloud (English, Korean)",
       "found": "2026-10-19"
-    },
-    {
-      "id": "jasoseol-106857",
-      "company": "NHN Enterprise",
-      "title": "MSP/DevOps Engineer",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-21",
-      "end": "2026-12-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4448884278818848527?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Enterprise_Tech",
-      "hist": "",
-      "found": "2026-10-22"
     },
     {
       "id": "global-openai-25c2d971-56b4-43c2-8d17-",
@@ -4107,20 +4076,6 @@
       "hist": "작년 12/04~12/28 ‘[신입/경력] 해외선물 영업직(글로벌비즈니스팀/국제영업팀) 채용’ 기준 예상"
     },
     {
-      "id": "pred-램리서치코리아-202612",
-      "company": "램리서치코리아",
-      "type": "대기업",
-      "roles": [
-        "고객/CS"
-      ],
-      "start": "2026-12-06",
-      "end": "2026-12-20",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101463",
-      "hist": "작년 12/07~12/21 ‘신입 Field Service Engineer 모집 (정규직 전환형 인턴’ 기준 예상"
-    },
-    {
       "id": "pred-oci-202612",
       "company": "OCI",
       "type": "대기업",
@@ -4152,22 +4107,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101333",
       "hist": "작년 12/08~12/22 ‘2026년 신입 및 경력직 채용공고’ 기준 예상"
-    },
-    {
-      "id": "pred-현대엔지비-202612",
-      "company": "현대엔지비",
-      "type": "대기업",
-      "roles": [
-        "콘텐츠",
-        "마케팅",
-        "HR/인사"
-      ],
-      "start": "2026-12-08",
-      "end": "2026-12-20",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101517",
-      "hist": "작년 12/09~12/21 ‘2026년 상반기 체험형 인턴 채용 (기술인재육성 분야)’ 기준 예상"
     },
     {
       "id": "pred-한국문학번역원-202612",
@@ -8950,23 +8889,6 @@
       "found": "2026-12-02"
     },
     {
-      "id": "linkareer-368275",
-      "company": "신원",
-      "title": "수출부문 KNIT 해외영업 신입 채용",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/368275",
-      "hist": "",
-      "found": "2026-12-02"
-    },
-    {
       "id": "linkareer-368625",
       "company": "리멤버앤컴퍼니",
       "title": "커뮤니티 Growth Manager",
@@ -9212,23 +9134,6 @@
       "url": "https://linkareer.com/activity/370365",
       "hist": "",
       "found": "2026-12-10"
-    },
-    {
-      "id": "linkareer-370586",
-      "company": "사회복지법인월드비전",
-      "title": "경기서부사업본부 참여나눔팀 (법인정규직/신입·경력 /1명)",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-21",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/370586",
-      "hist": "",
-      "found": "2026-12-11"
     },
     {
       "id": "linkareer-370581",
@@ -9827,6 +9732,36 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/133108326459155142",
       "hist": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English, Korean)",
       "found": "2026-12-18"
+    },
+    {
+      "id": "linkareer-372677",
+      "company": "제피러스랩",
+      "title": "스타트업 액셀러레이팅 Associate (신입·인턴)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2027-01-31",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372677",
+      "hist": "",
+      "found": "2026-12-22"
+    },
+    {
+      "id": "global-google-113003721985532614",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
+      "hist": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
+      "found": "2026-12-21"
     }
   ]
 }

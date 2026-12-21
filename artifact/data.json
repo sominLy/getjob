@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-20T16:12:55.629048+00:00",
+ "collectedAt": "2026-12-21T20:18:30.193348+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -284,20 +284,6 @@
   {
    "회사": "CJ올리브영",
    "플랫폼": "greetinghr",
-   "title": "도심물류매장 MFC 운영(무기계약직) - 부산점",
-   "career": "신입",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/242401",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-10-29",
-   "new": false,
-   "found": "2026-10-29"
-  },
-  {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
    "title": "도심물류매장 MFC 운영(무기계약직) - 동탄점",
    "career": "신입",
    "emp": "계약직",
@@ -308,20 +294,6 @@
    "openDate": "2026-10-29",
    "new": false,
    "found": "2026-10-29"
-  },
-  {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
-   "title": "마케팅 프로모션 운영지원 (계약직)",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/241583",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-10-22",
-   "new": false,
-   "found": "2026-10-22"
   },
   {
    "회사": "CJ올리브영",
@@ -348,20 +320,6 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-09-15",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
-   "title": "글로벌 영업지원 담당자 (계약직)",
-   "career": "경력 1년~",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/233054",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-08-13",
    "new": false,
    "found": "2026-10-03"
   },
@@ -1306,20 +1264,6 @@
   {
    "회사": "에코마케팅",
    "플랫폼": "greetinghr",
-   "title": "마케팅 어시스턴트 계약직 채용",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.echomarketing.co.kr/ko/o/242770",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-10-30",
-   "new": false,
-   "found": "2026-10-30"
-  },
-  {
-   "회사": "에코마케팅",
-   "플랫폼": "greetinghr",
    "title": "마케팅 영상 크리에이터 채용",
    "career": "경력무관",
    "emp": "-",
@@ -1330,6 +1274,20 @@
    "openDate": "2026-12-04",
    "new": false,
    "found": "2026-12-04"
+  },
+  {
+   "회사": "에코마케팅",
+   "플랫폼": "greetinghr",
+   "title": "마케팅 어시스턴트 계약직 채용",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.echomarketing.co.kr/ko/o/242770",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-10-30",
+   "new": false,
+   "found": "2026-10-30"
   },
   {
    "회사": "와디즈",
@@ -1535,20 +1493,6 @@
    "emp": "인턴",
    "due": "상시",
    "link": "https://kakaopay.career.greetinghr.com/ko/o/247585",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-12-07",
-   "new": false,
-   "found": "2026-12-07"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 굿딜 서비스 운영 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247583",
    "cat": "운영·오퍼레이션",
    "intern": true,
    "openDate": "2026-12-07",
@@ -1908,20 +1852,6 @@
   {
    "회사": "헥토",
    "플랫폼": "greetinghr",
-   "title": "[헥토] Chairman Staff (커뮤니케이션 및 사업전략·글로벌)",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://www.hectocareers.co.kr/ko/o/242006",
-   "cat": "전략·사업",
-   "intern": false,
-   "openDate": "2026-10-27",
-   "new": false,
-   "found": "2026-10-27"
-  },
-  {
-   "회사": "헥토",
-   "플랫폼": "greetinghr",
    "title": "[헥토파이낸셜] Account Manager",
    "career": "경력무관",
    "emp": "정규직",
@@ -1988,6 +1918,20 @@
    "openDate": "2026-09-15",
    "new": false,
    "found": "2026-11-27"
+  },
+  {
+   "회사": "쿠팡",
+   "플랫폼": "greenhouse",
+   "title": "[쿠팡] 중/소형 셀러 광고 영업 담당자(신입/정규직) (Ads SMB Sales)",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8416462",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-11-25",
+   "new": true,
+   "found": "2026-12-21"
   },
   {
    "회사": "쿠팡",
@@ -2562,6 +2506,20 @@
    "new": false,
    "found": "2026-12-16",
    "openDate": "2026-12-16"
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-21",
+   "openDate": ""
   },
   {
    "회사": "Google",
