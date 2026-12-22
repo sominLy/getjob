@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-21T20:18:30.193348+00:00",
+ "collectedAt": "2026-12-22T18:00:59.053377+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -872,7 +872,7 @@
   {
    "회사": "마이리얼트립",
    "플랫폼": "greetinghr",
-   "title": "정보보안실 보안 분석&대응 매니저",
+   "title": "정보보안실 보안기술팀 보안 분석&대응 매니저",
    "career": "-",
    "emp": "정규직",
    "due": "상시",
@@ -1460,20 +1460,6 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 대출 마케팅 업무 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/248020",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-09",
-   "new": false,
-   "found": "2026-12-09"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
    "title": "[어시스턴트] 브랜드 마케팅 업무 지원",
    "career": "신입",
    "emp": "인턴",
@@ -1498,20 +1484,6 @@
    "openDate": "2026-12-07",
    "new": false,
    "found": "2026-12-07"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 오프라인 결제 마케팅 업무 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247435",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-04",
-   "new": false,
-   "found": "2026-12-04"
   },
   {
    "회사": "카카오페이",
@@ -1740,20 +1712,6 @@
   {
    "회사": "하이브",
    "플랫폼": "greetinghr",
-   "title": "[BIGHIT MUSIC] 콘텐츠기획(영상콘텐츠제작) (BTS 담당)*",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://careers.hybecorp.com/ko/o/231174",
-   "cat": "기획·PM/PO",
-   "intern": false,
-   "openDate": "2026-12-09",
-   "new": false,
-   "found": "2026-12-09"
-  },
-  {
-   "회사": "하이브",
-   "플랫폼": "greetinghr",
    "title": "[HYBE]  IT시스템 기획/운영 및 PM",
    "career": "경력 0년~12",
    "emp": "정규직",
@@ -1810,6 +1768,20 @@
   {
    "회사": "하이컨시",
    "플랫폼": "greetinghr",
+   "title": "성인교육 및 신사업 온/오프라인 기획·운영 담당자",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://hiconsy.career.greetinghr.com/ko/o/225887",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-22",
+   "new": true,
+   "found": "2026-12-22"
+  },
+  {
+   "회사": "하이컨시",
+   "플랫폼": "greetinghr",
    "title": "[시대인재] 성인교육 사업 부문별 신입/경력 채용 (교육 콘텐츠 제작 연구원)",
    "career": "경력무관",
    "emp": "-",
@@ -1834,6 +1806,20 @@
    "openDate": "2026-10-02",
    "new": false,
    "found": "2026-10-02"
+  },
+  {
+   "회사": "헥토",
+   "플랫폼": "greetinghr",
+   "title": "[헥토헬스케어] CS실 고객상담사",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://www.hectocareers.co.kr/ko/o/249274",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-22",
+   "new": true,
+   "found": "2026-12-22"
   },
   {
    "회사": "헥토",
@@ -1908,20 +1894,6 @@
   {
    "회사": "쿠팡",
    "플랫폼": "greenhouse",
-   "title": "[쿠팡] 로켓그로스 신규 채널 마케터 (인턴_6개월 계약직)",
-   "career": "주니어(제목 기준)",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8195077",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-09-15",
-   "new": false,
-   "found": "2026-11-27"
-  },
-  {
-   "회사": "쿠팡",
-   "플랫폼": "greenhouse",
    "title": "[쿠팡] 중/소형 셀러 광고 영업 담당자(신입/정규직) (Ads SMB Sales)",
    "career": "주니어(제목 기준)",
    "emp": "-",
@@ -1930,7 +1902,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-11-25",
-   "new": true,
+   "new": false,
    "found": "2026-12-21"
   },
   {
@@ -1946,6 +1918,20 @@
    "openDate": "2026-12-10",
    "new": false,
    "found": "2026-12-11"
+  },
+  {
+   "회사": "쿠팡",
+   "플랫폼": "greenhouse",
+   "title": "[쿠팡] Growth Marketing Junior (계약직)",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8508464",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-22",
+   "new": true,
+   "found": "2026-12-22"
   },
   {
    "회사": "당근",
@@ -2440,7 +2426,7 @@
   {
    "회사": "OpenAI",
    "플랫폼": "global",
-   "title": "Greenfield Startups, Account Director",
+   "title": "Greenfield Startups, Account Director (Korean-speaking)",
    "career": "-",
    "emp": "-",
    "due": "Seoul, South Korea",
@@ -2508,6 +2494,34 @@
    "openDate": "2026-12-16"
   },
   {
+   "회사": "OpenAI",
+   "플랫폼": "global",
+   "title": "Sales Strategy & Operations - Korea",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-22",
+   "openDate": "2026-12-22"
+  },
+  {
+   "회사": "OpenAI",
+   "플랫폼": "global",
+   "title": "Growth Lead, Korea",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-22",
+   "openDate": "2026-12-22"
+  },
+  {
    "회사": "Google",
    "플랫폼": "global",
    "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
@@ -2517,7 +2531,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-21",
    "openDate": ""
   },
@@ -2589,6 +2603,20 @@
    "intern": false,
    "new": false,
    "found": "2026-11-11",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-22",
    "openDate": ""
   },
   {

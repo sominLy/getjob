@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "구글/앤스로픽/노션/OpenAI 서울 오피스 공고 전체(직무·경력 무관).",
   "jobs": [
     {
@@ -268,7 +268,7 @@
     },
     {
       "company": "OpenAI",
-      "title": "Greenfield Startups, Account Director",
+      "title": "Greenfield Startups, Account Director (Korean-speaking)",
       "location": "Seoul, South Korea",
       "department": "Go To Market",
       "url": "https://jobs.ashbyhq.com/openai/da30ac77-307b-4ffb-9e47-d5df9dd191d2",
@@ -305,6 +305,22 @@
       "department": "Global Affairs",
       "url": "https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71",
       "updated": "2026-12-16"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Sales Strategy & Operations - Korea",
+      "location": "Seoul, South Korea",
+      "department": "Go To Market",
+      "url": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728",
+      "updated": "2026-12-22"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Growth Lead, Korea",
+      "location": "Seoul, South Korea",
+      "department": "Go To Market",
+      "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
+      "updated": "2026-12-22"
     },
     {
       "company": "Google",
@@ -352,6 +368,14 @@
       "location": "Seoul, South Korea",
       "department": "",
       "url": "https://www.google.com/about/careers/applications/jobs/results/134693011551331014",
+      "updated": ""
+    },
+    {
+      "company": "Google",
+      "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
       "updated": ""
     },
     {

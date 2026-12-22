@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -3036,21 +3036,6 @@
       "found": "2026-10-22"
     },
     {
-      "id": "jasoseol-106880",
-      "company": "토스뱅크",
-      "title": "Data Engineering Specialist 계약직 채용",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-22",
-      "end": "2026-12-22",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toss.im/career/job-detail?job_id=8039958003",
-      "hist": "",
-      "found": "2026-10-23"
-    },
-    {
       "id": "global-google-141741411513836230",
       "company": "Google",
       "type": "외국계",
@@ -4074,39 +4059,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101442",
       "hist": "작년 12/04~12/28 ‘[신입/경력] 해외선물 영업직(글로벌비즈니스팀/국제영업팀) 채용’ 기준 예상"
-    },
-    {
-      "id": "pred-oci-202612",
-      "company": "OCI",
-      "type": "대기업",
-      "roles": [
-        "HR/인사",
-        "영업",
-        "영업관리"
-      ],
-      "start": "2026-12-06",
-      "end": "2026-12-21",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101474",
-      "hist": "작년 12/07~12/22 ‘2026 상반기 채용연계형 인턴 수시채용’ 기준 예상"
-    },
-    {
-      "id": "pred-한국토지신탁-202612",
-      "company": "한국토지신탁",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "영업",
-        "금융/심사",
-        "마케팅"
-      ],
-      "start": "2026-12-07",
-      "end": "2026-12-21",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101333",
-      "hist": "작년 12/08~12/22 ‘2026년 신입 및 경력직 채용공고’ 기준 예상"
     },
     {
       "id": "pred-한국문학번역원-202612",
@@ -9762,6 +9714,79 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
       "hist": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
       "found": "2026-12-21"
+    },
+    {
+      "id": "linkareer-372986",
+      "company": "히타치하이테크코리아",
+      "title": "2027년 정기채용(신입/경력)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-03",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372986",
+      "hist": "",
+      "found": "2026-12-23"
+    },
+    {
+      "id": "linkareer-372985",
+      "company": "한국석유공업",
+      "title": "KP한석화학 LAB BIZ팀 영업직 채용(신입)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-31",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372985",
+      "hist": "",
+      "found": "2026-12-23"
+    },
+    {
+      "id": "global-openai-ed5d4832-dced-4293-b9aa-",
+      "company": "OpenAI",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "OpenAI 채용페이지",
+      "url": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728",
+      "hist": "Sales Strategy & Operations - Korea · Go To Market",
+      "found": "2026-12-22"
+    },
+    {
+      "id": "global-openai-e168a834-152f-4e02-a028-",
+      "company": "OpenAI",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "OpenAI 채용페이지",
+      "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
+      "hist": "Growth Lead, Korea · Go To Market",
+      "found": "2026-12-22"
+    },
+    {
+      "id": "global-google-103432060948882118",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
+      "hist": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
+      "found": "2026-12-22"
     }
   ]
 }

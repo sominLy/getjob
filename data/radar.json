@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T20:20:32.277Z",
+  "collectedAt": "2026-12-22T18:03:04.408Z",
   "errors": {},
   "jobs": [
     {
@@ -417,27 +417,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614-regional-product-lead-for-ai-performance-solutions-leadgen-mms-psa-korean",
-      "years": 4,
-      "noLimit": false,
-      "evidence": "4 years of experience in product management, marketing, management consulting, or project management in technology.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "AI·LLM"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-12-21",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n4 years of experience in product management, marketing, management consulting, or project management in technology.\nExperience working with Product Management or Engineering teams, executive leadership, and cross-functional stakeholders.\nExperience developing business strategies or managing cross-functional initiatives.\nExperience in partner go-to-market (GTM) or business-to-business product activation.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Head of YouTube Music Partnerships (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -455,6 +434,27 @@
       "fit": false,
       "firstSeen": "2026-12-08",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n15 years of experience in business development, partnerships, or management within the music, digital content, or technology industries.\nExperience in a leadership role, managing teams and working with executives in the music industry.\nExperience with commercial agreements, digital music licensing agreements, agreements and support of multi-territorial licensing entities.\nAbility to communicate fluently in English and Korean to engage with clients in the region.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614-regional-product-lead-for-ai-performance-solutions-leadgen-mms-psa-korean",
+      "years": 4,
+      "noLimit": false,
+      "evidence": "4 years of experience in product management, marketing, management consulting, or project management in technology.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-21",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n4 years of experience in product management, marketing, management consulting, or project management in technology.\nExperience working with Product Management or Engineering teams, executive leadership, and cross-functional stakeholders.\nExperience developing business strategies or managing cross-functional initiatives.\nExperience in partner go-to-market (GTM) or business-to-business product activation.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
     },
     {
       "source": "google",
@@ -627,6 +627,29 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118-ai-sales-specialist-startup-google-cloud-korean-english",
+      "years": 10,
+      "noLimit": false,
+      "evidence": "10 years of experience in a sales role in the enterprise software, cloud space, or AI space.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-22",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience in a sales role in the enterprise software, cloud space, or AI space.\nExperience identifying AI use cases to solve customer issues or selling AI technology to clients.\nAbility to communicate in Korean and English fluently to support client relationship management in this region.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -769,6 +792,28 @@
       "fit": false,
       "firstSeen": "2026-12-18",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n4 years of experience in business development, partnerships, management consulting, or investment banking, in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries.\nExperience working with C-level executives and cross-functionally across all levels of management.\n\nExperience managing agreements or partnerships.\n\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Field Sales Representative, Digital Natives, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/97548780387082950-field-sales-representative-digital-natives-google-cloud-english-korean",
+      "years": 7,
+      "noLimit": false,
+      "evidence": "7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-22",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n7 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
     },
     {
       "source": "google",

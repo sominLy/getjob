@@ -25456,7 +25456,90 @@
    "archiveTotal": 379,
    "preds": 344,
    "compTotal": 519
+  },
+  {
+   "date": "2026-12-23",
+   "added": [
+    {
+     "id": "linkareer-372986",
+     "company": "히타치하이테크코리아",
+     "title": "2027년 정기채용(신입/경력)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-01-03",
+     "url": "https://linkareer.com/activity/372986"
+    },
+    {
+     "id": "linkareer-372985",
+     "company": "한국석유공업",
+     "title": "KP한석화학 LAB BIZ팀 영업직 채용(신입)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2026-12-31",
+     "url": "https://linkareer.com/activity/372985"
+    },
+    {
+     "id": "global-openai-ed5d4832-dced-4293-b9aa-",
+     "company": "OpenAI",
+     "title": "Sales Strategy & Operations - Korea · Go To Market",
+     "roles": [],
+     "end": "",
+     "url": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728"
+    },
+    {
+     "id": "global-openai-e168a834-152f-4e02-a028-",
+     "company": "OpenAI",
+     "title": "Growth Lead, Korea · Go To Market",
+     "roles": [],
+     "end": "",
+     "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782"
+    },
+    {
+     "id": "global-google-103432060948882118",
+     "company": "Google",
+     "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-106880",
+     "company": "토스뱅크",
+     "end": "2026-12-22"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "하이브",
+     "title": "[KOZ Entertainment] 아티스트 마케팅 담당",
+     "url": "https://careers.hybecorp.com/ko/o/249340"
+    },
+    {
+     "company": "OpenAI",
+     "title": "Sales Strategy & Operations - Korea",
+     "url": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728"
+    },
+    {
+     "company": "OpenAI",
+     "title": "Growth Lead, Korea",
+     "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782"
+    },
+    {
+     "company": "넷플릭스",
+     "title": "Creative Producer, Marketing Partnerships Creative - Korea",
+     "url": "https://explore.jobs.netflix.net/careers/job/790320273682"
+    }
+   ],
+   "total": 272,
+   "archiveTotal": 374,
+   "preds": 342,
+   "compTotal": 511
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

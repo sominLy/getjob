@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "rules": "공채 판별·직무별 JD·전략 신호는 scripts/build-gongchae.mjs 참고",
  "groups": [],
  "items": [
@@ -18,7 +18,7 @@
    "jdSource": "공고문 이미지 글자 인식",
    "oneOnly": false,
    "revenue": null,
-   "pastTracks": 38,
+   "pastTracks": 36,
    "tracks": [
     {
      "name": "PSK/PSKH-전장설계-신입",
