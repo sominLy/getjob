@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T18:03:04.408Z",
+  "collectedAt": "2026-12-23T17:58:35.940Z",
   "errors": {},
   "jobs": [
     {
@@ -188,6 +188,24 @@
       "fit": false,
       "firstSeen": "2026-12-04",
       "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n토스쇼핑 MD 전직군 집중 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+    },
+    {
+      "source": "toss",
+      "company": "토스",
+      "title": "로 가기",
+      "location": "서울",
+      "url": "https://toss.im/career/job-detail?job_id=7884093003&sub_position_id=7884093003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C&job_category=product",
+      "years": null,
+      "noLimit": true,
+      "evidence": "모바일 제품에 대한 이해와 농도짙은 경험이 필요해요. 단, 경험의 깊이는 연차와 비례하지 않아 연차에 제한을 두고 있지 않아요.",
+      "roles": [],
+      "reqs": [
+        "SQL·데이터"
+      ],
+      "bucket": "open",
+      "fit": false,
+      "firstSeen": "2026-12-23",
+      "jd": "이런 분과 함께하고 싶어요\n모바일 제품에 대한 이해와 농도짙은 경험이 필요해요. 단, 경험의 깊이는 연차와 비례하지 않아 연차에 제한을 두고 있지 않아요.\n문제 발굴 → 지표 수립 → 가설 검증 → 실험 → 이터레이션의 풀 사이클을 본인이 직접 주도해 본 경험이 필요해요.\nAARRR 퍼널을 전반적으로 분석하고, 제품 생애주기에 따라 개선이 필요한 퍼널 단계의 문제를 정의하여 지표를 개선해본 경험이 필요해요.\n애자일한 프로세스로 비즈니스와 제품에 유의미한 성과를 만들거나, 실패를 통해 러닝한 경험이 필요해요.\n데이터 기반으로 다양하고 복잡한 문제를 해결하는 Analytic Mindset이 필요해요.\nUser Interview, Usability Test, Survey 등을 통해 사용자 피드백을 도출한 경험이 있다면 더 좋아요.\n넓은 시야를 통해 틀에 갇히지 않는 새로운 기회를 발굴하며, 도전정신이 있는 분이면 더 좋아요.\n"
     },
     {
       "source": "toss",
@@ -499,28 +517,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Outcome Customer Engineer, AI, Google Cloud",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/119840138468434630-outcome-customer-engineer-ai-google-cloud",
-      "years": 7,
-      "noLimit": false,
-      "evidence": "7 years of experience with cloud native architecture in a customer-facing or support role.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "AI·LLM",
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-10",
-      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n7 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with technical delivery strategies and interfacing with product or engineering organizations.\nExperience reading or debugging code in a general purpose coding language (e.g., Java, Python, JavaScript).\nExperience in system design or orchestration frameworks (e.g., LangGraph, AutoGen, CrewAI).\nExperience with enterprise integrations (APIs, enterprise content management (ECMs), identity), cloud infrastructure, or AI/ML model deployments.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -540,6 +536,27 @@
       "fit": true,
       "firstSeen": "2026-12-16",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n7 years of experience in quota-carrying enterprise sales.\nExperience building business cases through workshops or product demos to business executives.\n\nExperience developing partnerships with technical stakeholders (e.g., Enterprise Architects, Data Engineers, Data Scientists).\n\nExperience positioning and selling technical solutions in data management, analytics, infrastructure, or AI/ML.\n\nAbility to communicate in Korean and English fluently to manage stakeholder relationships.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526-industry-manager-commerce-large-customer-sales-english-korean",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-23",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.\nExperience in digital advertising, digital marketing, or business development.\nExperience in the retail market industry (e.g., key retail locations, market trends, regulatory environments).\nExperience in sales, media sales, account management, marketing or consulting within a customer-facing environment (on-boarding customers, building and maintaining a sales pipeline).\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",
@@ -715,27 +732,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Software Engineer, Machine Learning, Edge TPU",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/113835512195621574-software-engineer-machine-learning-edge-tpu",
-      "years": 5,
-      "noLimit": false,
-      "evidence": "5 years of experience with software development in one or more programming languages.",
-      "roles": [
-        "엔지니어링"
-      ],
-      "reqs": [
-        "AI·LLM"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-23",
-      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n\n5 years of experience with software development in one or more programming languages.\n3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.\n\n3 years of experience with one or more of the following: speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.\n\n3 years of experience with end-to-end machine learning (e.g., model deployment, model evaluation, data processing, debugging).\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Account Manager, Tech and Automotive, Large Customer Sales",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -818,6 +814,28 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "Field Sales Representative, Digital Natives/Startup, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/91435495736648390-field-sales-representative-digital-nativesstartup-google-cloud-english-korean",
+      "years": 4,
+      "noLimit": false,
+      "evidence": "4 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-23",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n4 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Venture Capital Business Development Manager, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -856,6 +874,28 @@
       "fit": false,
       "firstSeen": "2026-11-03",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Account Strategist, Google Customer Solutions (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Early",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/82780689958609606-account-strategist-google-customer-solutions-english-korean",
+      "years": 2,
+      "noLimit": false,
+      "evidence": "2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.",
+      "roles": [
+        "솔루션·컨설팅",
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "junior",
+      "fit": false,
+      "firstSeen": "2026-12-23",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n2 years of experience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently in order to interact in this customer-facing role.\n"
     },
     {
       "source": "notion",

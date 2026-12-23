@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -9501,57 +9501,6 @@
       "found": "2026-12-18"
     },
     {
-      "id": "linkareer-372041",
-      "company": "아이티센클로잇",
-      "title": "[신입] PDM (Partner Development Manager)",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-23",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/372041",
-      "hist": "",
-      "found": "2026-12-18"
-    },
-    {
-      "id": "linkareer-372036",
-      "company": "아이티센클로잇",
-      "title": "[신입] 엔터프라이즈분야 영업",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-23",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/372036",
-      "hist": "",
-      "found": "2026-12-18"
-    },
-    {
-      "id": "linkareer-372033",
-      "company": "아이티센클로잇",
-      "title": "[신입] IT스포츠분야 영업",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-23",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/372033",
-      "hist": "",
-      "found": "2026-12-18"
-    },
-    {
       "id": "linkareer-372028",
       "company": "JW홀딩스",
       "title": "12월 정규직 수시채용",
@@ -9787,6 +9736,70 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
       "hist": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
       "found": "2026-12-22"
+    },
+    {
+      "id": "linkareer-373317",
+      "company": "인팩",
+      "title": "2026년 12월 인팩 그룹 수시채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-03",
+      "endTime": "23:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/373317",
+      "hist": "",
+      "found": "2026-12-24"
+    },
+    {
+      "id": "linkareer-373289",
+      "company": "롯데쇼핑",
+      "title": "2026년 12월 롯데슈퍼 영업관리 JA Grade 신입사원 I'M전형 채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-06",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/373289",
+      "hist": "",
+      "found": "2026-12-24"
+    },
+    {
+      "id": "linkareer-373277",
+      "company": "과학기술인공제회",
+      "title": "2027년 신입직원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2027-01-07",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/373277",
+      "hist": "",
+      "found": "2026-12-24"
+    },
+    {
+      "id": "global-google-126398316232483526",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
+      "hist": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
+      "found": "2026-12-23"
     }
   ]
 }

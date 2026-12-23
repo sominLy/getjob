@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "jobs": [
+    {
+      "id": "linkareer-372041",
+      "company": "아이티센클로잇",
+      "title": "[신입] PDM (Partner Development Manager)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-23",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372041",
+      "hist": "",
+      "found": "2026-12-18"
+    },
+    {
+      "id": "linkareer-372036",
+      "company": "아이티센클로잇",
+      "title": "[신입] 엔터프라이즈분야 영업",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-23",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372036",
+      "hist": "",
+      "found": "2026-12-18"
+    },
+    {
+      "id": "linkareer-372033",
+      "company": "아이티센클로잇",
+      "title": "[신입] IT스포츠분야 영업",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-23",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/372033",
+      "hist": "",
+      "found": "2026-12-18"
+    },
     {
       "id": "jasoseol-106880",
       "company": "토스뱅크",
@@ -6511,39 +6562,6 @@
       "url": "https://KyungshinHR.recruiter.co.kr/career/jobs/132659",
       "hist": "",
       "found": "2026-11-02"
-    },
-    {
-      "id": "linkareer-355756",
-      "company": "핀슬러코리아",
-      "type": "",
-      "roles": [
-        "콘텐츠"
-      ],
-      "start": "",
-      "end": "2026-11-07",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/355756",
-      "hist": "",
-      "found": "2026-10-09"
-    },
-    {
-      "id": "jasoseol-106909",
-      "company": "피에스케이",
-      "title": "인사직무 수시채용(경력/신입)",
-      "type": "중견기업",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-07",
-      "endTime": "23:50",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://psk.recruiter.co.kr/career/jobs/132403",
-      "hist": "",
-      "found": "2026-10-27"
     }
   ]
 }

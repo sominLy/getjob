@@ -25539,7 +25539,134 @@
    "archiveTotal": 374,
    "preds": 342,
    "compTotal": 511
+  },
+  {
+   "date": "2026-12-24",
+   "added": [
+    {
+     "id": "linkareer-373317",
+     "company": "인팩",
+     "title": "2026년 12월 인팩 그룹 수시채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-01-03",
+     "url": "https://linkareer.com/activity/373317"
+    },
+    {
+     "id": "linkareer-373289",
+     "company": "롯데쇼핑",
+     "title": "2026년 12월 롯데슈퍼 영업관리 JA Grade 신입사원 I'M전형 채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-01-06",
+     "url": "https://linkareer.com/activity/373289"
+    },
+    {
+     "id": "linkareer-373277",
+     "company": "과학기술인공제회",
+     "title": "2027년 신입직원 채용",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "2027-01-07",
+     "url": "https://linkareer.com/activity/373277"
+    },
+    {
+     "id": "global-google-126398316232483526",
+     "company": "Google",
+     "title": "Industry Manager, Commerce, Large Customer Sales (English, K",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-372041",
+     "company": "아이티센클로잇",
+     "end": "2026-12-23"
+    },
+    {
+     "id": "linkareer-372036",
+     "company": "아이티센클로잇",
+     "end": "2026-12-23"
+    },
+    {
+     "id": "linkareer-372033",
+     "company": "아이티센클로잇",
+     "end": "2026-12-23"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "글로벌 패션 MD",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249542"
+    },
+    {
+     "company": "무신사",
+     "title": "Beauty MD (글로벌 스토어)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249516"
+    },
+    {
+     "company": "무신사",
+     "title": "Beauty MD (무신사 뷰티)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249515"
+    },
+    {
+     "company": "무신사",
+     "title": "Buying MD (무신사 뷰티)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249517"
+    },
+    {
+     "company": "컬리",
+     "title": "멤버십 CRM·그로스 마케터",
+     "url": "https://kurly.career.greetinghr.com/ko/o/249490"
+    },
+    {
+     "company": "뤼튼",
+     "title": "Growth Marketer 인턴",
+     "url": "https://wrtn.career.greetinghr.com/ko/o/249460"
+    },
+    {
+     "company": "뤼튼",
+     "title": "Brand Marketer 인턴",
+     "url": "https://wrtn.career.greetinghr.com/ko/o/249430"
+    },
+    {
+     "company": "강남언니",
+     "title": "[신사업] 영어권 마케터 (계약직)",
+     "url": "https://career.gangnamunni.com/ko/o/249530"
+    },
+    {
+     "company": "하이브",
+     "title": "[DRIMAGE] 게임운영실 게임운영 서비스 (아티스트IP)",
+     "url": "https://careers.hybecorp.com/ko/o/249536"
+    },
+    {
+     "company": "하이브",
+     "title": "[Weverse Company] 재무기획",
+     "url": "https://careers.hybecorp.com/ko/o/249429"
+    },
+    {
+     "company": "카카오모빌리티",
+     "title": "[Assistant] 미들마일사업파트 업무 보조",
+     "url": "https://kakaomobility.career.greetinghr.com/ko/o/249538"
+    },
+    {
+     "company": "카카오페이",
+     "title": "프로덕트 매니저 - AI 플랫폼",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/249527"
+    }
+   ],
+   "total": 273,
+   "archiveTotal": 375,
+   "preds": 342,
+   "compTotal": 517
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

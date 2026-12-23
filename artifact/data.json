@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-22T18:00:59.053377+00:00",
+ "collectedAt": "2026-12-23T17:56:31.237257+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -564,6 +564,20 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
+   "title": "[신사업] 영어권 마케터 (계약직)",
+   "career": "경력 1년~",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.gangnamunni.com/ko/o/249530",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-23",
+   "new": true,
+   "found": "2026-12-23"
+  },
+  {
+   "회사": "강남언니",
+   "플랫폼": "greetinghr",
    "title": "[신사업] 중화권 마케터 (계약직)",
    "career": "경력 1년~",
    "emp": "계약직",
@@ -826,6 +840,20 @@
    "openDate": "2026-12-18",
    "new": false,
    "found": "2026-12-18"
+  },
+  {
+   "회사": "뤼튼",
+   "플랫폼": "greetinghr",
+   "title": "Brand Marketer 인턴",
+   "career": "경력무관",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://career.wrtn.io/ko/o/249430",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-23",
+   "new": true,
+   "found": "2026-12-23"
   },
   {
    "회사": "마이리얼트립",
@@ -1474,20 +1502,6 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 대출 서비스 운영 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247585",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-12-07",
-   "new": false,
-   "found": "2026-12-07"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
    "title": "[계약직] 마케터 - 온라인 결제 마케팅 및 채널 운영",
    "career": "신입",
    "emp": "계약직",
@@ -1568,20 +1582,6 @@
    "openDate": "2026-11-25",
    "new": false,
    "found": "2026-11-25"
-  },
-  {
-   "회사": "팀스파르타",
-   "플랫폼": "greetinghr",
-   "title": "Sales Operation Manager 채용연계형 인턴",
-   "career": "경력 0년~1",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.spartaclub.kr/ko/o/234526",
-   "cat": "세일즈·CX·제휴",
-   "intern": true,
-   "openDate": "2026-08-27",
-   "new": false,
-   "found": "2026-10-03"
   },
   {
    "회사": "팀스파르타",
@@ -1776,7 +1776,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-22",
-   "new": true,
+   "new": false,
    "found": "2026-12-22"
   },
   {
@@ -1818,7 +1818,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-22",
-   "new": true,
+   "new": false,
    "found": "2026-12-22"
   },
   {
@@ -1930,22 +1930,22 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-22",
-   "new": true,
+   "new": false,
    "found": "2026-12-22"
   },
   {
-   "회사": "당근",
+   "회사": "쿠팡",
    "플랫폼": "greenhouse",
-   "title": "Operations Manager (인턴) - 커머스",
+   "title": "[쿠팡이츠서비스] 배달 운영 전략 기획 Junior",
    "career": "주니어(제목 기준)",
    "emp": "-",
-   "due": "SEOUL",
-   "link": "https://about.daangn.com?gh_jid=7579295003",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-01-06",
-   "new": false,
-   "found": "2026-12-09"
+   "due": "Seoul, South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8505835",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-22",
+   "new": true,
+   "found": "2026-12-23"
   },
   {
    "회사": "당근",
@@ -2503,7 +2503,7 @@
    "link": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-22",
    "openDate": "2026-12-22"
   },
@@ -2517,7 +2517,7 @@
    "link": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-22",
    "openDate": "2026-12-22"
   },
@@ -2552,20 +2552,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Outcome Customer Engineer, AI, Google Cloud",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/119840138468434630",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-10",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
    "career": "-",
    "emp": "-",
@@ -2575,6 +2561,20 @@
    "intern": false,
    "new": false,
    "found": "2026-12-16",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-23",
    "openDate": ""
   },
   {
@@ -2615,7 +2615,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-22",
    "openDate": ""
   },
@@ -2659,20 +2659,6 @@
    "intern": false,
    "new": false,
    "found": "2026-11-24",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Software Engineer, Machine Learning, Edge TPU",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/113835512195621574",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-11-23",
    "openDate": ""
   },
   {
