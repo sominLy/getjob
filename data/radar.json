@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T17:58:35.940Z",
+  "collectedAt": "2026-12-24T17:51:28.354Z",
   "errors": {},
   "jobs": [
     {
@@ -517,6 +517,27 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "Software Engineer, Machine Learning, Edge TPU",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/119160643503694534-software-engineer-machine-learning-edge-tpu",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5 years of experience with software development in one or more programming languages.",
+      "roles": [
+        "엔지니어링"
+      ],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-24",
+      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n\n5 years of experience with software development in one or more programming languages.\n3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.\n\n3 years of experience with one or more of the following: speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.\n\n3 years of experience with end-to-end machine learning (e.g., model deployment, model evaluation, data processing, debugging).\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -690,6 +711,27 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502-ai-outcome-customer-engineering-manager-google-cloud-korean",
+      "years": 10,
+      "noLimit": false,
+      "evidence": "10 years of experience troubleshooting technical issues for internal/external partners or customers.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-24",
+      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n10 years of experience troubleshooting technical issues for internal/external partners or customers.\n3 years of people management experience.\nExperience in either system design or reading code (e.g., Java, C++, Python).\nExperience in the cloud with a hyperscaler in a customer or field engineering role.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "AI Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -788,6 +830,25 @@
       "fit": false,
       "firstSeen": "2026-12-18",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n4 years of experience in business development, partnerships, management consulting, or investment banking, in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries.\nExperience working with C-level executives and cross-functionally across all levels of management.\n\nExperience managing agreements or partnerships.\n\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "AI Technical Manager, Startups, Google Cloud (Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/91981815576699590-ai-technical-manager-startups-google-cloud-korean",
+      "years": 8,
+      "noLimit": false,
+      "evidence": "8 years of experience in cloud computing or a technical customer-facing role.",
+      "roles": [],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-24",
+      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\n8 years of experience in cloud computing or a technical customer-facing role.\n3 years of experience managing a software engineering, FDE, or similar technical customer-facing team in a cloud computing environment.\nExperience developing AI/GenAI solutions utilizing AI tools, or designing multi-agent workflows or RAG systems.\nExperience with the Asia Pacific cloud market.\nAbility to communicate in Korean fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",

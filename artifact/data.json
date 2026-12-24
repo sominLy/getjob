@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-23T17:56:31.237257+00:00",
+ "collectedAt": "2026-12-24T17:49:33.182522+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -410,34 +410,6 @@
   {
    "회사": "pfct",
    "플랫폼": "greetinghr",
-   "title": "[계약직] Lending Operations(경력 대출영업 상담사)",
-   "career": "경력 1년~3",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://pfct.career.greetinghr.com/ko/o/234605",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-08-26",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "pfct",
-   "플랫폼": "greetinghr",
-   "title": "[계약직] Lending Operations(신입 대출영업 상담사)",
-   "career": "신입",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://pfct.career.greetinghr.com/ko/o/230228",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-07-28",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "pfct",
-   "플랫폼": "greetinghr",
    "title": "PR Manager(언론홍보 매니저)",
    "career": "경력 1년~5",
    "emp": "정규직",
@@ -492,6 +464,20 @@
    "found": "2026-10-03"
   },
   {
+   "회사": "pfct",
+   "플랫폼": "greetinghr",
+   "title": "[계약직] 영업지원 및 운영 담당자",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://pfct.career.greetinghr.com/ko/o/249599",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-24",
+   "new": true,
+   "found": "2026-12-24"
+  },
+  {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
    "title": "HR 운영 인턴 (체험형)",
@@ -536,34 +522,6 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
-   "title": "[강남언니] 태국 콘텐츠 마케터 (계약직)",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.gangnamunni.com/ko/o/246557",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-11-27",
-   "new": false,
-   "found": "2026-11-30"
-  },
-  {
-   "회사": "강남언니",
-   "플랫폼": "greetinghr",
-   "title": "[강남언니] 태국 콘텐츠 마케터 인턴 (체험형)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.gangnamunni.com/ko/o/240491",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-10-15",
-   "new": false,
-   "found": "2026-10-15"
-  },
-  {
-   "회사": "강남언니",
-   "플랫폼": "greetinghr",
    "title": "[신사업] 영어권 마케터 (계약직)",
    "career": "경력 1년~",
    "emp": "계약직",
@@ -572,7 +530,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-23",
-   "new": true,
+   "new": false,
    "found": "2026-12-23"
   },
   {
@@ -852,7 +810,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-23",
-   "new": true,
+   "new": false,
    "found": "2026-12-23"
   },
   {
@@ -928,10 +886,10 @@
   {
    "회사": "메가스터디교육",
    "플랫폼": "greetinghr",
-   "title": "[MEXX] MEXX학원 고객지원 채용",
-   "career": "경력무관",
+   "title": "[MEXX] MEXX학원 회계/고객지원 채용",
+   "career": "-",
    "emp": "-",
-   "due": "2026-12-27",
+   "due": "2027-01-03",
    "link": "https://megastudyedu.career.greetinghr.com/ko/o/212705",
    "cat": "세일즈·CX·제휴",
    "intern": false,
@@ -1292,16 +1250,16 @@
   {
    "회사": "에코마케팅",
    "플랫폼": "greetinghr",
-   "title": "마케팅 영상 크리에이터 채용",
+   "title": "웹툰 광고 영상 크리에이터 인턴/신입 채용",
    "career": "경력무관",
    "emp": "-",
    "due": "상시",
-   "link": "https://career.echomarketing.co.kr/ko/o/247493",
+   "link": "https://career.echomarketing.co.kr/ko/o/249584",
    "cat": "마케팅·브랜딩",
    "intern": false,
-   "openDate": "2026-12-04",
-   "new": false,
-   "found": "2026-12-04"
+   "openDate": "2026-12-24",
+   "new": true,
+   "found": "2026-12-24"
   },
   {
    "회사": "에코마케팅",
@@ -1582,34 +1540,6 @@
    "openDate": "2026-11-25",
    "new": false,
    "found": "2026-11-25"
-  },
-  {
-   "회사": "팀스파르타",
-   "플랫폼": "greetinghr",
-   "title": "콘텐츠 마케터 (Content Marketer)",
-   "career": "경력 1년~3",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://career.spartaclub.kr/ko/o/246246",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-11-25",
-   "new": false,
-   "found": "2026-11-25"
-  },
-  {
-   "회사": "팀스파르타",
-   "플랫폼": "greetinghr",
-   "title": "콘텐츠 마케터 채용연계형 인턴 (Content Marketer)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.spartaclub.kr/ko/o/246319",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-11-26",
-   "new": false,
-   "found": "2026-11-26"
   },
   {
    "회사": "팀스파르타",
@@ -1944,7 +1874,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-22",
-   "new": true,
+   "new": false,
    "found": "2026-12-23"
   },
   {
@@ -2552,6 +2482,20 @@
   {
    "회사": "Google",
    "플랫폼": "global",
+   "title": "Software Engineer, Machine Learning, Edge TPU",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/119160643503694534",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-24",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
    "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
    "career": "-",
    "emp": "-",
@@ -2573,7 +2517,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-23",
    "openDate": ""
   },
@@ -2631,6 +2575,20 @@
    "intern": false,
    "new": false,
    "found": "2026-12-14",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-24",
    "openDate": ""
   },
   {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -9800,6 +9800,32 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
       "hist": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
       "found": "2026-12-23"
+    },
+    {
+      "id": "global-google-119160643503694534",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/119160643503694534",
+      "hist": "Software Engineer, Machine Learning, Edge TPU",
+      "found": "2026-12-24"
+    },
+    {
+      "id": "global-google-128457564072354502",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502",
+      "hist": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
+      "found": "2026-12-24"
     }
   ]
 }

@@ -25666,7 +25666,56 @@
    "archiveTotal": 375,
    "preds": 342,
    "compTotal": 517
+  },
+  {
+   "date": "2026-12-25",
+   "added": [
+    {
+     "id": "global-google-119160643503694534",
+     "company": "Google",
+     "title": "Software Engineer, Machine Learning, Edge TPU",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/119160643503694534"
+    },
+    {
+     "id": "global-google-128457564072354502",
+     "company": "Google",
+     "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korea",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502"
+    }
+   ],
+   "archived": [],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "아이디어스",
+     "title": "[텐바이텐] PB 생산관리 MD",
+     "url": "https://idus.career.greetinghr.com/ko/o/249678"
+    },
+    {
+     "company": "아이디어스",
+     "title": "[텀블벅] PO(Product Owner)",
+     "url": "https://idus.career.greetinghr.com/ko/o/249672"
+    },
+    {
+     "company": "피에프씨테크놀로지스",
+     "title": "[계약직] 영업지원 및 운영 담당자",
+     "url": "https://pfct.career.greetinghr.com/ko/o/249599"
+    },
+    {
+     "company": "당근",
+     "title": "Trust & Safety Manager (인턴) - 로컬 잡스",
+     "url": "https://about.daangn.com?gh_jid=6279926003"
+    }
+   ],
+   "total": 275,
+   "archiveTotal": 353,
+   "preds": 342,
+   "compTotal": 517
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
