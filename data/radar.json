@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24T17:51:28.354Z",
+  "collectedAt": "2026-12-25T17:52:27.303Z",
   "errors": {},
   "jobs": [
     {
@@ -665,29 +665,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118-ai-sales-specialist-startup-google-cloud-korean-english",
-      "years": 10,
-      "noLimit": false,
-      "evidence": "10 years of experience in a sales role in the enterprise software, cloud space, or AI space.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어",
-        "AI·LLM",
-        "B2B"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-12-22",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience in a sales role in the enterprise software, cloud space, or AI space.\nExperience identifying AI use cases to solve customer issues or selling AI technology to clients.\nAbility to communicate in Korean and English fluently to support client relationship management in this region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -707,27 +684,6 @@
       "fit": true,
       "firstSeen": "2026-12-14",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience in quota-carrying enterprise sales.\nExperience building business cases through workshops or product demos to business executives.\n\nExperience developing partnerships with technical stakeholders (e.g., Enterprise Architects, Data Engineers, Data Scientists).\n\nExperience positioning and selling technical solutions in data management, analytics, infrastructure, or AI/ML.\n\nAbility to communicate in Korean and English fluently to manage stakeholder relationships.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502-ai-outcome-customer-engineering-manager-google-cloud-korean",
-      "years": 10,
-      "noLimit": false,
-      "evidence": "10 years of experience troubleshooting technical issues for internal/external partners or customers.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "AI·LLM"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-12-24",
-      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n10 years of experience troubleshooting technical issues for internal/external partners or customers.\n3 years of people management experience.\nExperience in either system design or reading code (e.g., Java, C++, Python).\nExperience in the cloud with a hyperscaler in a customer or field engineering role.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
     },
     {
       "source": "google",
@@ -755,21 +711,23 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Strategic Agency Manager (Korean, English)",
+      "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
       "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/131541703851942598-strategic-agency-manager-korean-english",
-      "years": 4,
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502-ai-outcome-customer-engineering-manager-google-cloud-korean",
+      "years": 10,
       "noLimit": false,
-      "evidence": "4 years of experience working in business development, marketing, or consultative sales.",
-      "roles": [],
+      "evidence": "10 years of experience troubleshooting technical issues for internal/external partners or customers.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
       "reqs": [
-        "영어"
+        "AI·LLM"
       ],
       "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-11-24",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n4 years of experience working in business development, marketing, or consultative sales.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
+      "fit": true,
+      "firstSeen": "2026-12-24",
+      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n10 years of experience troubleshooting technical issues for internal/external partners or customers.\n3 years of people management experience.\nExperience in either system design or reading code (e.g., Java, C++, Python).\nExperience in the cloud with a hyperscaler in a customer or field engineering role.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
     },
     {
       "source": "google",

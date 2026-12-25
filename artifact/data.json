@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-24T17:49:33.182522+00:00",
+ "collectedAt": "2026-12-25T17:50:31.917381+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -474,7 +474,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-24",
-   "new": true,
+   "new": false,
    "found": "2026-12-24"
   },
   {
@@ -1258,7 +1258,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-24",
-   "new": true,
+   "new": false,
    "found": "2026-12-24"
   },
   {
@@ -2489,7 +2489,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/119160643503694534",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-24",
    "openDate": ""
   },
@@ -2552,20 +2552,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "AI Sales Specialist, Startup, Google Cloud (Korean, English)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/103432060948882118",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-12-22",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
    "career": "-",
    "emp": "-",
@@ -2575,20 +2561,6 @@
    "intern": false,
    "new": false,
    "found": "2026-12-14",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": true,
-   "found": "2026-12-24",
    "openDate": ""
   },
   {
@@ -2608,15 +2580,15 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Strategic Agency Manager (Korean, English)",
+   "title": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
    "career": "-",
    "emp": "-",
    "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/131541703851942598",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
    "new": false,
-   "found": "2026-11-24",
+   "found": "2026-12-24",
    "openDate": ""
   },
   {

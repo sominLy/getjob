@@ -3049,21 +3049,6 @@
       "found": "2026-10-23"
     },
     {
-      "id": "jasoseol-106892",
-      "company": "NHN Enterprise",
-      "title": "클라우드 서비스 QA",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-25",
-      "end": "2026-12-25",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4451614824211250025?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Enterprise_Tech",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
       "id": "jasoseol-106888",
       "company": "헤렌",
       "title": "로컬 세일즈, Account Executive (신입) 채용",
@@ -4093,22 +4078,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101559",
       "hist": "작년 12/15~12/28 ‘2026년 신입사원 공개채용’ 기준 예상"
-    },
-    {
-      "id": "pred-서울도시가스-202612",
-      "company": "서울도시가스",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "영업관리",
-        "영업"
-      ],
-      "start": "2026-12-15",
-      "end": "2026-12-24",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101567",
-      "hist": "작년 12/16~12/25 ‘2026년 서울도시가스 신입사원 채용(전문학사)’ 기준 예상"
     },
     {
       "id": "pred-국방과학연구소부설국방신속획득기술연구원-202612",
@@ -9229,23 +9198,6 @@
       "confirmed": true,
       "source": "링커리어",
       "url": "https://linkareer.com/activity/370847",
-      "hist": "",
-      "found": "2026-12-12"
-    },
-    {
-      "id": "wanted-402997",
-      "company": "넥스트그라운드",
-      "title": "[인턴] 앱/웹 서비스 기획 (PM)",
-      "type": "",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "",
-      "end": "2026-12-25",
-      "endTime": "09:00",
-      "confirmed": true,
-      "source": "원티드",
-      "url": "https://www.wanted.co.kr/wd/402997",
       "hist": "",
       "found": "2026-12-12"
     },

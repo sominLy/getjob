@@ -25715,7 +25715,29 @@
    "archiveTotal": 353,
    "preds": 342,
    "compTotal": 517
+  },
+  {
+   "date": "2026-12-26",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106892",
+     "company": "NHN Enterprise",
+     "end": "2026-12-25"
+    },
+    {
+     "id": "wanted-402997",
+     "company": "넥스트그라운드",
+     "end": "2026-12-25"
+    }
+   ],
+   "removed": [],
+   "compNew": [],
+   "total": 273,
+   "archiveTotal": 341,
+   "preds": 341,
+   "compTotal": 514
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
