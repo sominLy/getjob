@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T17:52:27.303Z",
+  "collectedAt": "2026-12-26T16:56:14.743Z",
   "errors": {},
   "jobs": [
     {
@@ -561,27 +561,6 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526-industry-manager-commerce-large-customer-sales-english-korean",
-      "years": 5,
-      "noLimit": false,
-      "evidence": "5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.",
-      "roles": [
-        "세일즈·파트너십"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "senior",
-      "fit": false,
-      "firstSeen": "2026-12-23",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.\nExperience in digital advertising, digital marketing, or business development.\nExperience in the retail market industry (e.g., key retail locations, market trends, regulatory environments).\nExperience in sales, media sales, account management, marketing or consulting within a customer-facing environment (on-boarding customers, building and maintaining a sales pipeline).\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
       "title": "Associate Account Strategist, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Early",
@@ -599,6 +578,27 @@
       "fit": false,
       "firstSeen": "2026-11-18",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\nExperience in digital advertising, consultative sales, digital media sales, business development, online media environment, or digital marketing role.\nAbility to communicate in English and Korean fluently in order to interact in this customer-facing role.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526-industry-manager-commerce-large-customer-sales-english-korean",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-23",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.\nExperience in digital advertising, digital marketing, or business development.\nExperience in the retail market industry (e.g., key retail locations, market trends, regulatory environments).\nExperience in sales, media sales, account management, marketing or consulting within a customer-facing environment (on-boarding customers, building and maintaining a sales pipeline).\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",

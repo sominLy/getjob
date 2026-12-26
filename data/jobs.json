@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -3049,23 +3049,6 @@
       "found": "2026-10-23"
     },
     {
-      "id": "jasoseol-106888",
-      "company": "헤렌",
-      "title": "로컬 세일즈, Account Executive (신입) 채용",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-12-26",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://blog.herrencorp.com/f8b47c47-22f6-4876-8a50-e0974146de92",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
       "id": "jasoseol-106911",
       "company": "피에스케이",
       "title": "2026년 전문연구요원 채용",
@@ -3081,21 +3064,6 @@
       "found": "2026-10-27"
     },
     {
-      "id": "jasoseol-106918",
-      "company": "NHN Cloud",
-      "title": "위협대응플랫폼 개발(SOC)",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-26",
-      "end": "2026-12-26",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4452465267799940124?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "found": "2026-10-27"
-    },
-    {
       "id": "global-google-137587576843182790",
       "company": "Google",
       "type": "외국계",
@@ -3107,38 +3075,6 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/137587576843182790",
       "hist": "Strategy and Operations Lead, Greater China and Korea GTM (English, Korean)",
       "found": "2026-10-27"
-    },
-    {
-      "id": "jasoseol-106940",
-      "company": "NHN waplat",
-      "title": "와플랫 서비스 백엔드 개발",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-28",
-      "end": "2026-12-26",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4453065977503631726?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20waplat_Tech",
-      "hist": "",
-      "found": "2026-10-28"
-    },
-    {
-      "id": "jasoseol-106941",
-      "company": "채널코퍼레이션",
-      "title": "[채널톡] Sales Operation Specialist",
-      "type": "",
-      "roles": [
-        "영업관리"
-      ],
-      "start": "2026-10-28",
-      "end": "2026-12-26",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://channel.io/kr/careers/3221a145-7b2d-4acb-b11e-8bf62490275a",
-      "hist": "",
-      "found": "2026-10-28"
     },
     {
       "id": "global-google-125177182942044870",
@@ -9778,6 +9714,57 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/128457564072354502",
       "hist": "AI Outcome Customer Engineering Manager, Google Cloud (Korean)",
       "found": "2026-12-24"
+    },
+    {
+      "id": "wanted-405042",
+      "company": "리소리우스",
+      "title": "Product Owner (PO)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "",
+      "endTime": "",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/405042",
+      "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
+      "found": "2026-12-27"
+    },
+    {
+      "id": "wanted-404915",
+      "company": "스펙터",
+      "title": "[인턴] Product Manager",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "",
+      "endTime": "",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/404915",
+      "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
+      "found": "2026-12-27"
+    },
+    {
+      "id": "wanted-404811",
+      "company": "에이블런",
+      "title": "사업전략기획",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "",
+      "endTime": "",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/404811",
+      "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
+      "found": "2026-12-27"
     }
   ]
 }

@@ -25737,7 +25737,81 @@
    "archiveTotal": 341,
    "preds": 341,
    "compTotal": 514
+  },
+  {
+   "date": "2026-12-27",
+   "added": [
+    {
+     "id": "wanted-405042",
+     "company": "리소리우스",
+     "title": "Product Owner (PO)",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "",
+     "url": "https://www.wanted.co.kr/wd/405042"
+    },
+    {
+     "id": "wanted-404915",
+     "company": "스펙터",
+     "title": "[인턴] Product Manager",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "",
+     "url": "https://www.wanted.co.kr/wd/404915"
+    },
+    {
+     "id": "wanted-404811",
+     "company": "에이블런",
+     "title": "사업전략기획",
+     "roles": [
+      "기획/전략"
+     ],
+     "end": "",
+     "url": "https://www.wanted.co.kr/wd/404811"
+    }
+   ],
+   "archived": [
+    {
+     "id": "jasoseol-106888",
+     "company": "헤렌",
+     "end": "2026-12-26"
+    },
+    {
+     "id": "jasoseol-106918",
+     "company": "NHN Cloud",
+     "end": "2026-12-26"
+    },
+    {
+     "id": "jasoseol-106940",
+     "company": "NHN waplat",
+     "end": "2026-12-26"
+    },
+    {
+     "id": "jasoseol-106941",
+     "company": "채널코퍼레이션",
+     "end": "2026-12-26"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "MD (글로벌패션, 29CM)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249539"
+    },
+    {
+     "company": "무신사",
+     "title": "위탁 MD (글로벌패션)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249543"
+    }
+   ],
+   "total": 272,
+   "archiveTotal": 338,
+   "preds": 341,
+   "compTotal": 516
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

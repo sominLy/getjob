@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-25T17:50:31.917381+00:00",
+ "collectedAt": "2026-12-26T16:54:19.627599+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -2510,20 +2510,6 @@
   {
    "회사": "Google",
    "플랫폼": "global",
-   "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-12-23",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
    "title": "Associate Account Strategist, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2533,6 +2519,20 @@
    "intern": false,
    "new": false,
    "found": "2026-11-18",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Industry Manager, Commerce, Large Customer Sales (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/126398316232483526",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": false,
+   "found": "2026-12-23",
    "openDate": ""
   },
   {
