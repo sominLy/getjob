@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
   {
    "src": "board",
@@ -532,37 +532,6 @@
     "콘텐츠 기획·제작": 2,
     "AI·LLM": 3,
     "노코드·개발 이해": 1
-   }
-  },
-  {
-   "src": "board",
-   "id": "jasoseol-106962",
-   "company": "NHN",
-   "type": "대기업",
-   "title": "B2B 마케터",
-   "url": "https://careers.nhn.com/recruits/4453916160593043929?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Corporate",
-   "end": "2026-12-27",
-   "posted": "2026-10-28",
-   "found": "2026-10-29",
-   "years": 0,
-   "w": {
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 2,
-    "설문·조사 설계": 1,
-    "마케팅 기획": 3,
-    "그로스·CRM": 1,
-    "콘텐츠 기획·제작": 3,
-    "프로세스 개선": 1,
-    "문서화·가이드": 2,
-    "위기·이슈 대응": 1,
-    "물류·SCM": 1,
-    "B2B": 3,
-    "AI·LLM": 2,
-    "여행·모빌리티": 1,
-    "글로벌·해외": 1,
-    "주도성": 1
    }
   },
   {
@@ -1573,7 +1542,6 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
@@ -1583,42 +1551,21 @@
    "src": "radar",
    "company": "토스",
    "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=8223198003",
+   "url": "https://toss.im/career/job-detail?job_id=6355421003&sub_position_id=6355421003&company=%ED%86%A0%EC%8A%A4&job_category=product",
    "end": "",
-   "found": "2026-12-06",
+   "found": "2026-12-27",
    "years": null,
    "w": {
-    "프로덕트·PO": 1,
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 1,
-    "인사이트 도출": 1,
-    "행사·이벤트": 1,
+    "문제 정의": 1,
+    "이해관계자 조율": 2,
+    "데이터 분석": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
-    "영업·세일즈": 1,
-    "AI·LLM": 1,
-    "금융·핀테크": 3
-   }
-  },
-  {
-   "src": "radar",
-   "company": "토스",
-   "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=6355421003&job_category=product",
-   "end": "",
-   "found": "2026-12-04",
-   "years": null,
-   "w": {
-    "프로덕트·PO": 1,
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 1,
-    "인사이트 도출": 1,
-    "행사·이벤트": 1,
-    "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
-    "영업·세일즈": 1,
-    "AI·LLM": 1,
-    "금융·핀테크": 3
+    "이커머스": 2,
+    "B2B": 1,
+    "B2C": 1,
+    "플랫폼": 3,
+    "금융·핀테크": 3,
+    "주도성": 1
    }
   },
   {
@@ -1643,40 +1590,6 @@
    "src": "radar",
    "company": "토스",
    "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=7611090003&sub_position_id=7611090003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=product",
-   "end": "",
-   "found": "2026-12-04",
-   "years": 3,
-   "w": {
-    "사업개발·제휴": 1,
-    "프로젝트 관리": 1,
-    "이해관계자 조율": 1,
-    "AI·LLM": 3
-   }
-  },
-  {
-   "src": "radar",
-   "company": "토스",
-   "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=7972062003&sub_position_id=7972062003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=product",
-   "end": "",
-   "found": "2026-12-04",
-   "years": null,
-   "w": {
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 2,
-    "지표·KPI": 1,
-    "퍼포먼스 마케팅": 1,
-    "서비스 운영": 1,
-    "프로세스 개선": 2,
-    "플랫폼": 1,
-    "모바일 앱": 1
-   }
-  },
-  {
-   "src": "radar",
-   "company": "토스",
-   "title": "로 가기",
    "url": "https://toss.im/career/job-detail?job_id=4071413003&job_category=product",
    "end": "",
    "found": "2026-12-04",
@@ -1688,7 +1601,6 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
@@ -1747,7 +1659,6 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
@@ -1828,7 +1739,6 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
@@ -1849,25 +1759,9 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
-   }
-  },
-  {
-   "src": "radar",
-   "company": "토스",
-   "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=8220684003&sub_position_id=8220684003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=marketing",
-   "end": "",
-   "found": "2026-12-04",
-   "years": 3,
-   "w": {
-    "이해관계자 조율": 3,
-    "PR·홍보": 1,
-    "금융·핀테크": 3,
-    "주도성": 1
    }
   },
   {
@@ -1911,21 +1805,18 @@
    "src": "radar",
    "company": "토스",
    "title": "로 가기",
-   "url": "https://toss.im/career/job-detail?job_id=5595380003&job_category=marketing",
+   "url": "https://toss.im/career/job-detail?job_id=5595380003&sub_position_id=5595380003&company=%ED%86%A0%EC%8A%A4&job_category=marketing",
    "end": "",
-   "found": "2026-12-04",
-   "years": null,
+   "found": "2026-12-27",
+   "years": 3,
    "w": {
-    "프로덕트·PO": 1,
-    "사업개발·제휴": 1,
+    "사업기획·전략": 1,
     "이해관계자 조율": 1,
-    "인사이트 도출": 1,
-    "행사·이벤트": 1,
+    "퍼포먼스 마케팅": 1,
+    "PR·홍보": 3,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
-    "영업·세일즈": 1,
-    "AI·LLM": 1,
-    "금융·핀테크": 3
+    "금융·핀테크": 3,
+    "주도성": 1
    }
   },
   {
@@ -2005,7 +1896,6 @@
     "인사이트 도출": 1,
     "행사·이벤트": 1,
     "위기·이슈 대응": 1,
-    "MD·상품기획": 1,
     "영업·세일즈": 1,
     "AI·LLM": 1,
     "금융·핀테크": 3
@@ -3823,83 +3713,6 @@
   },
   {
    "src": "junior",
-   "company": "메가스터디교육",
-   "title": "[러셀] 러셀기숙학원(여전문관) 회계/상담 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/238616",
-   "end": "2026-12-27",
-   "posted": "2026-12-14",
-   "found": "2026-12-14",
-   "years": null,
-   "w": {
-    "브랜드": 1,
-    "정산·계약": 3,
-    "교육": 2
-   }
-  },
-  {
-   "src": "junior",
-   "company": "메가스터디교육",
-   "title": "[러셀] 러셀성북학원 교무기획 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/229385",
-   "end": "2026-12-27",
-   "posted": "2026-12-14",
-   "found": "2026-12-14",
-   "years": null,
-   "w": {
-    "브랜드": 1,
-    "정산·계약": 2,
-    "교육": 2
-   }
-  },
-  {
-   "src": "junior",
-   "company": "메가스터디교육",
-   "title": "[러셀] 영상 콘텐츠 기획 및 제작 담당자 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/241841",
-   "end": "2026-12-27",
-   "posted": "2026-12-10",
-   "found": "2026-12-10",
-   "years": null,
-   "w": {
-    "브랜드": 1,
-    "콘텐츠 기획·제작": 3,
-    "교육": 3
-   }
-  },
-  {
-   "src": "junior",
-   "company": "메가스터디교육",
-   "title": "[유초중] 고객센터 기술 상담사 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/205728",
-   "end": "2026-12-27",
-   "posted": "2026-12-14",
-   "found": "2026-12-14",
-   "years": 1,
-   "w": {
-    "브랜드": 1,
-    "CX·고객경험": 2,
-    "정산·계약": 2,
-    "교육": 3
-   }
-  },
-  {
-   "src": "junior",
-   "company": "메가스터디교육",
-   "title": "[유초중] 초중등 입시 컨설턴트 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/74528",
-   "end": "2026-12-27",
-   "posted": "2026-12-14",
-   "found": "2026-12-14",
-   "years": null,
-   "w": {
-    "브랜드": 1,
-    "CX·고객경험": 2,
-    "정산·계약": 2,
-    "교육": 3
-   }
-  },
-  {
-   "src": "junior",
    "company": "무신사",
    "title": "K-POP 파트너십 마케터",
    "url": "https://www.musinsacareers.com/ko/o/246554",
@@ -5257,30 +5070,6 @@
     "플랫폼": 1,
     "글로벌·해외": 1,
     "주도성": 2
-   }
-  },
-  {
-   "src": "junior",
-   "company": "당근",
-   "title": "Sales & Account Manager (인턴) - 커머스",
-   "url": "https://about.daangn.com?gh_jid=8238366003",
-   "end": "",
-   "posted": "2026-12-18",
-   "found": "2026-12-18",
-   "years": null,
-   "w": {
-    "사업개발·제휴": 2,
-    "사용자 리서치": 1,
-    "콘텐츠 기획·제작": 2,
-    "행사·이벤트": 1,
-    "문서화·가이드": 1,
-    "물류·SCM": 1,
-    "정산·계약": 1,
-    "이커머스": 3,
-    "MD·상품기획": 1,
-    "영업·세일즈": 3,
-    "AI·LLM": 1,
-    "F&B·식품": 2
    }
   },
   {
@@ -13118,52 +12907,6 @@
   },
   {
    "src": "company",
-   "company": "메가스터디교육",
-   "title": "[MEXX] 서비스 기획 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/243657",
-   "end": "",
-   "years": 5,
-   "w": {
-    "서비스기획": 3,
-    "브랜드": 1,
-    "교육": 3
-   },
-   "posted": "2026-12-14",
-   "found": "2026-11-07"
-  },
-  {
-   "src": "company",
-   "company": "메가스터디교육",
-   "title": "[MEXX] 콘텐츠 및 브랜드 마케팅 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/243651",
-   "end": "",
-   "years": 5,
-   "w": {
-    "브랜드": 3,
-    "콘텐츠 기획·제작": 3,
-    "교육": 3
-   },
-   "posted": "2026-12-14",
-   "found": "2026-11-07"
-  },
-  {
-   "src": "company",
-   "company": "메가스터디교육",
-   "title": "[유초중] 초중등 학원 프랜차이즈 사업 전략 및 영업 총괄 채용",
-   "url": "https://megastudyedu.career.greetinghr.com/ko/o/242750",
-   "end": "",
-   "years": 10,
-   "w": {
-    "사업기획·전략": 3,
-    "브랜드": 1,
-    "영업·세일즈": 3,
-    "교육": 3
-   },
-   "posted": "2026-12-14",
-   "found": "2026-10-31"
-  },
-  {
-   "src": "company",
    "company": "아우토크립트",
    "title": "사업관리 및 영업지원 [경력]",
    "url": "https://autocrypt.career.greetinghr.com/ko/o/245078",
@@ -16617,35 +16360,6 @@
    "src": "company",
    "company": "아고다",
    "title": "Strategic Account Manager (Seoul Based)",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/8168617",
-   "end": "",
-   "years": 5,
-   "w": {
-    "문제 정의": 2,
-    "사업개발·제휴": 1,
-    "신사업·0to1": 2,
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 1,
-    "마케팅 기획": 2,
-    "그로스·CRM": 3,
-    "콘텐츠 기획·제작": 2,
-    "SNS·소셜": 3,
-    "이커머스": 2,
-    "영업·세일즈": 3,
-    "플랫폼": 2,
-    "여행·모빌리티": 3,
-    "글로벌·해외": 1,
-    "영어": 1
-   },
-   "posted": "2026-08-31",
-   "found": "2026-10-03"
-  },
-  {
-   "src": "company",
-   "company": "아고다",
-   "title": "Strategic Account Manager (Seoul Based)",
    "url": "https://job-boards.greenhouse.io/agoda/jobs/7981356",
    "end": "",
    "years": 5,
@@ -16669,6 +16383,35 @@
     "영어": 1
    },
    "posted": "2026-06-05",
+   "found": "2026-10-03"
+  },
+  {
+   "src": "company",
+   "company": "아고다",
+   "title": "Strategic Account Manager (Seoul Based)",
+   "url": "https://job-boards.greenhouse.io/agoda/jobs/8168617",
+   "end": "",
+   "years": 5,
+   "w": {
+    "문제 정의": 2,
+    "사업개발·제휴": 1,
+    "신사업·0to1": 2,
+    "이해관계자 조율": 3,
+    "지표·KPI": 1,
+    "SQL·툴": 1,
+    "사용자 리서치": 1,
+    "마케팅 기획": 2,
+    "그로스·CRM": 3,
+    "콘텐츠 기획·제작": 2,
+    "SNS·소셜": 3,
+    "이커머스": 2,
+    "영업·세일즈": 3,
+    "플랫폼": 2,
+    "여행·모빌리티": 3,
+    "글로벌·해외": 1,
+    "영어": 1
+   },
+   "posted": "2026-08-31",
    "found": "2026-10-03"
   },
   {
@@ -17438,6 +17181,29 @@
   },
   {
    "src": "company",
+   "company": "인텔",
+   "title": "Senior Technical Sales Architect, AI Infrastructure",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/South-Korea-Seoul/Senior-Technical-Sales-Architect--AI-Infrastructure_JR0289295",
+   "end": "",
+   "years": 8,
+   "w": {
+    "요구사항 정의": 1,
+    "사업기획·전략": 1,
+    "지표·KPI": 1,
+    "시장·트렌드 분석": 3,
+    "영업·세일즈": 3,
+    "B2B": 2,
+    "AI·LLM": 3,
+    "플랫폼": 3,
+    "교육": 1,
+    "영어": 2,
+    "리더십·팀 리딩": 1
+   },
+   "posted": "",
+   "found": "2026-11-18"
+  },
+  {
+   "src": "company",
    "company": "비자",
    "title": "Manager, Account Executive Korea",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/KR---Seoul-South-Korea/Manager--Account-Executive-Korea_REF091935W",
@@ -17505,156 +17271,36 @@
   },
   {
    "src": "company",
-   "company": "텐센트",
-   "title": "Tencent Cloud Korea AI Business Development Manager",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Senior-Strategic-Sales-Executive-_R107873-3",
-   "end": "",
-   "years": 7,
-   "w": {
-    "문제 정의": 1,
-    "사업기획·전략": 1,
-    "사업개발·제휴": 3,
-    "이해관계자 조율": 1,
-    "SQL·툴": 1,
-    "시장·트렌드 분석": 1,
-    "그로스·CRM": 1,
-    "커뮤니티": 1,
-    "영업·세일즈": 1,
-    "B2B": 2,
-    "AI·LLM": 3,
-    "플랫폼": 1,
-    "교육": 1,
-    "글로벌·해외": 3,
-    "영어": 1,
-    "중국어": 1
-   },
-   "posted": "",
-   "found": "2026-10-05"
-  },
-  {
-   "src": "company",
-   "company": "텐센트",
-   "title": "Media Services Solution Architect Intern — Korea",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Media-Services-Solution-Architect-Intern---Korea_R108444",
-   "end": "",
-   "years": null,
-   "w": {
-    "요구사항 정의": 2,
-    "사업기획·전략": 1,
-    "마케팅 기획": 1,
-    "SNS·소셜": 2,
-    "커뮤니티": 1,
-    "행사·이벤트": 1,
-    "영업·세일즈": 3,
-    "B2B": 2,
-    "AI·LLM": 1,
-    "플랫폼": 1,
-    "교육": 3,
-    "여행·모빌리티": 1,
-    "글로벌·해외": 2,
-    "영어": 1
-   },
-   "posted": "",
-   "found": "2026-12-01"
-  },
-  {
-   "src": "company",
-   "company": "텐센트",
-   "title": "NLP Research Intern",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/NLP-Research-Intern_R108056",
-   "end": "",
-   "years": null,
-   "w": {
-    "SQL·툴": 1,
-    "커뮤니티": 1,
-    "서비스 운영": 1,
-    "품질·검수": 2,
-    "AI·LLM": 3
-   },
-   "posted": "",
-   "found": "2026-10-05"
-  },
-  {
-   "src": "company",
    "company": "넷플릭스",
-   "title": "Senior Ads Sales Partner - Export",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
-   "end": "",
-   "years": 15,
-   "w": {
-    "문제 정의": 1,
-    "사업개발·제휴": 3,
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "SQL·툴": 1,
-    "마케팅 기획": 1,
-    "그로스·CRM": 2,
-    "브랜드": 1,
-    "콘텐츠 기획·제작": 1,
-    "CX·고객경험": 2,
-    "영업·세일즈": 3,
-    "글로벌·해외": 3,
-    "영어": 2,
-    "리더십·팀 리딩": 2
-   },
-   "posted": "",
-   "found": "2026-10-19"
-  },
-  {
-   "src": "company",
-   "company": "넷플릭스",
-   "title": "HR Business Partner - Korea",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318403387",
+   "title": "Creative Producer, Marketing Partnerships Creative - Korea",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320273682",
    "end": "",
    "years": 10,
    "w": {
-    "문제 정의": 1,
-    "사업기획·전략": 2,
-    "사업개발·제휴": 1,
-    "이해관계자 조율": 1,
-    "SQL·툴": 1,
-    "사용자 리서치": 2,
-    "인사이트 도출": 1,
-    "그로스·CRM": 2,
-    "글로벌·해외": 3,
-    "영어": 1,
-    "리더십·팀 리딩": 1
-   },
-   "posted": "",
-   "found": "2026-10-19"
-  },
-  {
-   "src": "company",
-   "company": "넷플릭스",
-   "title": "Marketing Partnerships Creative Manager - Korea",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318793899",
-   "end": "",
-   "years": 12,
-   "w": {
-    "문제 정의": 1,
     "사업개발·제휴": 3,
-    "신사업·0to1": 2,
     "프로젝트 관리": 1,
     "이해관계자 조율": 3,
-    "SQL·툴": 1,
-    "사용자 리서치": 1,
-    "인사이트 도출": 2,
+    "지표·KPI": 1,
+    "시장·트렌드 분석": 1,
+    "인사이트 도출": 1,
     "마케팅 기획": 3,
+    "퍼포먼스 마케팅": 1,
+    "그로스·CRM": 1,
     "브랜드": 3,
-    "콘텐츠 기획·제작": 3,
-    "SNS·소셜": 1,
+    "콘텐츠 기획·제작": 2,
+    "SNS·소셜": 2,
     "행사·이벤트": 2,
-    "서비스 운영": 1,
-    "영업·세일즈": 3,
-    "B2B": 1,
-    "B2C": 3,
-    "엔터·IP": 1,
-    "글로벌·해외": 1,
+    "서비스 운영": 3,
+    "품질·검수": 2,
+    "위기·이슈 대응": 1,
+    "영업·세일즈": 2,
+    "B2B": 3,
     "영어": 2,
+    "일본어": 2,
     "주도성": 1
    },
    "posted": "",
-   "found": "2026-10-20"
+   "found": "2026-12-23"
   },
   {
    "src": "company",
@@ -17776,35 +17422,25 @@
   {
    "src": "company",
    "company": "넷플릭스",
-   "title": "Creative Producer, Marketing Partnerships Creative - Korea",
-   "url": "https://explore.jobs.netflix.net/careers/job/790320273682",
+   "title": "HR Business Partner - Korea",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318403387",
    "end": "",
    "years": 10,
    "w": {
-    "사업개발·제휴": 3,
-    "프로젝트 관리": 1,
-    "이해관계자 조율": 3,
-    "지표·KPI": 1,
-    "시장·트렌드 분석": 1,
+    "문제 정의": 1,
+    "사업기획·전략": 2,
+    "사업개발·제휴": 1,
+    "이해관계자 조율": 1,
+    "SQL·툴": 1,
+    "사용자 리서치": 2,
     "인사이트 도출": 1,
-    "마케팅 기획": 3,
-    "퍼포먼스 마케팅": 1,
-    "그로스·CRM": 1,
-    "브랜드": 3,
-    "콘텐츠 기획·제작": 2,
-    "SNS·소셜": 2,
-    "행사·이벤트": 2,
-    "서비스 운영": 3,
-    "품질·검수": 2,
-    "위기·이슈 대응": 1,
-    "영업·세일즈": 2,
-    "B2B": 3,
-    "영어": 2,
-    "일본어": 2,
-    "주도성": 1
+    "그로스·CRM": 2,
+    "글로벌·해외": 3,
+    "영어": 1,
+    "리더십·팀 리딩": 1
    },
    "posted": "",
-   "found": "2026-12-23"
+   "found": "2026-10-19"
   },
   {
    "src": "company",
@@ -17866,6 +17502,65 @@
    },
    "posted": "",
    "found": "2026-11-25"
+  },
+  {
+   "src": "company",
+   "company": "넷플릭스",
+   "title": "Senior Ads Sales Partner - Export",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318350853",
+   "end": "",
+   "years": 15,
+   "w": {
+    "문제 정의": 1,
+    "사업개발·제휴": 3,
+    "이해관계자 조율": 3,
+    "지표·KPI": 1,
+    "SQL·툴": 1,
+    "마케팅 기획": 1,
+    "그로스·CRM": 2,
+    "브랜드": 1,
+    "콘텐츠 기획·제작": 1,
+    "CX·고객경험": 2,
+    "영업·세일즈": 3,
+    "글로벌·해외": 3,
+    "영어": 2,
+    "리더십·팀 리딩": 2
+   },
+   "posted": "",
+   "found": "2026-10-19"
+  },
+  {
+   "src": "company",
+   "company": "넷플릭스",
+   "title": "Marketing Partnerships Creative Manager - Korea",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318793899",
+   "end": "",
+   "years": 12,
+   "w": {
+    "문제 정의": 1,
+    "사업개발·제휴": 3,
+    "신사업·0to1": 2,
+    "프로젝트 관리": 1,
+    "이해관계자 조율": 3,
+    "SQL·툴": 1,
+    "사용자 리서치": 1,
+    "인사이트 도출": 2,
+    "마케팅 기획": 3,
+    "브랜드": 3,
+    "콘텐츠 기획·제작": 3,
+    "SNS·소셜": 1,
+    "행사·이벤트": 2,
+    "서비스 운영": 1,
+    "영업·세일즈": 3,
+    "B2B": 1,
+    "B2C": 3,
+    "엔터·IP": 1,
+    "글로벌·해외": 1,
+    "영어": 2,
+    "주도성": 1
+   },
+   "posted": "",
+   "found": "2026-10-20"
   },
   {
    "src": "company",
@@ -17948,26 +17643,74 @@
   },
   {
    "src": "company",
-   "company": "인텔",
-   "title": "Senior Technical Sales Architect, AI Infrastructure",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/South-Korea-Seoul/Senior-Technical-Sales-Architect--AI-Infrastructure_JR0289295",
+   "company": "텐센트",
+   "title": "Tencent Cloud Korea AI Business Development Manager",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Senior-Strategic-Sales-Executive-_R107873-3",
    "end": "",
-   "years": 8,
+   "years": 7,
    "w": {
-    "요구사항 정의": 1,
+    "문제 정의": 1,
     "사업기획·전략": 1,
-    "지표·KPI": 1,
-    "시장·트렌드 분석": 3,
-    "영업·세일즈": 3,
+    "사업개발·제휴": 3,
+    "이해관계자 조율": 1,
+    "SQL·툴": 1,
+    "시장·트렌드 분석": 1,
+    "그로스·CRM": 1,
+    "커뮤니티": 1,
+    "영업·세일즈": 1,
     "B2B": 2,
     "AI·LLM": 3,
-    "플랫폼": 3,
+    "플랫폼": 1,
     "교육": 1,
-    "영어": 2,
-    "리더십·팀 리딩": 1
+    "글로벌·해외": 3,
+    "영어": 1,
+    "중국어": 1
    },
    "posted": "",
-   "found": "2026-11-18"
+   "found": "2026-10-05"
+  },
+  {
+   "src": "company",
+   "company": "텐센트",
+   "title": "Media Services Solution Architect Intern — Korea",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Media-Services-Solution-Architect-Intern---Korea_R108444",
+   "end": "",
+   "years": null,
+   "w": {
+    "요구사항 정의": 2,
+    "사업기획·전략": 1,
+    "마케팅 기획": 1,
+    "SNS·소셜": 2,
+    "커뮤니티": 1,
+    "행사·이벤트": 1,
+    "영업·세일즈": 3,
+    "B2B": 2,
+    "AI·LLM": 1,
+    "플랫폼": 1,
+    "교육": 3,
+    "여행·모빌리티": 1,
+    "글로벌·해외": 2,
+    "영어": 1
+   },
+   "posted": "",
+   "found": "2026-12-01"
+  },
+  {
+   "src": "company",
+   "company": "텐센트",
+   "title": "NLP Research Intern",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/NLP-Research-Intern_R108056",
+   "end": "",
+   "years": null,
+   "w": {
+    "SQL·툴": 1,
+    "커뮤니티": 1,
+    "서비스 운영": 1,
+    "품질·검수": 2,
+    "AI·LLM": 3
+   },
+   "posted": "",
+   "found": "2026-10-05"
   }
  ],
  "skipKw": [
@@ -17991,10 +17734,6 @@
   "https://career.wrtn.io/ko/o/249025",
   "https://myrealtrip.career.greetinghr.com/ko/o/248391",
   "https://myrealtrip.career.greetinghr.com/ko/o/242599",
-  "https://megastudyedu.career.greetinghr.com/ko/o/240193",
-  "https://megastudyedu.career.greetinghr.com/ko/o/245024",
-  "https://megastudyedu.career.greetinghr.com/ko/o/242410",
-  "https://megastudyedu.career.greetinghr.com/ko/o/240641",
   "https://autocrypt.career.greetinghr.com/ko/o/239149",
   "https://autocrypt.career.greetinghr.com/ko/o/238154",
   "https://job.wadiz.io/ko/o/248049",

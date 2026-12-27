@@ -25811,7 +25811,54 @@
    "archiveTotal": 338,
    "preds": 341,
    "compTotal": 516
+  },
+  {
+   "date": "2026-12-28",
+   "added": [],
+   "archived": [
+    {
+     "id": "jasoseol-106957",
+     "company": "에이피알",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "jasoseol-106962",
+     "company": "NHN",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "jasoseol-106968",
+     "company": "에이피알",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "jasoseol-106836",
+     "company": "에이피알",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "linkareer-370301",
+     "company": "대원강업",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "linkareer-370852",
+     "company": "한국펀드파트너스",
+     "end": "2026-12-27"
+    },
+    {
+     "id": "linkareer-371126",
+     "company": "국순당",
+     "end": "2026-12-27"
+    }
+   ],
+   "removed": [],
+   "compNew": [],
+   "total": 265,
+   "archiveTotal": 332,
+   "preds": 341,
+   "compTotal": 505
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

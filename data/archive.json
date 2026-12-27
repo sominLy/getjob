@@ -1,6 +1,124 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "jobs": [
+    {
+      "id": "jasoseol-106957",
+      "company": "에이피알",
+      "title": "아마존/틱톡샵 채널 운영 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "2026-10-28",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/qyGByp0k",
+      "hist": "",
+      "found": "2026-10-29"
+    },
+    {
+      "id": "jasoseol-106962",
+      "company": "NHN",
+      "title": "B2B 마케터",
+      "type": "대기업",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-10-28",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4453916160593043929?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN_Corporate",
+      "hist": "",
+      "found": "2026-10-29"
+    },
+    {
+      "id": "jasoseol-106968",
+      "company": "에이피알",
+      "title": "[CS] 글로벌 CX 운영/기획 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "고객/CS",
+        "영업관리"
+      ],
+      "start": "2026-10-28",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/yj0vIBNM",
+      "hist": "",
+      "found": "2026-10-29"
+    },
+    {
+      "id": "jasoseol-106836",
+      "company": "에이피알",
+      "title": "[제조] PDRN/PN 이물검사 및 포장 담당 계약직 사원 모집",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/2AFYC0eG",
+      "hist": "",
+      "found": "2026-11-06"
+    },
+    {
+      "id": "linkareer-370301",
+      "company": "대원강업",
+      "title": "2027년 상반기 신입사원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370301",
+      "hist": "",
+      "found": "2026-12-10"
+    },
+    {
+      "id": "linkareer-370852",
+      "company": "한국펀드파트너스",
+      "title": "경영관리팀 신입직원 채용",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370852",
+      "hist": "",
+      "found": "2026-12-12"
+    },
+    {
+      "id": "linkareer-371126",
+      "company": "국순당",
+      "title": "[신입/경력] 와인영업(ON 채널) 인재채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-27",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371126",
+      "hist": "",
+      "found": "2026-12-15"
+    },
     {
       "id": "jasoseol-106888",
       "company": "헤렌",
@@ -5663,245 +5781,6 @@
       "url": "https://hanmi.recruiter.co.kr/career/jobs/133407",
       "hist": "",
       "found": "2026-11-04"
-    },
-    {
-      "id": "jasoseol-106633",
-      "company": "아이센스",
-      "title": "2026 하반기 신입/경력 대규모 채용",
-      "type": "중견기업",
-      "roles": [
-        "영업관리",
-        "고객/CS",
-        "영업",
-        "기획/전략",
-        "마케팅",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-12",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.i-sens.com/career",
-      "hist": "",
-      "found": "2026-10-12"
-    },
-    {
-      "id": "jasoseol-106862",
-      "company": "한샘",
-      "title": "2026년 하반기 영업직 신입(SC) 공개채용",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-26",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.hanssem.com/job_posting/bUF63YNd?utm_source=%EC%9E%90%EC%86%8C%EC%84%A4%EB%8B%B7%EC%BB%B4&utm_medium=%EC%B1%84%EC%9A%A9%ED%8F%AC%ED%84%B8&utm_campaign=26%EB%85%84%ED%95%98%EB%B0%98%EA%B8%B0%EC%8B%A0%EC%9E%85SC%EA%B3%B5%EC%B1%84",
-      "hist": "",
-      "found": "2026-10-26"
-    },
-    {
-      "id": "jasoseol-106931",
-      "company": "앱솔브랩",
-      "title": "글로벌 B2B 영업 담당자 대규모 채용(~11/11)",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-10-27",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://celimax.ninehire.site/job_posting/kn7SLQ7v",
-      "hist": "",
-      "found": "2026-10-28"
-    },
-    {
-      "id": "jasoseol-106946",
-      "company": "후성그룹",
-      "title": "2027년도 대졸 신입/경력사원 공개채용",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "영업",
-        "마케팅"
-      ],
-      "start": "2026-10-28",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://foosung.careerlink.kr/",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-106950",
-      "company": "일광이앤씨",
-      "title": "2026 하반기 신입/경력 수시 채용",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-28",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jasoseol.com/recruit/106950",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-106981",
-      "company": "유한킴벌리",
-      "title": "2026년 신입 및 경력사원 채용",
-      "type": "대기업",
-      "roles": [
-        "브랜드",
-        "마케팅",
-        "MD"
-      ],
-      "start": "2026-10-31",
-      "end": "2026-11-11",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.incruit.com/yuhankimberly",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-106985",
-      "company": "한국토요타자동차",
-      "title": "2026년 하반기 채용연계형 인턴 모집",
-      "type": "대기업",
-      "roles": [
-        "기획/전략",
-        "마케팅",
-        "영업관리",
-        "MD",
-        "리서치",
-        "HR/인사"
-      ],
-      "start": "2026-11-02",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://toyotamotorkorea.applyin.co.kr/",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-106995",
-      "company": "녹십자웰빙",
-      "title": "병의원영업(MR)_창원(신입)",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-11-02",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.gcbiopharma.com/job/%EB%85%B9%EC%8B%AD%EC%9E%90%EC%9B%B0%EB%B9%99-%EB%B3%91%EC%9D%98%EC%9B%90%EC%98%81%EC%97%85%28MR%29_%EC%B0%BD%EC%9B%90%28%EC%8B%A0%EC%9E%85%29/4599650/",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-107004",
-      "company": "동국제약",
-      "title": "헬스앤뷰티 신입/경력 채용(마케팅, 영업, SCM, 상품기획, MD 등) ~ 11/11",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "콘텐츠",
-        "마케팅",
-        "영업관리",
-        "MD"
-      ],
-      "start": "2026-11-01",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dkpharm.recruiter.co.kr/career/jobs/132981",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-107015",
-      "company": "동국제약",
-      "title": "신입/경력 채용(Global/관리/마케팅/영업/디자인/개발 등 모집) ~ 11/11",
-      "type": "중견기업",
-      "roles": [
-        "영업",
-        "영업관리",
-        "HR/인사",
-        "마케팅",
-        "브랜드"
-      ],
-      "start": "2026-10-20",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dkpharm.recruiter.co.kr/career/jobs/133019",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-107016",
-      "company": "동국제약",
-      "title": "신입/경력 채용(생산본부, 연구소) ~ 11/11",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-11-01",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://dkpharm.recruiter.co.kr/career/jobs/133053",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-107017",
-      "company": "AXA손해보험",
-      "title": "마케팅팀 전담직 사원 채용",
-      "type": "금융",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "2026-11-01",
-      "end": "2026-11-11",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://axa.career.greetinghr.com/o/242677",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-107105",
-      "company": "롯데컬처웍스",
-      "title": "2026년 11월 현장 운영매니저 신입사원 채용",
-      "type": "대기업",
-      "roles": [
-        "고객/CS"
-      ],
-      "start": "2026-11-03",
-      "end": "2026-11-11",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22001091",
-      "hist": "",
-      "found": "2026-11-05"
     }
   ]
 }
