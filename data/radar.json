@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T17:27:21.022Z",
+  "collectedAt": "2026-12-28T21:35:26.994Z",
   "errors": {},
   "jobs": [
     {
@@ -362,6 +362,28 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "AI Customer Engineer, GenAI, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590-ai-customer-engineer-genai-google-cloud-english-korean",
+      "years": 10,
+      "noLimit": false,
+      "evidence": "10 years of experience with cloud native architecture in a customer-facing or support role.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n10 years of experience with cloud native architecture in a customer-facing or support role.\n\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\n\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\n\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\n\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Head of YouTube Music Partnerships (English, Korean)",
       "location": "Seoul, South Korea",
       "level": "Advanced",
@@ -400,27 +422,6 @@
       "fit": true,
       "firstSeen": "2026-12-21",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n4 years of experience in product management, marketing, management consulting, or project management in technology.\nExperience working with Product Management or Engineering teams, executive leadership, and cross-functional stakeholders.\nExperience developing business strategies or managing cross-functional initiatives.\nExperience in partner go-to-market (GTM) or business-to-business product activation.\nAbility to communicate in Korean fluently to interact with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Customer Engineer, Google Cloud (English, Korean)",
-      "location": "Seoul, South Korea",
-      "level": "Early",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486-customer-engineer-google-cloud-english-korean",
-      "years": null,
-      "noLimit": false,
-      "evidence": "Bachelor's degree or equivalent practical experience.",
-      "roles": [
-        "솔루션·컨설팅"
-      ],
-      "reqs": [
-        "영어"
-      ],
-      "bucket": "open",
-      "fit": false,
-      "firstSeen": "2026-12-04",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n1 year of experience with cloud native architecture and development methodologies in a customer-facing or support role.\nExperience with one or more programming languages.\nExperience in delivering technical presentations.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions with local stakeholders.\n"
     },
     {
       "source": "google",
@@ -526,6 +527,28 @@
       "fit": false,
       "firstSeen": "2026-12-23",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n5 years of industry experience in advertising, consultative sales, or business development, or 3 years of experience with an advanced degree.\nExperience in digital advertising, digital marketing, or business development.\nExperience in the retail market industry (e.g., key retail locations, market trends, regulatory environments).\nExperience in sales, media sales, account management, marketing or consulting within a customer-facing environment (on-boarding customers, building and maintaining a sales pipeline).\nAbility to communicate in English and Korean fluently to support client relationship management in this region.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Outcome Customer Engineer, AI, Google Cloud",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182-outcome-customer-engineer-ai-google-cloud",
+      "years": 7,
+      "noLimit": false,
+      "evidence": "7 years of experience with cloud native architecture in a customer-facing or support role.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n7 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with technical delivery strategies and interfacing with product or engineering organizations.\nExperience reading or debugging code in a general purpose coding language (e.g., Java, Python, JavaScript).\nExperience in system design or orchestration frameworks (e.g., LangGraph, AutoGen, CrewAI).\nExperience with enterprise integrations (APIs, enterprise content management (ECMs), identity), cloud infrastructure, or AI/ML model deployments.\n"
     },
     {
       "source": "google",
@@ -659,21 +682,67 @@
     {
       "source": "google",
       "company": "Google",
-      "title": "Account Manager, Tech and Automotive, Large Customer Sales",
+      "title": "AI Outcome Customer Engineer, Google Cloud",
       "location": "Seoul, South Korea",
-      "level": "Mid",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/75192368583582406-account-manager-tech-and-automotive-large-customer-sales",
-      "years": 5,
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/83851322226287302-ai-outcome-customer-engineer-google-cloud",
+      "years": 7,
       "noLimit": false,
-      "evidence": "5 years of experience in digital advertising sales, brand management, account management, or in a similar role.",
+      "evidence": "7 years of experience project managing and delivering technical solutions.",
       "roles": [
-        "세일즈·파트너십"
+        "솔루션·컨설팅"
       ],
-      "reqs": [],
+      "reqs": [
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor’s degree or equivalent practical experience.\n7 years of experience project managing and delivering technical solutions.\nExperience with technical delivery strategies and interfacing with product or engineering organizations.\nExperience reading or debugging code in a general purpose coding language (e.g., Java, Python, JavaScript)\nExperience in system design or orchestration frameworks (e.g., LangGraph, AutoGen, CrewAI).\nExperience with enterprise integrations (APIs, enterprise content management (ECMs), identity), Cloud infrastructure, or AI/ML model deployments.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, English)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/99003554529714886-forward-deployed-engineer-genai-google-cloud-korean-english",
+      "years": 8,
+      "noLimit": false,
+      "evidence": "8 years of experience with software development using Python or similar coding languages.",
+      "roles": [],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
       "bucket": "senior",
       "fit": false,
-      "firstSeen": "2026-12-01",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n5 years of experience in digital advertising sales, brand management, account management, or in a similar role.\nExperience with digital advertising products (e.g., Google Ads, YouTube, programmatic platforms).\nExperience working with international markets, or managing relationships with multinational clients.\nExperience building relationships with C-level executives and regional contacts.\nExperience in partner and stakeholder relationship management, and working in a client-facing role or with an agency.\n"
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\n8 years of experience with software development using Python or similar coding languages.\nExperience architecting AI systems on cloud platforms (e.g.,\nGoogle Cloud Platform (GCP)).\nExperience building pipelines for structured and unstructured data using both vector databases and RAG-like architectures to power enterprise AI solutions.\nExperience taking production-grade AI-driven solutions from conception to launch for customers.\nAbility to communicate in Korean and English fluently to conduct necessary business interactions with clients.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "AI Customer Engineer, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990-ai-customer-engineer-google-cloud-english-korean",
+      "years": 6,
+      "noLimit": false,
+      "evidence": "6 years of experience with cloud native architecture in a customer-facing or support role.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "영어",
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n6 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
     },
     {
       "source": "google",
@@ -820,6 +889,49 @@
       "fit": false,
       "firstSeen": "2026-11-03",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n10 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Partner Forward Deployed Engineer, AI, Google Cloud",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774-partner-forward-deployed-engineer-ai-google-cloud",
+      "years": 8,
+      "noLimit": false,
+      "evidence": "8 years of experience with software development using Python or similar coding languages.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "AI·LLM"
+      ],
+      "bucket": "senior",
+      "fit": true,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\n8 years of experience with software development using Python or similar coding languages.\nExperience taking production-grade AI-driven solutions from conception to launch and architecting AI systems on cloud platforms (e.g., GCP).\nExperience leading technical discovery sessions.\nExperience developing autonomous AI agents to perform tasks.\nExperience with Natural Language Processing (NLP) concepts, algorithms, and Experience in designing NLP solutions.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Field Sales Representative, Digital Natives, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Advanced",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/99543552177906374-field-sales-representative-digital-natives-google-cloud-english-korean",
+      "years": 10,
+      "noLimit": false,
+      "evidence": "10 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-28",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience\n\n10 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\n\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
     },
     {
       "source": "google",

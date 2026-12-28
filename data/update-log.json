@@ -25858,7 +25858,186 @@
    "archiveTotal": 332,
    "preds": 341,
    "compTotal": 505
+  },
+  {
+   "date": "2026-12-29",
+   "added": [
+    {
+     "id": "linkareer-374057",
+     "company": "하이랜드푸드",
+     "title": "영업/회계 담당 채용 (~채용시 마감)",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-03-28",
+     "url": "https://linkareer.com/activity/374057"
+    },
+    {
+     "id": "linkareer-374056",
+     "company": "GC지놈",
+     "title": "마케팅 (신입/경력)",
+     "roles": [
+      "마케팅"
+     ],
+     "end": "2027-01-03",
+     "url": "https://linkareer.com/activity/374056"
+    },
+    {
+     "id": "linkareer-374051",
+     "company": "일동제약",
+     "title": "2026년 12월 수시채용",
+     "roles": [
+      "기획/전략",
+      "마케팅",
+      "영업"
+     ],
+     "end": "2027-01-04",
+     "url": "https://linkareer.com/activity/374051"
+    },
+    {
+     "id": "linkareer-374048",
+     "company": "농협목우촌",
+     "title": "2026년 하반기 신규직원 채용 스크랩",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-01-11",
+     "url": "https://linkareer.com/activity/374048"
+    },
+    {
+     "id": "linkareer-374031",
+     "company": "상신브레이크",
+     "title": "27년 정기채용",
+     "roles": [
+      "기획/전략",
+      "영업"
+     ],
+     "end": "2027-01-10",
+     "url": "https://linkareer.com/activity/374031"
+    },
+    {
+     "id": "global-google-143197153097851590",
+     "company": "Google",
+     "title": "AI Customer Engineer, GenAI, Google Cloud (English, Korean)",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590"
+    },
+    {
+     "id": "global-google-122202287803114182",
+     "company": "Google",
+     "title": "Outcome Customer Engineer, AI, Google Cloud",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182"
+    },
+    {
+     "id": "global-google-118472744361697990",
+     "company": "Google",
+     "title": "AI Customer Engineer, Google Cloud (English, Korean)",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990"
+    },
+    {
+     "id": "global-google-110029285334360774",
+     "company": "Google",
+     "title": "Partner Forward Deployed Engineer, AI, Google Cloud",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-353647",
+     "company": "모빌린트",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "jasoseol-106975",
+     "company": "NHN Cloud",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "jasoseol-106976",
+     "company": "NHN Cloud",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "jasoseol-106980",
+     "company": "에이피알",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "jasoseol-106993",
+     "company": "에코마케팅",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "linkareer-370569",
+     "company": "한국에너지기술연구원",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "linkareer-371478",
+     "company": "사조푸디스트",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "linkareer-371456",
+     "company": "경동제약",
+     "end": "2026-12-28"
+    },
+    {
+     "id": "wanted-403419",
+     "company": "와이브랜즈",
+     "end": "2026-12-28"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Global Sales Lead (Beauty PB)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249762"
+    },
+    {
+     "company": "무신사",
+     "title": "Growth Marketer (글로벌)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249483"
+    },
+    {
+     "company": "무신사",
+     "title": "Product Manager (무신사페이먼츠)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249791"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE INDIA] T&D Operations & Administration Coordinator (Co",
+     "url": "https://careers.hybecorp.com/ko/o/249698"
+    },
+    {
+     "company": "직방",
+     "title": "[직방] e-Commerce MD",
+     "url": "https://zigbang.career.greetinghr.com/ko/o/249746"
+    },
+    {
+     "company": "당근",
+     "title": "Operations Manager (계약직) - 브랜딩",
+     "url": "https://about.daangn.com?gh_jid=8155959003"
+    },
+    {
+     "company": "텐센트",
+     "title": "Tencent Cloud – Technical Account Manager Intern (Korea)",
+     "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/Tencent-Cloud---Technical-Account-Manager-Intern--Korea-_R108572"
+    }
+   ],
+   "total": 265,
+   "archiveTotal": 333,
+   "preds": 339,
+   "compTotal": 505
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

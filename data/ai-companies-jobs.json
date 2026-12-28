@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "구글/앤스로픽/노션/OpenAI 서울 오피스 공고 전체(직무·경력 무관).",
   "jobs": [
     {
@@ -8,7 +8,7 @@
       "location": "Seoul, South Korea",
       "department": "Applied AI",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -16,7 +16,7 @@
       "location": "Seoul, South Korea",
       "department": "Applied AI",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-      "updated": "2026-12-15"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -32,7 +32,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391257008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -40,7 +40,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391112008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -48,7 +48,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -56,7 +56,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391340008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -64,7 +64,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470905008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -72,7 +72,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470906008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -88,7 +88,7 @@
       "location": "Seoul, South Korea",
       "department": "Sales",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
-      "updated": "2026-12-12"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -96,7 +96,7 @@
       "location": "Seoul, South Korea",
       "department": "Applied AI",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "company": "Anthropic",
@@ -324,18 +324,18 @@
     },
     {
       "company": "Google",
-      "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
+      "title": "AI Customer Engineer, GenAI, Google Cloud (English, Korean)",
       "location": "Seoul, South Korea",
       "department": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590",
       "updated": ""
     },
     {
       "company": "Google",
-      "title": "Customer Engineer, Google Cloud (English, Korean)",
+      "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
       "location": "Seoul, South Korea",
       "department": "",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113003721985532614",
       "updated": ""
     },
     {
@@ -372,6 +372,14 @@
     },
     {
       "company": "Google",
+      "title": "Outcome Customer Engineer, AI, Google Cloud",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182",
+      "updated": ""
+    },
+    {
+      "company": "Google",
       "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
       "location": "Seoul, South Korea",
       "department": "",
@@ -404,6 +412,14 @@
     },
     {
       "company": "Google",
+      "title": "AI Customer Engineer, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990",
+      "updated": ""
+    },
+    {
+      "company": "Google",
       "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English, Korean)",
       "location": "Seoul, South Korea",
       "department": "",
@@ -424,6 +440,14 @@
       "location": "Seoul, South Korea",
       "department": "",
       "url": "https://www.google.com/about/careers/applications/jobs/results/108704017340605126",
+      "updated": ""
+    },
+    {
+      "company": "Google",
+      "title": "Partner Forward Deployed Engineer, AI, Google Cloud",
+      "location": "Seoul, South Korea",
+      "department": "",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774",
       "updated": ""
     }
   ]

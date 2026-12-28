@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-27T17:26:00.933558+00:00",
+ "collectedAt": "2026-12-28T21:34:21.439615+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -410,6 +410,20 @@
   {
    "회사": "pfct",
    "플랫폼": "greetinghr",
+   "title": "[계약직] 영업지원 및 운영 담당자",
+   "career": "경력무관",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://pfct.career.greetinghr.com/ko/o/249599",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-24",
+   "new": false,
+   "found": "2026-12-24"
+  },
+  {
+   "회사": "pfct",
+   "플랫폼": "greetinghr",
    "title": "PR Manager(언론홍보 매니저)",
    "career": "경력 1년~5",
    "emp": "정규직",
@@ -462,20 +476,6 @@
    "openDate": "2026-09-08",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "pfct",
-   "플랫폼": "greetinghr",
-   "title": "[계약직] 영업지원 및 운영 담당자",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://pfct.career.greetinghr.com/ko/o/249599",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-12-24",
-   "new": false,
-   "found": "2026-12-24"
   },
   {
    "회사": "강남언니",
@@ -898,6 +898,76 @@
    "found": "2026-12-16"
   },
   {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[러셀] 러셀기숙학원(여전문관) 회계/상담 채용",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "2027-01-03",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/238616",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-28",
+   "new": true,
+   "found": "2026-12-28"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[러셀] 러셀전주학원 입시담임/교무기획 채용",
+   "career": "-",
+   "emp": "-",
+   "due": "2027-01-03",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/240641",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-28",
+   "new": true,
+   "found": "2026-12-28"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[러셀] 영상 콘텐츠 기획 및 제작 담당자 채용",
+   "career": "경력 0년~4",
+   "emp": "정규직",
+   "due": "2027-01-03",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/241841",
+   "cat": "기획·PM/PO",
+   "intern": false,
+   "openDate": "2026-12-28",
+   "new": true,
+   "found": "2026-12-28"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[유초중] 고객센터 기술 상담사 채용",
+   "career": "경력 1년~",
+   "emp": "계약직",
+   "due": "2027-01-03",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/205728",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-28",
+   "new": true,
+   "found": "2026-12-28"
+  },
+  {
+   "회사": "메가스터디교육",
+   "플랫폼": "greetinghr",
+   "title": "[유초중] 초중등 입시 컨설턴트&온라인 화상 스터디 운영 매니저 채용",
+   "career": "-",
+   "emp": "-",
+   "due": "2027-01-03",
+   "link": "https://megastudyedu.career.greetinghr.com/ko/o/74528",
+   "cat": "세일즈·CX·제휴",
+   "intern": false,
+   "openDate": "2026-12-28",
+   "new": true,
+   "found": "2026-12-28"
+  },
+  {
    "회사": "무신사",
    "플랫폼": "greetinghr",
    "title": "K-POP 파트너십 마케터",
@@ -1208,20 +1278,6 @@
   {
    "회사": "직방",
    "플랫폼": "greetinghr",
-   "title": "[직방] Sr. Strategy Manager",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://zigbang.career.greetinghr.com/ko/o/243438",
-   "cat": "전략·사업",
-   "intern": false,
-   "openDate": "2026-11-05",
-   "new": false,
-   "found": "2026-11-05"
-  },
-  {
-   "회사": "직방",
-   "플랫폼": "greetinghr",
    "title": "[직방] 중개사무소(APT) 광고 영업매니저 (계약직)_지역무관",
    "career": "경력무관",
    "emp": "계약직",
@@ -1316,20 +1372,6 @@
    "openDate": "2026-12-10",
    "new": false,
    "found": "2026-12-10"
-  },
-  {
-   "회사": "카카오페이",
-   "플랫폼": "greetinghr",
-   "title": "[어시스턴트] 브랜드 마케팅 업무 지원",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://kakaopay.career.greetinghr.com/ko/o/247651",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-07",
-   "new": false,
-   "found": "2026-12-07"
   },
   {
    "회사": "카카오페이",
@@ -1763,7 +1805,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-09",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1777,7 +1819,7 @@
    "intern": false,
    "new": false,
    "found": "2026-12-10",
-   "openDate": "2026-12-15"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1805,7 +1847,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1819,7 +1861,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1833,7 +1875,7 @@
    "intern": false,
    "new": false,
    "found": "2026-12-14",
-   "openDate": "2026-12-13"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1847,7 +1889,7 @@
    "intern": false,
    "new": false,
    "found": "2026-10-03",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1861,7 +1903,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1875,7 +1917,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-03",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1903,7 +1945,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-19",
-   "openDate": "2026-12-12"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -1917,7 +1959,7 @@
    "intern": false,
    "new": false,
    "found": "2026-11-21",
-   "openDate": "2026-12-10"
+   "openDate": "2026-12-28"
   },
   {
    "회사": "Anthropic",
@@ -2314,6 +2356,20 @@
   {
    "회사": "Google",
    "플랫폼": "global",
+   "title": "AI Customer Engineer, GenAI, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-28",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
    "title": "Regional Product Lead for AI Performance Solutions, LeadGen MMS, PSA (Korean)",
    "career": "-",
    "emp": "-",
@@ -2323,20 +2379,6 @@
    "intern": false,
    "new": false,
    "found": "2026-12-21",
-   "openDate": ""
-  },
-  {
-   "회사": "Google",
-   "플랫폼": "global",
-   "title": "Customer Engineer, Google Cloud (English, Korean)",
-   "career": "-",
-   "emp": "-",
-   "due": "Seoul, South Korea",
-   "link": "https://www.google.com/about/careers/applications/jobs/results/106511049988940486",
-   "cat": "외국계 AI (연차 미표기)",
-   "intern": false,
-   "new": false,
-   "found": "2026-12-04",
    "openDate": ""
   },
   {
@@ -2398,6 +2440,20 @@
   {
    "회사": "Google",
    "플랫폼": "global",
+   "title": "Outcome Customer Engineer, AI, Google Cloud",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-28",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
    "title": "Associate Customer Engineer, gReach Program for People with Disabilities or Veterans (장애인 or 보훈대상자) (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2454,6 +2510,20 @@
   {
    "회사": "Google",
    "플랫폼": "global",
+   "title": "AI Customer Engineer, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-28",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
    "title": "Strategic Partnerships Manager, Sellside Monetization (Fixed-Term Contract) (English, Korean)",
    "career": "-",
    "emp": "-",
@@ -2491,6 +2561,20 @@
    "intern": false,
    "new": false,
    "found": "2026-12-10",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Partner Forward Deployed Engineer, AI, Google Cloud",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-28",
    "openDate": ""
   }
  ]

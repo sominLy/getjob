@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "jobs": [
+    {
+      "id": "linkareer-353647",
+      "company": "모빌린트",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/353647",
+      "hist": "",
+      "found": "2026-09-29"
+    },
+    {
+      "id": "jasoseol-106975",
+      "company": "NHN Cloud",
+      "title": "데이터센터 설비 운영 관리(전기·기계·자동제어)",
+      "type": "",
+      "roles": [],
+      "start": "2026-10-29",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4454459535198900761?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
+      "hist": "",
+      "found": "2026-10-30"
+    },
+    {
+      "id": "jasoseol-106976",
+      "company": "NHN Cloud",
+      "title": "DaaS 사업 기획",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://careers.nhn.com/recruits/4453946731323009479?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Business",
+      "hist": "",
+      "found": "2026-10-30"
+    },
+    {
+      "id": "jasoseol-106980",
+      "company": "에이피알",
+      "title": "[마케팅] 포맨트 온라인 마케팅 채용연계형 인턴사원 모집",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "콘텐츠"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://apr-careers.com/job_posting/prKX4fTr",
+      "hist": "",
+      "found": "2026-10-30"
+    },
+    {
+      "id": "jasoseol-106993",
+      "company": "에코마케팅",
+      "title": "마케팅 어시스턴트 계약직 채용",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "자소설닷컴",
+      "url": "https://career.echomarketing.co.kr/ko/home",
+      "hist": "",
+      "found": "2026-11-02"
+    },
+    {
+      "id": "linkareer-370569",
+      "company": "한국에너지기술연구원",
+      "title": "2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "16:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/370569",
+      "hist": "",
+      "found": "2026-12-11"
+    },
+    {
+      "id": "linkareer-371478",
+      "company": "사조푸디스트",
+      "title": "[영업] 유통영업관리 신입/경력사원 모집(김해)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371478",
+      "hist": "",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "linkareer-371456",
+      "company": "경동제약",
+      "title": "2027년 수시채용 뷰티 마케팅 (신입)",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "콘텐츠"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/371456",
+      "hist": "",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "wanted-403419",
+      "company": "와이브랜즈",
+      "title": "브랜드기획팀 전자담배 콘텐츠 마케터(신입 가능)",
+      "type": "",
+      "roles": [
+        "기획/전략"
+      ],
+      "start": "",
+      "end": "2026-12-28",
+      "endTime": "09:00",
+      "confirmed": true,
+      "source": "원티드",
+      "url": "https://www.wanted.co.kr/wd/403419",
+      "hist": "",
+      "found": "2026-12-16"
+    },
     {
       "id": "jasoseol-106957",
       "company": "에이피알",
@@ -5642,145 +5794,6 @@
       "url": "https://calt.incruit.com/main/main.asp",
       "hist": "",
       "found": "2026-11-03"
-    },
-    {
-      "id": "jasoseol-106934",
-      "company": "한국교통안전공단(KOTSA)",
-      "title": "직원(실무직) 공개채용",
-      "type": "공기업",
-      "roles": [
-        "고객/CS"
-      ],
-      "start": "2026-11-01",
-      "end": "2026-11-12",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://kotsa.career.co.kr/",
-      "hist": "",
-      "found": "2026-10-28"
-    },
-    {
-      "id": "jasoseol-106959",
-      "company": "로지스올",
-      "title": "한국컨테이너풀 신입/경력 채용공고",
-      "type": "중견기업",
-      "roles": [],
-      "start": "2026-10-29",
-      "end": "2026-11-12",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.logisall.com",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-106947",
-      "company": "현대백화점그룹",
-      "title": "2026년 하반기 신입사원 채용",
-      "type": "대기업",
-      "roles": [
-        "MD",
-        "영업",
-        "영업관리",
-        "브랜드",
-        "마케팅",
-        "HR/인사",
-        "PM/서비스기획"
-      ],
-      "start": "2026-10-30",
-      "end": "2026-11-12",
-      "endTime": "17:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://ehyundai-recruit.com/?utm_source=jasoseol&utm_medium=referral&utm_campaign=26h_recruit",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-106973",
-      "company": "유안타증권",
-      "title": "업무혁신팀 신입직원 채용",
-      "type": "금융",
-      "roles": [
-        "기획/전략",
-        "금융/심사"
-      ],
-      "start": "2026-10-28",
-      "end": "2026-11-12",
-      "endTime": "23:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://recruit.yuantakorea.com",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "linkareer-361436",
-      "company": "글로와이드",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-11-12",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/361436",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "linkareer-362175",
-      "company": "아이마켓코리아",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-11-12",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/362175",
-      "hist": "",
-      "found": "2026-11-04"
-    },
-    {
-      "id": "linkareer-362158",
-      "company": "온라인팜",
-      "type": "",
-      "roles": [
-        "콘텐츠"
-      ],
-      "start": "",
-      "end": "2026-11-12",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/362158",
-      "hist": "",
-      "found": "2026-11-04"
-    },
-    {
-      "id": "jasoseol-107071",
-      "company": "온라인팜",
-      "title": "[한미약품 관계사] 안전보건관리 QA 외 채용",
-      "type": "중견기업",
-      "roles": [
-        "마케팅",
-        "홍보/PR"
-      ],
-      "start": "2026-11-03",
-      "end": "2026-11-12",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://hanmi.recruiter.co.kr/career/jobs/133407",
-      "hist": "",
-      "found": "2026-11-04"
     }
   ]
 }

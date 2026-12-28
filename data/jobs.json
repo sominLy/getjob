@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -541,7 +541,6 @@
       "source": "링커리어",
       "url": "",
       "hist": "25년 하반기 10/23~11/6. 백화점(영업관리 의류/잡화/식품/e커머스, 판매기획, 회원서비스) + 홈쇼핑(방송MD, 편성, 신사업검토, 전략기획). 하반기 공채 중 가장 늦게 열림 상반기에는 면세점 디지털기획 등 별도 직무를 뽑기도 함 (26년 상반기 ~5/13)",
-      "doneBy": "jasoseol-106947",
       "doneAt": "2026-11-12"
     },
     {
@@ -2612,22 +2611,6 @@
       "found": "2026-09-23"
     },
     {
-      "id": "linkareer-353647",
-      "company": "모빌린트",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/353647",
-      "hist": "",
-      "found": "2026-09-29"
-    },
-    {
       "id": "global-anthropic-5432554008",
       "company": "Anthropic",
       "type": "외국계",
@@ -3145,56 +3128,6 @@
       "found": "2026-10-29"
     },
     {
-      "id": "jasoseol-106975",
-      "company": "NHN Cloud",
-      "title": "데이터센터 설비 운영 관리(전기·기계·자동제어)",
-      "type": "",
-      "roles": [],
-      "start": "2026-10-29",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4454459535198900761?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Tech",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-106976",
-      "company": "NHN Cloud",
-      "title": "DaaS 사업 기획",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-10-29",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://careers.nhn.com/recruits/4453946731323009479?utm_source=jasoseol&utm_medium=jobposting&utm_campaign=NHN%20Cloud_Business",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
-      "id": "jasoseol-106980",
-      "company": "에이피알",
-      "title": "[마케팅] 포맨트 온라인 마케팅 채용연계형 인턴사원 모집",
-      "type": "",
-      "roles": [
-        "마케팅",
-        "콘텐츠"
-      ],
-      "start": "2026-10-29",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://apr-careers.com/job_posting/prKX4fTr",
-      "hist": "",
-      "found": "2026-10-30"
-    },
-    {
       "id": "linkareer-361453",
       "company": "어센트AI",
       "type": "",
@@ -3236,23 +3169,6 @@
       "confirmed": true,
       "source": "링커리어",
       "url": "https://linkareer.com/activity/361533",
-      "hist": "",
-      "found": "2026-11-02"
-    },
-    {
-      "id": "jasoseol-106993",
-      "company": "에코마케팅",
-      "title": "마케팅 어시스턴트 계약직 채용",
-      "type": "",
-      "roles": [
-        "마케팅"
-      ],
-      "start": "2026-10-29",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://career.echomarketing.co.kr/ko/home",
       "hist": "",
       "found": "2026-11-02"
     },
@@ -3900,21 +3816,6 @@
       "found": "2026-11-21"
     },
     {
-      "id": "pred-유진투자선물-202612",
-      "company": "유진투자선물",
-      "type": "금융",
-      "roles": [
-        "금융/심사",
-        "영업"
-      ],
-      "start": "2026-12-03",
-      "end": "2026-12-27",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101442",
-      "hist": "작년 12/04~12/28 ‘[신입/경력] 해외선물 영업직(글로벌비즈니스팀/국제영업팀) 채용’ 기준 예상"
-    },
-    {
       "id": "pred-한국문학번역원-202612",
       "company": "한국문학번역원",
       "type": "공기업",
@@ -3934,21 +3835,6 @@
       "doneAt": "2026-12-15"
     },
     {
-      "id": "pred-하나손해보험-202612",
-      "company": "하나손해보험",
-      "type": "금융",
-      "roles": [
-        "금융/심사",
-        "영업관리"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-27",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101559",
-      "hist": "작년 12/15~12/28 ‘2026년 신입사원 공개채용’ 기준 예상"
-    },
-    {
       "id": "pred-국방과학연구소부설국방신속획득기술연구원-202612",
       "company": "국방과학연구소 부설 국방신속획득기술연구원",
       "type": "공기업",
@@ -3962,18 +3848,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101576",
       "hist": "작년 12/19~12/29 ‘2026년도 1차 공개채용 공고’ 기준 예상"
-    },
-    {
-      "id": "pred-ns홈쇼핑-202612",
-      "company": "NS홈쇼핑",
-      "type": "대기업",
-      "roles": [],
-      "start": "2026-12-18",
-      "end": "2026-12-27",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101645",
-      "hist": "작년 12/19~12/28 ‘회계 신입사원 모집’ 기준 예상"
     },
     {
       "id": "pred-이동의즐거움-202612",
@@ -8926,23 +8800,6 @@
       "found": "2026-12-11"
     },
     {
-      "id": "linkareer-370569",
-      "company": "한국에너지기술연구원",
-      "title": "2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-28",
-      "endTime": "16:00",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/370569",
-      "hist": "",
-      "found": "2026-12-11"
-    },
-    {
       "id": "wanted-402767",
       "company": "세이프에이아이",
       "type": "",
@@ -9123,23 +8980,6 @@
       "found": "2026-12-15"
     },
     {
-      "id": "linkareer-371478",
-      "company": "사조푸디스트",
-      "title": "[영업] 유통영업관리 신입/경력사원 모집(김해)",
-      "type": "",
-      "roles": [
-        "영업"
-      ],
-      "start": "",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/371478",
-      "hist": "",
-      "found": "2026-12-16"
-    },
-    {
       "id": "linkareer-371473",
       "company": "에스엠컬처앤콘텐츠",
       "title": "호텔 예약대행 및 영업기획 신입/경력직 채용",
@@ -9153,24 +8993,6 @@
       "confirmed": true,
       "source": "링커리어",
       "url": "https://linkareer.com/activity/371473",
-      "hist": "",
-      "found": "2026-12-16"
-    },
-    {
-      "id": "linkareer-371456",
-      "company": "경동제약",
-      "title": "2027년 수시채용 뷰티 마케팅 (신입)",
-      "type": "",
-      "roles": [
-        "마케팅",
-        "콘텐츠"
-      ],
-      "start": "",
-      "end": "2026-12-28",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/371456",
       "hist": "",
       "found": "2026-12-16"
     },
@@ -9189,23 +9011,6 @@
       "source": "원티드",
       "url": "https://www.wanted.co.kr/wd/403516",
       "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
-      "found": "2026-12-16"
-    },
-    {
-      "id": "wanted-403419",
-      "company": "와이브랜즈",
-      "title": "브랜드기획팀 전자담배 콘텐츠 마케터(신입 가능)",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "",
-      "end": "2026-12-28",
-      "endTime": "09:00",
-      "confirmed": true,
-      "source": "원티드",
-      "url": "https://www.wanted.co.kr/wd/403419",
-      "hist": "",
       "found": "2026-12-16"
     },
     {
@@ -9647,6 +9452,146 @@
       "url": "https://www.wanted.co.kr/wd/404811",
       "hist": " · 상시/수시 채용으로 추정(마감일 미표기)",
       "found": "2026-12-27"
+    },
+    {
+      "id": "linkareer-374057",
+      "company": "하이랜드푸드",
+      "title": "영업/회계 담당 채용 (~채용시 마감)",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-03-28",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374057",
+      "hist": "",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "linkareer-374056",
+      "company": "GC지놈",
+      "title": "마케팅 (신입/경력)",
+      "type": "",
+      "roles": [
+        "마케팅"
+      ],
+      "start": "",
+      "end": "2027-01-03",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374056",
+      "hist": "",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "linkareer-374051",
+      "company": "일동제약",
+      "title": "2026년 12월 수시채용",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "마케팅",
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-04",
+      "endTime": "23:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374051",
+      "hist": "",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "linkareer-374048",
+      "company": "농협목우촌",
+      "title": "2026년 하반기 신규직원 채용 스크랩",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-11",
+      "endTime": "18:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374048",
+      "hist": "",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "linkareer-374031",
+      "company": "상신브레이크",
+      "title": "27년 정기채용",
+      "type": "",
+      "roles": [
+        "기획/전략",
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-10",
+      "endTime": "22:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374031",
+      "hist": "",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "global-google-143197153097851590",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590",
+      "hist": "AI Customer Engineer, GenAI, Google Cloud (English, Korean)",
+      "found": "2026-12-28"
+    },
+    {
+      "id": "global-google-122202287803114182",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182",
+      "hist": "Outcome Customer Engineer, AI, Google Cloud",
+      "found": "2026-12-28"
+    },
+    {
+      "id": "global-google-118472744361697990",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990",
+      "hist": "AI Customer Engineer, Google Cloud (English, Korean)",
+      "found": "2026-12-28"
+    },
+    {
+      "id": "global-google-110029285334360774",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774",
+      "hist": "Partner Forward Deployed Engineer, AI, Google Cloud",
+      "found": "2026-12-28"
     }
   ]
 }
