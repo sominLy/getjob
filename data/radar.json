@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T21:35:26.994Z",
+  "collectedAt": "2026-12-29T18:56:34.416Z",
   "errors": {},
   "jobs": [
     {
@@ -466,6 +466,70 @@
     {
       "source": "google",
       "company": "Google",
+      "title": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, English)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/135384985543549638-forward-deployed-engineer-genai-google-cloud-korean-english",
+      "years": 5,
+      "noLimit": false,
+      "evidence": "5 years of experience with software development using Python or similar coding languages.",
+      "roles": [],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "senior",
+      "fit": false,
+      "firstSeen": "2026-12-29",
+      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\n5 years of experience with software development using Python or similar coding languages.\nExperience architecting AI systems on cloud platforms (e.g., Google Cloud Platform (GCP)).\nExperience building pipelines for structured and unstructured data using both vector databases and RAG-like architectures to power enterprise AI solutions.\nExperience taking production-grade AI-driven solutions from conception to launch for customers.\nAbility to communicate in Korean and English fluently to conduct necessary business interaction in Korean and English.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Forward Deployed Engineer, Generative AI, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Mid",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/119481649359397574-forward-deployed-engineer-generative-ai-google-cloud-english-korean",
+      "years": 2,
+      "noLimit": false,
+      "evidence": "2 years of experience with software development using Python or a similar coding languages.",
+      "roles": [],
+      "reqs": [
+        "영어",
+        "AI·LLM",
+        "B2B"
+      ],
+      "bucket": "junior",
+      "fit": true,
+      "firstSeen": "2026-12-29",
+      "jd": "Minimum qualifications\nBachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience.\n\n2 years of experience with software development using Python or a similar coding languages.\nExperience architecting AI systems on cloud platforms (e.g., Google Cloud Platform).\nExperience building pipelines for structured and unstructured data using both vector databases and RAG-like architectures to power enterprise AI solutions.\nExperience taking production-grade AI-driven solutions from conception to launch for customers.\nAbility to communicate in Korean and English fluently to conduct necessary business interaction in Korean and English.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Field Sales Representative, Digital Natives, Startup, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Early",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/107730069081727686-field-sales-representative-digital-natives-startup-google-cloud-english-korean",
+      "years": 2,
+      "noLimit": false,
+      "evidence": "2 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.",
+      "roles": [
+        "세일즈·파트너십"
+      ],
+      "reqs": [
+        "영어",
+        "B2B"
+      ],
+      "bucket": "junior",
+      "fit": false,
+      "firstSeen": "2026-12-29",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n2 years of experience with quota-carrying cloud or software sales, or account management at a Business-to-Business (B2B) software company.\nExperience in, or supporting the digital native or gaming industry.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
       "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
       "location": "Seoul, South Korea",
       "level": "Mid",
@@ -784,6 +848,27 @@
       "fit": false,
       "firstSeen": "2026-12-18",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n4 years of experience in business development, partnerships, management consulting, or investment banking, in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries.\nExperience working with C-level executives and cross-functionally across all levels of management.\n\nExperience managing agreements or partnerships.\n\nAbility to communicate in English and Korean fluently to collaborate with colleagues and complete tasks and projects.\n"
+    },
+    {
+      "source": "google",
+      "company": "Google",
+      "title": "Customer Engineer, Google Cloud (English, Korean)",
+      "location": "Seoul, South Korea",
+      "level": "Early",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230-customer-engineer-google-cloud-english-korean",
+      "years": null,
+      "noLimit": false,
+      "evidence": "Bachelor's degree or equivalent practical experience.",
+      "roles": [
+        "솔루션·컨설팅"
+      ],
+      "reqs": [
+        "영어"
+      ],
+      "bucket": "open",
+      "fit": false,
+      "firstSeen": "2026-12-29",
+      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n1 year of experience with cloud native architecture and development methodologies in a customer-facing or support role.\nExperience with one or more programming languages.\nExperience in delivering technical presentations.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions with local stakeholders.\n"
     },
     {
       "source": "google",

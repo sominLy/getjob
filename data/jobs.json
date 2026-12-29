@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -3099,22 +3099,6 @@
       "found": "2026-10-28"
     },
     {
-      "id": "linkareer-360773",
-      "company": "이씨이십일알앤씨",
-      "type": "",
-      "roles": [
-        "PM/서비스기획"
-      ],
-      "start": "",
-      "end": "2026-12-29",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/360773",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
       "id": "global-google-130206031299912390",
       "company": "Google",
       "type": "외국계",
@@ -3833,21 +3817,6 @@
       "hist": "작년 12/10~12/26 ‘2025년도 제6차 NCS기반 (기간제 근로자 17인) 공개채용’ 기준 예상",
       "doneBy": "linkareer-368285",
       "doneAt": "2026-12-15"
-    },
-    {
-      "id": "pred-국방과학연구소부설국방신속획득기술연구원-202612",
-      "company": "국방과학연구소 부설 국방신속획득기술연구원",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-12-18",
-      "end": "2026-12-28",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101576",
-      "hist": "작년 12/19~12/29 ‘2026년도 1차 공개채용 공고’ 기준 예상"
     },
     {
       "id": "pred-이동의즐거움-202612",
@@ -9592,6 +9561,93 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774",
       "hist": "Partner Forward Deployed Engineer, AI, Google Cloud",
       "found": "2026-12-28"
+    },
+    {
+      "id": "linkareer-374370",
+      "company": "정식품",
+      "title": "2027년 상반기 신입사원 공개채용",
+      "type": "",
+      "roles": [
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-04",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374370",
+      "hist": "",
+      "found": "2026-12-30"
+    },
+    {
+      "id": "linkareer-374369",
+      "company": "신한카드",
+      "title": "2027년 B2사원 채용",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "영업"
+      ],
+      "start": "",
+      "end": "2027-01-11",
+      "endTime": "17:00",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374369",
+      "hist": "",
+      "found": "2026-12-30"
+    },
+    {
+      "id": "global-google-135384985543549638",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/135384985543549638",
+      "hist": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, English)",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "global-google-119481649359397574",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/119481649359397574",
+      "hist": "Forward Deployed Engineer, Generative AI, Google Cloud (English, Korean)",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "global-google-107730069081727686",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/107730069081727686",
+      "hist": "Field Sales Representative, Digital Natives, Startup, Google Cloud (English, Korean)",
+      "found": "2026-12-29"
+    },
+    {
+      "id": "global-google-113715810383340230",
+      "company": "Google",
+      "type": "외국계",
+      "roles": [],
+      "start": "",
+      "end": "",
+      "confirmed": true,
+      "source": "Google 채용페이지",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230",
+      "hist": "Customer Engineer, Google Cloud (English, Korean)",
+      "found": "2026-12-29"
     }
   ]
 }

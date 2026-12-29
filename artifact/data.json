@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-28T21:34:21.439615+00:00",
+ "collectedAt": "2026-12-29T18:55:32.759746+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -14,20 +14,6 @@
    "openDate": "2026-03-04",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "BAT",
-   "플랫폼": "greetinghr",
-   "title": "콘텐츠 PD (1~3년이하)",
-   "career": "경력 1년~3",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://bat.career.greetinghr.com/ko/o/240861",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-10-19",
-   "new": false,
-   "found": "2026-10-19"
   },
   {
    "회사": "BAT",
@@ -480,20 +466,6 @@
   {
    "회사": "강남언니",
    "플랫폼": "greetinghr",
-   "title": "HR 운영 인턴 (체험형)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://career.gangnamunni.com/ko/o/189108",
-   "cat": "운영·오퍼레이션",
-   "intern": true,
-   "openDate": "2026-12-17",
-   "new": false,
-   "found": "2026-12-17"
-  },
-  {
-   "회사": "강남언니",
-   "플랫폼": "greetinghr",
    "title": "[강남언니] 영미권 콘텐츠 마케터 (계약직)",
    "career": "경력 1년~",
    "emp": "계약직",
@@ -908,7 +880,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-28",
-   "new": true,
+   "new": false,
    "found": "2026-12-28"
   },
   {
@@ -922,7 +894,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-28",
-   "new": true,
+   "new": false,
    "found": "2026-12-28"
   },
   {
@@ -936,7 +908,7 @@
    "cat": "기획·PM/PO",
    "intern": false,
    "openDate": "2026-12-28",
-   "new": true,
+   "new": false,
    "found": "2026-12-28"
   },
   {
@@ -950,7 +922,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-28",
-   "new": true,
+   "new": false,
    "found": "2026-12-28"
   },
   {
@@ -964,7 +936,7 @@
    "cat": "세일즈·CX·제휴",
    "intern": false,
    "openDate": "2026-12-28",
-   "new": true,
+   "new": false,
    "found": "2026-12-28"
   },
   {
@@ -1236,7 +1208,7 @@
   {
    "회사": "와디즈",
    "플랫폼": "greetinghr",
-   "title": "[간편 지원] 개발(프로덕트 엔지니어)",
+   "title": "[간편 지원] 개발 (프로덕트 엔지니어)",
    "career": "-",
    "emp": "-",
    "due": "상시",
@@ -1456,6 +1428,20 @@
    "openDate": "2026-11-25",
    "new": false,
    "found": "2026-11-25"
+  },
+  {
+   "회사": "팀스파르타",
+   "플랫폼": "greetinghr",
+   "title": "퍼포먼스 마케터 (인턴)",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://career.spartaclub.kr/ko/o/249858",
+   "cat": "마케팅·브랜딩",
+   "intern": true,
+   "openDate": "2026-12-29",
+   "new": true,
+   "found": "2026-12-29"
   },
   {
    "회사": "팀스파르타",
@@ -1722,6 +1708,20 @@
    "openDate": "2026-07-09",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "쿠팡",
+   "플랫폼": "greenhouse",
+   "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+   "career": "주니어(제목 기준)",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8257933",
+   "cat": "데이터·리서치",
+   "intern": false,
+   "openDate": "2026-10-08",
+   "new": true,
+   "found": "2026-12-29"
   },
   {
    "회사": "쿠팡",
@@ -2363,7 +2363,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/143197153097851590",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-28",
    "openDate": ""
   },
@@ -2393,6 +2393,48 @@
    "intern": false,
    "new": false,
    "found": "2026-12-24",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, English)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/135384985543549638",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-29",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Forward Deployed Engineer, Generative AI, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/119481649359397574",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-29",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Field Sales Representative, Digital Natives, Startup, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/107730069081727686",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-29",
    "openDate": ""
   },
   {
@@ -2447,7 +2489,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/122202287803114182",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-28",
    "openDate": ""
   },
@@ -2517,7 +2559,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/118472744361697990",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-28",
    "openDate": ""
   },
@@ -2533,6 +2575,20 @@
    "intern": false,
    "new": false,
    "found": "2026-12-18",
+   "openDate": ""
+  },
+  {
+   "회사": "Google",
+   "플랫폼": "global",
+   "title": "Customer Engineer, Google Cloud (English, Korean)",
+   "career": "-",
+   "emp": "-",
+   "due": "Seoul, South Korea",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230",
+   "cat": "외국계 AI (연차 미표기)",
+   "intern": false,
+   "new": true,
+   "found": "2026-12-29",
    "openDate": ""
   },
   {
@@ -2573,7 +2629,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/110029285334360774",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-28",
    "openDate": ""
   }

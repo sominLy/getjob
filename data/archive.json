@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "jobs": [
+    {
+      "id": "linkareer-360773",
+      "company": "이씨이십일알앤씨",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2026-12-29",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/360773",
+      "hist": "",
+      "found": "2026-10-29"
+    },
     {
       "id": "linkareer-353647",
       "company": "모빌린트",
@@ -5706,94 +5722,6 @@
       "url": "https://cesco.career.greetinghr.com/ko/o/177766",
       "hist": "",
       "found": "2026-10-22"
-    },
-    {
-      "id": "jasoseol-106202",
-      "company": "오가닉서라운딩",
-      "type": "",
-      "roles": [
-        "콘텐츠",
-        "마케팅"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-11-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://organicsurrounding.ninehire.site/",
-      "hist": "",
-      "found": "2026-09-14",
-      "title": "[채용연계형] 북미 인플루언서 콘텐츠 마케팅 인턴 대규모 채용"
-    },
-    {
-      "id": "jasoseol-106227",
-      "company": "앱솔브랩",
-      "type": "",
-      "roles": [
-        "브랜드",
-        "마케팅"
-      ],
-      "start": "2026-09-13",
-      "end": "2026-11-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://celimax.ninehire.site/job_posting/EsTPhbXW",
-      "hist": "",
-      "found": "2026-10-03",
-      "title": "[셀리맥스] 중동 인플루언서 마케팅 인턴 채용"
-    },
-    {
-      "id": "jasoseol-106952",
-      "company": "기초과학연구원(ibs)",
-      "title": "제2026-2회 중이온가속기연구소 정규직원 채용",
-      "type": "공기업",
-      "roles": [
-        "HR/인사"
-      ],
-      "start": "2026-10-29",
-      "end": "2026-11-13",
-      "endTime": "18:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610280003239",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-106958",
-      "company": "제주국제자유도시개발센터",
-      "title": "2026년 정규직 직원 등 모집",
-      "type": "공기업",
-      "roles": [
-        "기획/전략",
-        "HR/인사"
-      ],
-      "start": "2026-10-28",
-      "end": "2026-11-13",
-      "endTime": "14:00",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://jdc.recruit-zone.co.kr/",
-      "hist": "",
-      "found": "2026-10-29"
-    },
-    {
-      "id": "jasoseol-107019",
-      "company": "한국도심공항자산관리",
-      "title": "채용연계형 인턴 채용 공고",
-      "type": "",
-      "roles": [
-        "기획/전략"
-      ],
-      "start": "2026-11-04",
-      "end": "2026-11-13",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://calt.incruit.com/main/main.asp",
-      "hist": "",
-      "found": "2026-11-03"
     }
   ]
 }

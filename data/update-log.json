@@ -26037,7 +26037,94 @@
    "archiveTotal": 333,
    "preds": 339,
    "compTotal": 505
+  },
+  {
+   "date": "2026-12-30",
+   "added": [
+    {
+     "id": "linkareer-374370",
+     "company": "정식품",
+     "title": "2027년 상반기 신입사원 공개채용",
+     "roles": [
+      "영업"
+     ],
+     "end": "2027-01-04",
+     "url": "https://linkareer.com/activity/374370"
+    },
+    {
+     "id": "linkareer-374369",
+     "company": "신한카드",
+     "title": "2027년 B2사원 채용",
+     "roles": [
+      "마케팅",
+      "영업"
+     ],
+     "end": "2027-01-11",
+     "url": "https://linkareer.com/activity/374369"
+    },
+    {
+     "id": "global-google-135384985543549638",
+     "company": "Google",
+     "title": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, Engl",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/135384985543549638"
+    },
+    {
+     "id": "global-google-119481649359397574",
+     "company": "Google",
+     "title": "Forward Deployed Engineer, Generative AI, Google Cloud (Engl",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/119481649359397574"
+    },
+    {
+     "id": "global-google-107730069081727686",
+     "company": "Google",
+     "title": "Field Sales Representative, Digital Natives, Startup, Google",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/107730069081727686"
+    },
+    {
+     "id": "global-google-113715810383340230",
+     "company": "Google",
+     "title": "Customer Engineer, Google Cloud (English, Korean)",
+     "roles": [],
+     "end": "",
+     "url": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-360773",
+     "company": "이씨이십일알앤씨",
+     "end": "2026-12-29"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "Growth Marketer (29CM 뷰티)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249914"
+    },
+    {
+     "company": "무신사",
+     "title": "브랜드개발 전략기획 Staff",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/249960"
+    },
+    {
+     "company": "42dot",
+     "title": "모빌리티 데이터 표준화 및 운영 담당 (1년 계약직)",
+     "url": "https://jobs.ashbyhq.com/42dot/11ba9b85-31b0-4039-84b9-279335c25e19"
+    }
+   ],
+   "total": 270,
+   "archiveTotal": 329,
+   "preds": 338,
+   "compTotal": 496
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
