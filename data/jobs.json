@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "note": "공개 정보만 담습니다. 개인 메모·자소서는 각자 브라우저에만 저장됩니다. confirmed:false는 과거 접수 패턴으로 추정한 예상 일정입니다.",
   "stages": [
     "서류 발표",
@@ -2622,23 +2622,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432554008",
       "hist": "Applied AI Architects, Partner · Applied AI",
       "found": "2026-09-29"
-    },
-    {
-      "id": "linkareer-354229",
-      "company": "비엠스마일",
-      "type": "",
-      "roles": [
-        "마케팅",
-        "브랜드"
-      ],
-      "start": "",
-      "end": "2026-12-30",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "링커리어",
-      "url": "https://linkareer.com/activity/354229",
-      "hist": "",
-      "found": "2026-10-01"
     },
     {
       "id": "global-notion-8cb74a17-1685-4f92-8314-",
@@ -9648,6 +9631,23 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230",
       "hist": "Customer Engineer, Google Cloud (English, Korean)",
       "found": "2026-12-29"
+    },
+    {
+      "id": "linkareer-374651",
+      "company": "포스타입",
+      "title": "[신입/경력] 프로덕트 매니저(PM)",
+      "type": "",
+      "roles": [
+        "PM/서비스기획"
+      ],
+      "start": "",
+      "end": "2027-02-14",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/374651",
+      "hist": "",
+      "found": "2026-12-31"
     }
   ]
 }

@@ -26124,7 +26124,71 @@
    "archiveTotal": 329,
    "preds": 338,
    "compTotal": 496
+  },
+  {
+   "date": "2026-12-31",
+   "added": [
+    {
+     "id": "linkareer-374651",
+     "company": "포스타입",
+     "title": "[신입/경력] 프로덕트 매니저(PM)",
+     "roles": [
+      "PM/서비스기획"
+     ],
+     "end": "2027-02-14",
+     "url": "https://linkareer.com/activity/374651"
+    }
+   ],
+   "archived": [
+    {
+     "id": "linkareer-354229",
+     "company": "비엠스마일",
+     "end": "2026-12-30"
+    }
+   ],
+   "removed": [],
+   "compNew": [
+    {
+     "company": "무신사",
+     "title": "글로벌 온사이트 기획 담당자",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/250222"
+    },
+    {
+     "company": "무신사",
+     "title": "Program Manager (브랜드 성장 프로그램)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/250232"
+    },
+    {
+     "company": "무신사",
+     "title": "홈 리빙 MD (29CM)",
+     "url": "https://musinsa.career.greetinghr.com/ko/o/250228"
+    },
+    {
+     "company": "강남언니",
+     "title": "[강남언니] 영미권 콘텐츠 마케터",
+     "url": "https://career.gangnamunni.com/ko/o/249919"
+    },
+    {
+     "company": "하이브",
+     "title": "[HYBE] 경영기획",
+     "url": "https://careers.hybecorp.com/ko/o/250253"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 보험 서비스 운영 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/250196"
+    },
+    {
+     "company": "카카오페이",
+     "title": "[어시스턴트] 보험 상담 내비게이션 기획/운영 지원",
+     "url": "https://kakaopay.career.greetinghr.com/ko/o/250181"
+    }
+   ],
+   "total": 270,
+   "archiveTotal": 328,
+   "preds": 338,
+   "compTotal": 490
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

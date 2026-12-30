@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-29T18:55:32.759746+00:00",
+ "collectedAt": "2026-12-30T18:31:56.902288+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -126,6 +126,20 @@
    "openDate": "2025-04-03",
    "new": false,
    "found": "2026-10-03"
+  },
+  {
+   "회사": "CJ올리브영",
+   "플랫폼": "greetinghr",
+   "title": "크리에이터 정산 및 활동 관리 담당자 (계약직)",
+   "career": "신입",
+   "emp": "계약직",
+   "due": "상시",
+   "link": "https://career.oliveyoung.com/ko/o/250185",
+   "cat": "마케팅·브랜딩",
+   "intern": false,
+   "openDate": "2026-12-30",
+   "new": true,
+   "found": "2026-12-30"
   },
   {
    "회사": "CJ올리브영",
@@ -532,20 +546,6 @@
    "openDate": "2026-12-15",
    "new": false,
    "found": "2026-12-15"
-  },
-  {
-   "회사": "강남언니",
-   "플랫폼": "greetinghr",
-   "title": "[강남언니] Account Executive",
-   "career": "신입",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.gangnamunni.com/ko/o/235707",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-11-27",
-   "new": false,
-   "found": "2026-11-27"
   },
   {
    "회사": "강남언니",
@@ -1320,6 +1320,34 @@
   {
    "회사": "카카오페이",
    "플랫폼": "greetinghr",
+   "title": "[어시스턴트] 보험 서비스 운영 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/250196",
+   "cat": "운영·오퍼레이션",
+   "intern": true,
+   "openDate": "2026-12-30",
+   "new": true,
+   "found": "2026-12-30"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
+   "title": "[어시스턴트] 보험 상담 내비게이션 기획/운영 지원",
+   "career": "신입",
+   "emp": "인턴",
+   "due": "상시",
+   "link": "https://kakaopay.career.greetinghr.com/ko/o/250181",
+   "cat": "기획·PM/PO",
+   "intern": true,
+   "openDate": "2026-12-30",
+   "new": true,
+   "found": "2026-12-30"
+  },
+  {
+   "회사": "카카오페이",
+   "플랫폼": "greetinghr",
    "title": "[어시스턴트] 틴즈 & 시니어 유저 그로스 업무 및 홈 운영 지원",
    "career": "신입",
    "emp": "인턴",
@@ -1440,7 +1468,7 @@
    "cat": "마케팅·브랜딩",
    "intern": true,
    "openDate": "2026-12-29",
-   "new": true,
+   "new": false,
    "found": "2026-12-29"
   },
   {
@@ -1484,6 +1512,20 @@
    "openDate": "2026-12-08",
    "new": false,
    "found": "2026-12-08"
+  },
+  {
+   "회사": "하이브",
+   "플랫폼": "greetinghr",
+   "title": "[SOURCE MUSIC] 아티스트 운영",
+   "career": "경력무관",
+   "emp": "정규직",
+   "due": "상시",
+   "link": "https://careers.hybecorp.com/ko/o/247732",
+   "cat": "운영·오퍼레이션",
+   "intern": false,
+   "openDate": "2026-12-08",
+   "new": true,
+   "found": "2026-12-30"
   },
   {
    "회사": "하이브",
@@ -1582,20 +1624,6 @@
    "openDate": "2026-07-21",
    "new": false,
    "found": "2026-10-03"
-  },
-  {
-   "회사": "하이컨시",
-   "플랫폼": "greetinghr",
-   "title": "[하이컨시북스] 사이트 운영/관리 및 마케팅 담당자",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://hiconsy.career.greetinghr.com/ko/o/240378",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-12-15",
-   "new": false,
-   "found": "2026-12-15"
   },
   {
    "회사": "하이컨시",
@@ -1720,7 +1748,7 @@
    "cat": "데이터·리서치",
    "intern": false,
    "openDate": "2026-10-08",
-   "new": true,
+   "new": false,
    "found": "2026-12-29"
   },
   {
@@ -2405,7 +2433,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/135384985543549638",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-29",
    "openDate": ""
   },
@@ -2419,7 +2447,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/119481649359397574",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-29",
    "openDate": ""
   },
@@ -2433,7 +2461,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/107730069081727686",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-29",
    "openDate": ""
   },
@@ -2587,7 +2615,7 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/113715810383340230",
    "cat": "외국계 AI (연차 미표기)",
    "intern": false,
-   "new": true,
+   "new": false,
    "found": "2026-12-29",
    "openDate": ""
   },

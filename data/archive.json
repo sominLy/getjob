@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": [
+    {
+      "id": "linkareer-354229",
+      "company": "비엠스마일",
+      "type": "",
+      "roles": [
+        "마케팅",
+        "브랜드"
+      ],
+      "start": "",
+      "end": "2026-12-30",
+      "endTime": "23:59",
+      "confirmed": true,
+      "source": "링커리어",
+      "url": "https://linkareer.com/activity/354229",
+      "hist": "",
+      "found": "2026-10-01"
+    },
     {
       "id": "linkareer-360773",
       "company": "이씨이십일알앤씨",
@@ -5686,42 +5703,6 @@
       "url": "https://linkareer.com/activity/364110",
       "hist": "",
       "found": "2026-11-13"
-    },
-    {
-      "id": "jasoseol-106237",
-      "company": "앱솔브랩",
-      "type": "",
-      "roles": [
-        "브랜드",
-        "콘텐츠",
-        "마케팅"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-11-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://celimax.ninehire.site/job_posting/tDjTfTb0",
-      "hist": "",
-      "found": "2026-09-15",
-      "title": "[셀리맥스] 인도 인플루언서 마케팅 인턴 채용"
-    },
-    {
-      "id": "jasoseol-106272",
-      "company": "세스코",
-      "title": "2026년 하반기 전문영업직 신입 대규모 채용 (전국)",
-      "type": "중견기업",
-      "roles": [
-        "영업"
-      ],
-      "start": "2026-09-15",
-      "end": "2026-11-14",
-      "endTime": "23:59",
-      "confirmed": true,
-      "source": "자소설닷컴",
-      "url": "https://cesco.career.greetinghr.com/ko/o/177766",
-      "hist": "",
-      "found": "2026-10-22"
     }
   ]
 }
