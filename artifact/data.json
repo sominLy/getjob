@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-30T18:31:56.902288+00:00",
+ "collectedAt": "2026-12-31T18:52:45.566093+00:00",
  "rows": [
   {
    "회사": "BAT",
@@ -40,20 +40,6 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-08-06",
-   "new": false,
-   "found": "2026-10-03"
-  },
-  {
-   "회사": "BAT",
-   "플랫폼": "greetinghr",
-   "title": "미디어커머스 퍼포먼스 마케터",
-   "career": "경력 1년~",
-   "emp": "정규직",
-   "due": "상시",
-   "link": "https://bat.career.greetinghr.com/ko/o/233523",
-   "cat": "마케팅·브랜딩",
-   "intern": false,
-   "openDate": "2026-08-18",
    "new": false,
    "found": "2026-10-03"
   },
@@ -102,20 +88,6 @@
   {
    "회사": "BAT",
    "플랫폼": "greetinghr",
-   "title": "[인턴] 콘텐츠 매니저 (체험형)",
-   "career": "신입",
-   "emp": "인턴",
-   "due": "상시",
-   "link": "https://bat.career.greetinghr.com/ko/o/177553",
-   "cat": "마케팅·브랜딩",
-   "intern": true,
-   "openDate": "2026-12-04",
-   "new": false,
-   "found": "2026-12-04"
-  },
-  {
-   "회사": "BAT",
-   "플랫폼": "greetinghr",
    "title": "[인턴] 인플루언서 마케터 (정규직 전환형)",
    "career": "-",
    "emp": "인턴",
@@ -138,7 +110,7 @@
    "cat": "마케팅·브랜딩",
    "intern": false,
    "openDate": "2026-12-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-30"
   },
   {
@@ -149,20 +121,6 @@
    "emp": "계약직",
    "due": "상시",
    "link": "https://career.oliveyoung.com/ko/o/248004",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-12-09",
-   "new": false,
-   "found": "2026-12-09"
-  },
-  {
-   "회사": "CJ올리브영",
-   "플랫폼": "greetinghr",
-   "title": "도심물류매장 MFC 운영(무기계약직) - 송파점",
-   "career": "신입",
-   "emp": "계약직",
-   "due": "상시",
-   "link": "https://career.oliveyoung.com/ko/o/248003",
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-09",
@@ -968,62 +926,6 @@
    "found": "2026-10-03"
   },
   {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "[용인] 자율주행 운영 서비스 서포터",
-   "career": "경력무관",
-   "emp": "계약직",
-   "due": "2026-12-31",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/240288",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-11-30",
-   "new": false,
-   "found": "2026-12-01"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차 사이버보안 기능 검증 엔지니어 [경력]",
-   "career": "경력 1년~",
-   "emp": "정규직",
-   "due": "2026-12-31",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/239149",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-11-30",
-   "new": false,
-   "found": "2026-12-01"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차 사이버보안 테스트 엔지니어 [병특 전문연 가능]",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "2026-12-31",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/238154",
-   "cat": "운영·오퍼레이션",
-   "intern": false,
-   "openDate": "2026-11-30",
-   "new": false,
-   "found": "2026-12-01"
-  },
-  {
-   "회사": "아우토크립트",
-   "플랫폼": "greetinghr",
-   "title": "자동차(On/Off-road) 사이버보안 컨설턴트 [경력무관]",
-   "career": "경력무관",
-   "emp": "정규직",
-   "due": "2026-12-31",
-   "link": "https://autocrypt.career.greetinghr.com/ko/o/138445",
-   "cat": "세일즈·CX·제휴",
-   "intern": false,
-   "openDate": "2026-11-30",
-   "new": false,
-   "found": "2026-12-01"
-  },
-  {
    "회사": "업스테이지",
    "플랫폼": "greetinghr",
    "title": "AI Model Production - AI Model Ops",
@@ -1328,7 +1230,7 @@
    "cat": "운영·오퍼레이션",
    "intern": true,
    "openDate": "2026-12-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-30"
   },
   {
@@ -1342,7 +1244,7 @@
    "cat": "기획·PM/PO",
    "intern": true,
    "openDate": "2026-12-30",
-   "new": true,
+   "new": false,
    "found": "2026-12-30"
   },
   {
@@ -1524,7 +1426,7 @@
    "cat": "운영·오퍼레이션",
    "intern": false,
    "openDate": "2026-12-08",
-   "new": true,
+   "new": false,
    "found": "2026-12-30"
   },
   {

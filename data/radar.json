@@ -1,26 +1,7 @@
 {
-  "collectedAt": "2026-12-30T18:33:00.139Z",
+  "collectedAt": "2026-12-31T18:53:46.921Z",
   "errors": {},
   "jobs": [
-    {
-      "source": "toss",
-      "company": "토스",
-      "title": "로 가기",
-      "location": "서울",
-      "url": "https://toss.im/career/job-detail?job_id=8232299003",
-      "years": null,
-      "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
-      "roles": [],
-      "reqs": [
-        "AI·LLM",
-        "금융 도메인"
-      ],
-      "bucket": "unstated",
-      "fit": false,
-      "firstSeen": "2026-12-14",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
-    },
     {
       "source": "toss",
       "company": "토스",
@@ -67,7 +48,7 @@
       "url": "https://toss.im/career/job-detail?job_id=4071413003&job_category=product",
       "years": null,
       "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
+      "evidence": "",
       "roles": [],
       "reqs": [
         "AI·LLM",
@@ -76,7 +57,7 @@
       "bucket": "unstated",
       "fit": false,
       "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
     },
     {
       "source": "toss",
@@ -124,7 +105,7 @@
       "url": "https://toss.im/career/job-detail?job_id=6355822003&job_category=product",
       "years": null,
       "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
+      "evidence": "",
       "roles": [],
       "reqs": [
         "AI·LLM",
@@ -133,7 +114,7 @@
       "bucket": "unstated",
       "fit": false,
       "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
     },
     {
       "source": "toss",
@@ -200,7 +181,7 @@
       "url": "https://toss.im/career/job-detail?job_id=6537982003&job_category=product",
       "years": null,
       "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
+      "evidence": "",
       "roles": [],
       "reqs": [
         "AI·LLM",
@@ -209,7 +190,7 @@
       "bucket": "unstated",
       "fit": false,
       "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
     },
     {
       "source": "toss",
@@ -219,7 +200,7 @@
       "url": "https://toss.im/career/job-detail?job_id=5452510003&job_category=product",
       "years": null,
       "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
+      "evidence": "",
       "roles": [],
       "reqs": [
         "AI·LLM",
@@ -228,7 +209,7 @@
       "bucket": "unstated",
       "fit": false,
       "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
     },
     {
       "source": "toss",
@@ -348,7 +329,7 @@
       "url": "https://toss.im/career/job-detail?job_id=6651340003&job_category=marketing",
       "years": null,
       "noLimit": false,
-      "evidence": "토스증권 데이터 엔지니어 적극 채용",
+      "evidence": "",
       "roles": [],
       "reqs": [
         "AI·LLM",
@@ -357,7 +338,7 @@
       "bucket": "unstated",
       "fit": false,
       "firstSeen": "2026-12-04",
-      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n채용 이벤트\n토스증권 데이터 엔지니어 적극 채용\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
+      "jd": "로 가기\n엔지니어링\nAI·데이터\n보안\n프로덕트\n디자인\n세일즈·사업개발\n마케팅·커뮤니케이션\n고객서비스\n금융\n재무·법무·리스크\n경영지원\n계열사 소개\n토스\n토스뱅크\n토스증권\n토스페이먼츠\n토스인슈어런스\n토스씨엑스\n토스플레이스\n토스인컴\n토스인사이트\n합류 여정\n팀 문화\n자주 묻는 질문\n"
     },
     {
       "source": "google",
@@ -807,26 +788,6 @@
       "fit": true,
       "firstSeen": "2026-12-28",
       "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n6 years of experience with cloud native architecture in a customer-facing or support role.\nExperience with cloud engineering, on-premise engineering, virtualization, or containerization platforms.\nExperience engaging with, or presenting to, technical stakeholders or executive leaders.\nExperience in programming languages, debugging, systems design, prototyping, demos, or customer workshops.\nAbility to communicate in English and Korean fluently as this is a customer-facing role that requires interactions in English and Korean with local stakeholders.\n"
-    },
-    {
-      "source": "google",
-      "company": "Google",
-      "title": "Manager, AI and Infrastructure, Strategic Initiatives (Korean, English)",
-      "location": "Seoul, South Korea",
-      "level": "Advanced",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/91022075069637318-manager-ai-and-infrastructure-strategic-initiatives-korean-english",
-      "years": 11,
-      "noLimit": false,
-      "evidence": "11 years of experience in business development, semiconductor supply chain management, partnerships, or hardware operations.",
-      "roles": [],
-      "reqs": [
-        "영어",
-        "AI·LLM"
-      ],
-      "bucket": "senior",
-      "fit": true,
-      "firstSeen": "2026-11-30",
-      "jd": "Minimum qualifications\nBachelor's degree or equivalent practical experience.\n\n11 years of experience in business development, semiconductor supply chain management, partnerships, or hardware operations.\nExperience working with executives, and leading cross-functional hardware or technology projects.\nAbility to communicate in Korean and English fluently to support client relationship management in this region.\n"
     },
     {
       "source": "google",
