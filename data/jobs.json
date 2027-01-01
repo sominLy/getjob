@@ -761,8 +761,8 @@
       "source": "자체 채용페이지",
       "url": "https://shcard.incruit.com/hire/hirelist.asp",
       "hist": "수시 · 4급 신입 (채권·보험·보상·심사, B2B영업, ERP·시스템개발)",
-      "doneBy": "jasoseol-107111",
-      "doneAt": "2026-11-16"
+      "doneBy": "linkareer-374369",
+      "doneAt": "2027-01-11"
     },
     {
       "id": "kakaobank",
@@ -975,7 +975,6 @@
       "source": "링커리어",
       "url": "https://ibk-recruit.com/",
       "hist": "25년 하반기 8/26~9/15, 180명 (금융일반 140·디지털IT 25·고졸 15). 서류→필기→실기→면접, 12월 초 최종발표",
-      "doneBy": "jasoseol-106914",
       "doneAt": "2026-11-16"
     },
     {
@@ -3808,21 +3807,6 @@
       "source": "예상(작년 자소설닷컴 기록)",
       "url": "https://jasoseol.com/recruit/101734",
       "hist": "작년 12/24~01/04 ‘[인턴] '26년 대학생 동계 인턴십 (틱톡 마케팅)’ 기준 예상"
-    },
-    {
-      "id": "pred-kcc실리콘-202612",
-      "company": "KCC실리콘",
-      "type": "대기업",
-      "roles": [
-        "영업",
-        "영업관리"
-      ],
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "confirmed": false,
-      "source": "예상(작년 자소설닷컴 기록)",
-      "url": "https://jasoseol.com/recruit/101738",
-      "hist": "작년 12/24~01/01 ‘물류부문 신입사원 채용’ 기준 예상"
     },
     {
       "id": "pred-한국능률협회-202612",
